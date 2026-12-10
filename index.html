@@ -69,7 +69,8 @@
   .backlink:hover{color:var(--orange)}
 
   /* ---- HOME TILES ---- */
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:1rem}
+  .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+  @media (max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .tile{background:var(--tile);border:1px solid var(--tile-bd);border-radius:var(--radius);cursor:pointer;
     display:flex;flex-direction:column;align-items:center;text-align:center;gap:.5rem;padding:1.5rem 1rem 1.3rem;
     min-height:190px;justify-content:center;transition:transform .12s ease,box-shadow .12s ease;color:inherit;position:relative}
@@ -409,9 +410,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796894165"></script>
-<script src="data.js?v=1796894165"></script>
-<script src="icons.js?v=1796894165"></script>
+<script src="assets.js?v=1796894582"></script>
+<script src="data.js?v=1796894582"></script>
+<script src="icons.js?v=1796894582"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -461,9 +462,9 @@
     const util=[
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
-      {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
       {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of work, week by week'},
+      {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
     ];
     const builtIds=new Set(D.topics.map(t=>t.id));
     const unitTiles=(D.units||[]).map(u=>{
