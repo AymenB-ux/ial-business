@@ -1348,3 +1348,601 @@ window.HUB_DATA.tracker = [
   ]
  }
 ];
+
+window.HUB_DATA.sow = [
+ {
+  "id": "y12",
+  "label": "Year 12",
+  "years": "2027–28",
+  "units": "Units 1 and 2",
+  "terms": [
+   {
+    "title": "Autumn term · Unit 1 Marketing and people",
+    "unit": "u1",
+    "weeks": [
+     {
+      "wc": "2027-09-06",
+      "type": "teach",
+      "n": 1,
+      "items": [
+       "1.3.1.1"
+      ],
+      "note": "Course launch: how IAL works, the four units, exam command words"
+     },
+     {
+      "wc": "2027-09-13",
+      "type": "teach",
+      "n": 2,
+      "items": [
+       "1.3.1.2"
+      ]
+     },
+     {
+      "wc": "2027-09-20",
+      "type": "teach",
+      "n": 3,
+      "items": [
+       "1.3.1.3"
+      ],
+      "note": "End of topic check: 1.3.1"
+     },
+     {
+      "wc": "2027-09-27",
+      "type": "teach",
+      "n": 4,
+      "items": [
+       "1.3.2.1",
+       "1.3.2.2"
+      ]
+     },
+     {
+      "wc": "2027-10-04",
+      "type": "teach",
+      "n": 5,
+      "items": [
+       "1.3.2.3"
+      ]
+     },
+     {
+      "wc": "2027-10-11",
+      "type": "teach",
+      "n": 6,
+      "items": [
+       "1.3.2.4",
+       "1.3.2.5"
+      ],
+      "note": "End of topic check: 1.3.2 (include PED/YED calculations)"
+     },
+     {
+      "wc": "2027-10-18",
+      "type": "teach",
+      "n": 7,
+      "items": [
+       "1.3.3.1",
+       "1.3.3.2"
+      ]
+     },
+     {
+      "wc": "2027-10-25",
+      "type": "teach",
+      "n": 8,
+      "items": [
+       "1.3.3.3",
+       "1.3.3.4"
+      ]
+     },
+     {
+      "wc": "2027-11-01",
+      "type": "teach",
+      "n": 9,
+      "items": [
+       "1.3.3.5"
+      ],
+      "note": "End of topic check: 1.3.3"
+     },
+     {
+      "wc": "2027-11-08",
+      "type": "teach",
+      "n": 10,
+      "items": [
+       "1.3.4.1",
+       "1.3.4.2"
+      ]
+     },
+     {
+      "wc": "2027-11-15",
+      "type": "teach",
+      "n": 11,
+      "items": [
+       "1.3.4.3",
+       "1.3.4.4"
+      ]
+     },
+     {
+      "wc": "2027-11-22",
+      "type": "teach",
+      "n": 12,
+      "items": [
+       "1.3.4.5",
+       "1.3.5.1"
+      ],
+      "note": "End of topic check: 1.3.4"
+     },
+     {
+      "wc": "2027-11-29",
+      "type": "teach",
+      "n": 13,
+      "items": [
+       "1.3.5.2",
+       "1.3.5.3",
+       "1.3.5.4"
+      ],
+      "note": "End of topic check: 1.3.5. Short week: UAE National Day holiday"
+     },
+     {
+      "wc": "2027-12-06",
+      "type": "assess",
+      "n": 14,
+      "items": [],
+      "note": "Unit 1 review and full WBS11 mock paper (2 hours)"
+     },
+     {
+      "wc": "2027-12-13",
+      "type": "break",
+      "note": "Winter break"
+     },
+     {
+      "wc": "2027-12-20",
+      "type": "break",
+      "note": "Winter break"
+     }
+    ]
+   },
+   {
+    "title": "Spring term · Unit 2 Managing business activities",
+    "unit": "u2",
+    "weeks": [
+     {
+      "wc": "2028-01-03",
+      "type": "teach",
+      "n": 1,
+      "items": [
+       "2.3.1.1",
+       "2.3.1.2"
+      ]
+     },
+     {
+      "wc": "2028-01-10",
+      "type": "teach",
+      "n": 2,
+      "items": [
+       "2.3.1.3"
+      ]
+     },
+     {
+      "wc": "2028-01-17",
+      "type": "teach",
+      "n": 3,
+      "items": [
+       "2.3.1.4",
+       "2.3.1.5"
+      ],
+      "note": "End of topic check: 2.3.1"
+     },
+     {
+      "wc": "2028-01-24",
+      "type": "teach",
+      "n": 4,
+      "items": [
+       "2.3.2.1"
+      ],
+      "note": "Ramadan expected to begin around this week: shorter school day"
+     },
+     {
+      "wc": "2028-01-31",
+      "type": "teach",
+      "n": 5,
+      "items": [
+       "2.3.2.2",
+       "2.3.2.3"
+      ]
+     },
+     {
+      "wc": "2028-02-07",
+      "type": "teach",
+      "n": 6,
+      "items": [
+       "2.3.2.4"
+      ]
+     },
+     {
+      "wc": "2028-02-14",
+      "type": "teach",
+      "n": 7,
+      "items": [
+       "2.3.2.5"
+      ],
+      "note": "End of topic check: 2.3.2 (calculations: break-even, cash flow, variances)"
+     },
+     {
+      "wc": "2028-02-21",
+      "type": "teach",
+      "n": 8,
+      "items": [
+       "2.3.3.1"
+      ],
+      "note": "Eid al-Fitr expected at the end of this week"
+     },
+     {
+      "wc": "2028-02-28",
+      "type": "teach",
+      "n": 9,
+      "items": [
+       "2.3.3.2",
+       "2.3.3.3"
+      ],
+      "note": "End of topic check: 2.3.3"
+     },
+     {
+      "wc": "2028-03-06",
+      "type": "teach",
+      "n": 10,
+      "items": [
+       "2.3.4.1",
+       "2.3.4.2"
+      ]
+     },
+     {
+      "wc": "2028-03-13",
+      "type": "teach",
+      "n": 11,
+      "items": [
+       "2.3.4.3",
+       "2.3.4.4"
+      ],
+      "note": "End of topic check: 2.3.4"
+     },
+     {
+      "wc": "2028-03-20",
+      "type": "break",
+      "note": "Spring break (dates to be confirmed)"
+     },
+     {
+      "wc": "2028-03-27",
+      "type": "break",
+      "note": "Spring break (dates to be confirmed)"
+     },
+     {
+      "wc": "2028-04-03",
+      "type": "teach",
+      "n": 12,
+      "items": [
+       "2.3.5.1"
+      ]
+     },
+     {
+      "wc": "2028-04-10",
+      "type": "teach",
+      "n": 13,
+      "items": [
+       "2.3.5.2",
+       "2.3.5.3"
+      ],
+      "note": "End of topic check: 2.3.5"
+     },
+     {
+      "wc": "2028-04-17",
+      "type": "assess",
+      "n": 14,
+      "items": [],
+      "note": "Unit 2 review and full WBS12 mock paper (2 hours)"
+     },
+     {
+      "wc": "2028-04-24",
+      "type": "review",
+      "n": 15,
+      "items": [],
+      "note": "Exam technique across Units 1 and 2: 10 and 20 mark answers"
+     }
+    ]
+   }
+  ],
+  "after": "May: revision and study leave. Units 1 and 2 are sat in the May/June 2028 series (Unit 1 can be sat in January 2028 instead, if entered)."
+ },
+ {
+  "id": "y13",
+  "label": "Year 13",
+  "years": "2028–29",
+  "units": "Units 3 and 4",
+  "terms": [
+   {
+    "title": "Autumn term · Unit 3 Business decisions and strategy",
+    "unit": "u3",
+    "weeks": [
+     {
+      "wc": "2028-09-04",
+      "type": "teach",
+      "n": 1,
+      "items": [
+       "3.3.1.1",
+       "3.3.1.2"
+      ],
+      "note": "Welcome back: Unit 3 is synoptic, so Units 1 and 2 come back in answers"
+     },
+     {
+      "wc": "2028-09-11",
+      "type": "teach",
+      "n": 2,
+      "items": [
+       "3.3.1.2",
+       "3.3.1.3"
+      ],
+      "note": "Strategy continued: Porter's generic strategies and Ansoff's matrix"
+     },
+     {
+      "wc": "2028-09-18",
+      "type": "teach",
+      "n": 3,
+      "items": [
+       "3.3.1.4"
+      ],
+      "note": "End of topic check: 3.3.1"
+     },
+     {
+      "wc": "2028-09-25",
+      "type": "teach",
+      "n": 4,
+      "items": [
+       "3.3.2.1",
+       "3.3.2.2"
+      ]
+     },
+     {
+      "wc": "2028-10-02",
+      "type": "teach",
+      "n": 5,
+      "items": [
+       "3.3.2.3",
+       "3.3.2.4"
+      ],
+      "note": "End of topic check: 3.3.2"
+     },
+     {
+      "wc": "2028-10-09",
+      "type": "teach",
+      "n": 6,
+      "items": [
+       "3.3.3.1"
+      ]
+     },
+     {
+      "wc": "2028-10-16",
+      "type": "teach",
+      "n": 7,
+      "items": [
+       "3.3.3.2"
+      ],
+      "note": "Investment appraisal: payback, ARR and NPV practice"
+     },
+     {
+      "wc": "2028-10-23",
+      "type": "teach",
+      "n": 8,
+      "items": [
+       "3.3.3.3"
+      ]
+     },
+     {
+      "wc": "2028-10-30",
+      "type": "teach",
+      "n": 9,
+      "items": [
+       "3.3.3.4"
+      ],
+      "note": "End of topic check: 3.3.3 (all four techniques)"
+     },
+     {
+      "wc": "2028-11-06",
+      "type": "teach",
+      "n": 10,
+      "items": [
+       "3.3.4.1",
+       "3.3.4.2"
+      ]
+     },
+     {
+      "wc": "2028-11-13",
+      "type": "teach",
+      "n": 11,
+      "items": [
+       "3.3.4.3",
+       "3.3.5.1"
+      ],
+      "note": "End of topic check: 3.3.4"
+     },
+     {
+      "wc": "2028-11-20",
+      "type": "teach",
+      "n": 12,
+      "items": [
+       "3.3.5.2",
+       "3.3.5.3"
+      ],
+      "note": "End of topic check: 3.3.5 (ratio calculations)"
+     },
+     {
+      "wc": "2028-11-27",
+      "type": "teach",
+      "n": 13,
+      "items": [
+       "3.3.6.1",
+       "3.3.6.2"
+      ],
+      "note": "End of topic check: 3.3.6"
+     },
+     {
+      "wc": "2028-12-04",
+      "type": "assess",
+      "n": 14,
+      "items": [],
+      "note": "Unit 3 review and full WBS13 mock paper (2 hours)"
+     },
+     {
+      "wc": "2028-12-11",
+      "type": "break",
+      "note": "Winter break"
+     },
+     {
+      "wc": "2028-12-18",
+      "type": "break",
+      "note": "Winter break"
+     }
+    ]
+   },
+   {
+    "title": "Spring term · Unit 4 Global business",
+    "unit": "u4",
+    "weeks": [
+     {
+      "wc": "2029-01-01",
+      "type": "teach",
+      "n": 1,
+      "items": [
+       "4.3.1.1"
+      ],
+      "note": "Short week: New Year's Day holiday"
+     },
+     {
+      "wc": "2029-01-08",
+      "type": "teach",
+      "n": 2,
+      "items": [
+       "4.3.1.2",
+       "4.3.1.3"
+      ]
+     },
+     {
+      "wc": "2029-01-15",
+      "type": "teach",
+      "n": 3,
+      "items": [
+       "4.3.1.4",
+       "4.3.1.5"
+      ],
+      "note": "End of topic check: 4.3.1. Ramadan expected to begin around this week: shorter school day"
+     },
+     {
+      "wc": "2029-01-22",
+      "type": "teach",
+      "n": 4,
+      "items": [
+       "4.3.2.1",
+       "4.3.2.2"
+      ]
+     },
+     {
+      "wc": "2029-01-29",
+      "type": "teach",
+      "n": 5,
+      "items": [
+       "4.3.2.3"
+      ]
+     },
+     {
+      "wc": "2029-02-05",
+      "type": "teach",
+      "n": 6,
+      "items": [
+       "4.3.2.4",
+       "4.3.2.5"
+      ],
+      "note": "End of topic check: 4.3.2"
+     },
+     {
+      "wc": "2029-02-12",
+      "type": "teach",
+      "n": 7,
+      "items": [
+       "4.3.3.1"
+      ],
+      "note": "Eid al-Fitr expected around the middle of this week"
+     },
+     {
+      "wc": "2029-02-19",
+      "type": "teach",
+      "n": 8,
+      "items": [
+       "4.3.3.2",
+       "4.3.3.3"
+      ],
+      "note": "End of topic check: 4.3.3"
+     },
+     {
+      "wc": "2029-02-26",
+      "type": "teach",
+      "n": 9,
+      "items": [
+       "4.3.4.1"
+      ]
+     },
+     {
+      "wc": "2029-03-05",
+      "type": "teach",
+      "n": 10,
+      "items": [
+       "4.3.4.2",
+       "4.3.4.3"
+      ],
+      "note": "End of topic check: 4.3.4"
+     },
+     {
+      "wc": "2029-03-12",
+      "type": "review",
+      "n": 11,
+      "items": [],
+      "note": "Synoptic practice: 20 mark Unit 3 and Unit 4 essays using unseen case studies"
+     },
+     {
+      "wc": "2029-03-19",
+      "type": "break",
+      "note": "Spring break (dates to be confirmed)"
+     },
+     {
+      "wc": "2029-03-26",
+      "type": "break",
+      "note": "Spring break (dates to be confirmed)"
+     },
+     {
+      "wc": "2029-04-02",
+      "type": "assess",
+      "n": 12,
+      "items": [],
+      "note": "Unit 4 review and full WBS14 mock paper (2 hours)"
+     },
+     {
+      "wc": "2029-04-09",
+      "type": "review",
+      "n": 13,
+      "items": [],
+      "note": "Unit 3 refresh: decision-making calculations and ratio analysis"
+     },
+     {
+      "wc": "2029-04-16",
+      "type": "review",
+      "n": 14,
+      "items": [],
+      "note": "Exam technique across Units 3 and 4: evaluation and judgement"
+     },
+     {
+      "wc": "2029-04-23",
+      "type": "review",
+      "n": 15,
+      "items": [],
+      "note": "Personal revision: work from your red and amber topics"
+     }
+    ]
+   }
+  ],
+  "after": "May: revision and study leave. Units 3 and 4 are sat in the May/June 2029 series. Any Unit 1 or 2 resits can be taken in January or June."
+ }
+];

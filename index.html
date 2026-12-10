@@ -357,6 +357,28 @@
   .ragreset{margin-left:auto;font:600 .8rem var(--fsans);color:var(--mute);background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
   .ragreset.arm{color:#fff;background:#d64545;border-color:#d64545}
   .lesson-rag{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.2rem 0 1rem;font-size:.9rem;color:var(--mute)}
+  /* scheme of work */
+  .sow-term{margin-top:1.2rem}
+  .sowtable{width:100%;border-collapse:collapse;font-size:.9rem}
+  .sowtable th{text-align:left;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);padding:.4rem .5rem;border-bottom:2px solid var(--line)}
+  .sowtable td{padding:.6rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+  .sowtable .wk{width:3rem;font-weight:700;color:var(--teal);white-space:nowrap}
+  .sowtable .wc{width:6.5rem;color:var(--mute);white-space:nowrap}
+  .sowtable tr.brk td{background:var(--tile);color:var(--mute);font-style:italic}
+  .sowtable tr.asm td{background:#fff4e8}
+  [data-theme=dark] .sowtable tr.asm td{background:#2a2016}
+  .sowtable tr.now td{box-shadow:inset 0 0 0 9999px rgba(21,112,127,.08)}
+  .nowtag{display:inline-block;margin-left:.35rem;font:700 .68rem var(--fsans);color:#fff;background:var(--orange);border-radius:999px;padding:.08rem .45rem;vertical-align:1px}
+  .sowitem{display:flex;align-items:baseline;gap:.45rem;background:none;border:0;padding:.1rem 0;text-align:left;cursor:pointer;font:inherit;color:var(--ink)}
+  .sowitem:hover .st{color:var(--orange);text-decoration:underline}
+  .sowitem .dot{flex:none;width:.6rem;height:.6rem;border-radius:50%;background:var(--line);transform:translateY(-1px)}
+  .sowitem .dot.r{background:#d64545}.sowitem .dot.a{background:var(--amber)}.sowitem .dot.g{background:var(--green)}
+  .sowitem .sc{font-size:.76rem;font-weight:700;color:var(--orange);white-space:nowrap}
+  .sowitem .st{font-weight:600}
+  .sowitem .sl{font-size:.72rem;font-weight:700;color:var(--teal2);background:var(--teal-s);border-radius:999px;padding:.02rem .4rem}
+  .sownote{font-size:.84rem;color:var(--mute);margin-top:.25rem}
+  .sowtable tr.asm .sownote,.sowtable tr.rev .sownote{margin-top:0;color:var(--ink);font-weight:600}
+  @media (max-width:640px){.sowtable .wc{width:auto}.sowtable th:nth-child(1),.sowtable td.wk{display:none}}
   .empty{border:2px dashed var(--tile-bd);border-radius:14px;padding:2.2rem 1rem;text-align:center;color:var(--mute)}
   .empty h3{color:var(--teal);margin:.3rem 0 .3rem;font-size:1.1rem}
   .empty p{font-size:.88rem;max-width:42ch;margin:.2rem auto 0}
@@ -427,6 +449,7 @@
     if(parts[0]==='lesson'&&parts[1]){const found=findPoint(parts[1]);if(found){renderLesson(found.topic,found.point);return;}}
     if(parts[0]==='exams'&&parts[1]==='cw'&&parts[2]){renderCwExample(parts[2]);return;}
     if(parts[0]==='progress'){renderProgress();return;}
+    if(parts[0]==='calendar'){renderCalendar();return;}
     if(['spec','exams','assess','calendar'].includes(parts[0])){renderUtil(parts[0]);return;}
     renderHome();
   }
@@ -440,7 +463,7 @@
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
       {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
-      {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of learning'},
+      {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of work, week by week'},
     ];
     const builtIds=new Set(D.topics.map(t=>t.id));
     const unitTiles=(D.units||[]).map(u=>{
@@ -930,6 +953,51 @@
   function wireLessonRag(){app.querySelectorAll('.lesson-rag .ragbtns button').forEach(b=>b.onclick=()=>{
     const box=b.parentNode;setRag(box.dataset.id,b.dataset.v);
     box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',RAG[box.dataset.id]===x.dataset.v));});}
+
+  /* ---------- CALENDAR / SCHEME OF WORK ---------- */
+  const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function fmtD(iso){const d=new Date(iso+'T00:00:00');return d.getDate()+' '+MON[d.getMonth()]+' '+String(d.getFullYear()).slice(2);}
+  function pointById(id){for(const u of (D.tracker||[]))for(const t of u.topics)for(const p of t.points)if(p.id===id)return{u,t,p};return null;}
+  let sowYear=null;
+  function renderCalendar(){
+    setCrumb('Calendar');
+    const S=D.sow||[];
+    const today=new Date();today.setHours(0,0,0,0);
+    const inYear=y=>y.terms.some(t=>t.weeks.some(w=>{const s=new Date(w.wc+'T00:00:00');const e=new Date(s);e.setDate(e.getDate()+7);return today>=s&&today<e;}));
+    if(!sowYear) sowYear=(S.find(inYear)||S[0]||{}).id;
+    const Y=S.find(y=>y.id===sowYear)||S[0];
+    const chips=S.map(y=>`<button class="chip ${y.id===Y.id?'on':''}" data-y="${y.id}">${y.label} · ${y.years}</button>`).join('');
+    const terms=Y.terms.map(t=>{
+      const rows=t.weeks.map(w=>{
+        const s=new Date(w.wc+'T00:00:00'),e=new Date(s);e.setDate(e.getDate()+7);
+        const now=today>=s&&today<e;
+        const tag=now?'<span class="nowtag">This week</span>':'';
+        if(w.type==='break') return `<tr class="brk ${now?'now':''}"><td class="wk"></td><td class="wc">${fmtD(w.wc)}${tag}</td><td>${w.note}</td></tr>`;
+        const items=(w.items||[]).map(id=>{const f=pointById(id);if(!f)return '';
+          const v=RAG[id]||'';const hasL=f.p.lesson&&findPoint(f.p.lesson);
+          return `<div><button class="sowitem" data-id="${id}" ${hasL?`data-lesson="${f.p.lesson}"`:''}><span class="dot ${v}" title="${v==='r'?'Red':v==='a'?'Amber':v==='g'?'Green':'Not rated'}"></span><span class="sc">${f.t.code} · ${f.p.n}</span><span class="st">${f.p.title}</span>${hasL?'<span class="sl">Lesson</span>':''}</button></div>`;}).join('');
+        const cls=w.type==='assess'?'asm':w.type==='review'?'rev':'';
+        return `<tr class="${cls} ${now?'now':''}"><td class="wk">${w.n}</td><td class="wc">${fmtD(w.wc)}${tag}</td><td>${items}${w.note?`<div class="sownote">${w.note}</div>`:''}</td></tr>`;
+      }).join('');
+      return `<div class="section sow-term">
+        <div class="section-h"><h2>${t.title}</h2></div>
+        <div style="overflow-x:auto"><table class="sowtable"><thead><tr><th>Week</th><th>Week of</th><th>What we're learning</th></tr></thead><tbody>${rows}</tbody></table></div>
+      </div>`;
+    }).join('');
+    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
+      <div class="page-h"><h1>Calendar</h1><div class="lead">The scheme of work, week by week. Year 12 covers Units 1 and 2, Year 13 covers Units 3 and 4. Tap a topic to open its lesson, or to rate it in My progress. The dot shows your rating.</div></div>
+      <div class="ragtools" style="margin-top:0">${chips}</div>
+      <div class="note" style="margin-top:.8rem"><span>▣</span><div><b>${Y.label} · ${Y.years} · ${Y.units}.</b> Holiday weeks, Ramadan and Eid are estimates until the school calendar is published.</div></div>
+      ${terms}
+      <div class="section"><div class="section-h"><h2>After April</h2><span class="tag">Exams</span></div><p style="margin:.2rem 0 0">${Y.after}</p></div>`;
+    app.querySelectorAll('.chip[data-y]').forEach(b=>b.onclick=()=>{sowYear=b.dataset.y;renderCalendar();});
+    app.querySelectorAll('.sowitem').forEach(b=>b.onclick=()=>{
+      if(b.dataset.lesson){location.hash='lesson/'+b.dataset.lesson;return;}
+      const f=pointById(b.dataset.id);if(f){ragState.unit=f.u.id;ragState.focus=false;}
+      location.hash='progress';
+      setTimeout(()=>{const r=document.getElementById('rag-'+b.dataset.id.replace(/\./g,'-'));if(r){r.classList.add('open');r.scrollIntoView({block:'center'});}},60);
+    });
+  }
 
   route();
 })();
