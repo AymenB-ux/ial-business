@@ -26,6 +26,7 @@
     spec: S(`<rect x="10" y="10" width="28" height="28" rx="3" stroke="${T}" stroke-width="3"/><path d="M16 19 H26 M16 25 H30 M16 31 H23" stroke="${T}" stroke-width="2.5" stroke-linecap="round"/><path d="M30 29 L33 32 L39 25" stroke="${O}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`),
     paper: S(`<rect x="12" y="8" width="24" height="32" rx="3" stroke="${T}" stroke-width="3"/><path d="M18 17 H30 M18 23 H30 M18 29 H26" stroke="${T}" stroke-width="2.5" stroke-linecap="round"/><circle cx="33" cy="12" r="5" fill="${O}"/>`),
     check: S(`<rect x="10" y="10" width="28" height="28" rx="5" stroke="${T}" stroke-width="3"/><path d="M17 24 L22 29 L32 18" stroke="${O}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`),
+    rag: S(`<circle cx="13" cy="24" r="6.5" fill="#d64545"/><circle cx="24" cy="24" r="6.5" fill="var(--amber)"/><circle cx="35" cy="24" r="6.5" fill="var(--green)"/><path d="M8 36 H40" stroke="${T}" stroke-width="3" stroke-linecap="round"/>`),
     calendar: S(`<rect x="9" y="12" width="30" height="27" rx="3" stroke="${T}" stroke-width="3"/><path d="M9 20 H39" stroke="${T}" stroke-width="3"/><path d="M16 9 V15 M32 9 V15" stroke="${O}" stroke-width="3" stroke-linecap="round"/><rect x="15" y="25" width="5" height="5" rx="1" fill="${O}"/>`),
   };
 })();

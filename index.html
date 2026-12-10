@@ -316,6 +316,47 @@
   .lvl.l3{border-left:4px solid var(--green)} .lvl.l2{border-left:4px solid var(--amber)} .lvl.l1{border-left:4px solid var(--coral)}
   .runbtns{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
 
+  /* RAG tracker */
+  .rag-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.6rem;margin:.2rem 0 1rem}
+  .rag-key div{font-size:.86rem;border-radius:10px;padding:.6rem .75rem;border:1px solid var(--line);background:var(--card)}
+  .rag-key b{display:inline-block;margin-right:.3rem}
+  .rk-r b{color:#d64545}.rk-a b{color:#b97a14}.rk-g b{color:var(--green)}
+  .ragbar{display:flex;height:12px;border-radius:999px;overflow:hidden;background:var(--line);margin:.35rem 0}
+  .ragbar span{display:block;height:100%}
+  .rb-r{background:#d64545}.rb-a{background:var(--amber)}.rb-g{background:var(--green)}
+  .ragsum{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.84rem;color:var(--mute)}
+  .ragsum i{display:inline-block;width:.7rem;height:.7rem;border-radius:3px;margin-right:.3rem;vertical-align:-1px}
+  .ragtools{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.9rem 0 .2rem}
+  .chip{border:1px solid var(--tile-bd);background:var(--tile);color:var(--teal);border-radius:999px;padding:.32rem .8rem;font:600 .82rem var(--fsans);cursor:pointer}
+  .chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+  [data-theme=dark] .chip.on{color:#0f151a}
+  .ragtopic{margin-top:1rem}
+  .ragtopic h3{font-size:1.05rem;margin-bottom:.35rem}
+  .ragtopic h3 .spec-code{font-family:var(--fsans);font-size:.8rem;color:var(--orange);margin-right:.4rem}
+  .ragrow{border:1px solid var(--line);border-radius:12px;margin-bottom:.5rem;background:var(--card);border-left:6px solid var(--line)}
+  .ragrow.r{border-left-color:#d64545}.ragrow.a{border-left-color:var(--amber)}.ragrow.g{border-left-color:var(--green)}
+  .ragrow-h{display:flex;align-items:center;gap:.6rem;padding:.55rem .7rem}
+  .ragrow-t{flex:1;min-width:0;cursor:pointer}
+  .ragrow-t .n{font-size:.75rem;color:var(--mute);font-weight:700}
+  .ragrow-t .tt{font-weight:600;line-height:1.25}
+  .ragrow-t .tt::after{content:' ▾';color:var(--mute);font-size:.8em}
+  .ragrow.open .ragrow-t .tt::after{content:' ▴'}
+  .ragbtns{display:flex;gap:.3rem;flex:none}
+  .ragbtns button{width:2.2rem;height:2.2rem;border-radius:9px;border:2px solid var(--line);background:var(--card);font:700 .85rem var(--fsans);cursor:pointer;color:var(--mute)}
+  .ragbtns button[data-v=r]:hover,.ragbtns button[data-v=r].on{border-color:#d64545}
+  .ragbtns button[data-v=a]:hover,.ragbtns button[data-v=a].on{border-color:var(--amber)}
+  .ragbtns button[data-v=g]:hover,.ragbtns button[data-v=g].on{border-color:var(--green)}
+  .ragbtns button[data-v=r].on{background:#d64545;color:#fff}
+  .ragbtns button[data-v=a].on{background:var(--amber);color:#fff}
+  .ragbtns button[data-v=g].on{background:var(--green);color:#fff}
+  .ragrow-b{display:none;padding:0 .9rem .8rem 1rem;font-size:.9rem}
+  .ragrow.open .ragrow-b{display:block}
+  .ragrow-b ul{margin:.2rem 0 .5rem 1.1rem;padding:0}
+  .ragrow-b li{margin:.2rem 0}
+  .raglink{font-size:.84rem;font-weight:700;color:var(--orange);background:none;border:0;padding:0;cursor:pointer}
+  .ragreset{margin-left:auto;font:600 .8rem var(--fsans);color:var(--mute);background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
+  .ragreset.arm{color:#fff;background:#d64545;border-color:#d64545}
+  .lesson-rag{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.2rem 0 1rem;font-size:.9rem;color:var(--mute)}
   .empty{border:2px dashed var(--tile-bd);border-radius:14px;padding:2.2rem 1rem;text-align:center;color:var(--mute)}
   .empty h3{color:var(--teal);margin:.3rem 0 .3rem;font-size:1.1rem}
   .empty p{font-size:.88rem;max-width:42ch;margin:.2rem auto 0}
@@ -385,6 +426,7 @@
     if(parts[0]&&parts[0].indexOf('t')===0&&parts.length===1){const t=D.topics.find(x=>x.id===parts[0]);if(t){renderTopic(t);return;}}
     if(parts[0]==='lesson'&&parts[1]){const found=findPoint(parts[1]);if(found){renderLesson(found.topic,found.point);return;}}
     if(parts[0]==='exams'&&parts[1]==='cw'&&parts[2]){renderCwExample(parts[2]);return;}
+    if(parts[0]==='progress'){renderProgress();return;}
     if(['spec','exams','assess','calendar'].includes(parts[0])){renderUtil(parts[0]);return;}
     renderHome();
   }
@@ -396,6 +438,7 @@
     const util=[
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
+      {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
       {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of learning'},
     ];
@@ -500,6 +543,7 @@
       <div class="lesson-hero">${ic(p.icon,'lic')}
         <div><div class="lcode">${p.code} · ${p.heading}</div><h1>${p.heading}</h1></div></div>
       <div class="keydef">${p.keydef||''}</div>
+      ${lessonRagHtml(p.slug)}
       <div class="cols">
         <div class="col"><div class="col-h"><h2>Slides</h2><span class="tag">Lessons</span></div>${slidesCol}</div>
         <div class="col"><div class="col-h"><h2>Worksheet</h2><span class="tag">Booklet</span></div>${wsCol}</div>
@@ -512,6 +556,7 @@
     if(nSlides) document.getElementById('openSlides').onclick=()=>openSlides(p);
     if(nWs) document.getElementById('openWs').onclick=()=>openWs(p);
     app.querySelectorAll('.ansbtn').forEach(b=>b.onclick=()=>openExam(p.slug,b.dataset.ex,t,p));
+    wireLessonRag();
   }
   function exShort(ex){const q=ex.title||ex.question;return q.length>70?q.slice(0,68)+'…':q;}
 
@@ -822,6 +867,69 @@
       <div class="reslist">${rows}</div>
     </div>`;
   }
+
+  /* ---------- RAG PROGRESS TRACKER ---------- */
+  const RAG_KEY='iab-rag-v1';
+  let RAG={};try{RAG=JSON.parse(localStorage.getItem(RAG_KEY)||'{}')||{};}catch(e){RAG={};}
+  function saveRag(){try{localStorage.setItem(RAG_KEY,JSON.stringify(RAG));}catch(e){}}
+  const ragState={unit:'all',focus:false};
+  function allPoints(units){const a=[];(units||D.tracker||[]).forEach(u=>u.topics.forEach(t=>t.points.forEach(p=>a.push(p))));return a;}
+  function ragCounts(pts){const c={r:0,a:0,g:0,n:0};pts.forEach(p=>{const v=RAG[p.id];c[v||'n']++;});return c;}
+  function ragBar(c){const tot=c.r+c.a+c.g+c.n||1;
+    return `<div class="ragbar">${['r','a','g'].map(k=>c[k]?`<span class="rb-${k}" style="width:${c[k]/tot*100}%"></span>`:'').join('')}</div>`;}
+  function ragSum(c){return `<div class="ragsum"><span><i class="rb-r"></i>${c.r} red</span><span><i class="rb-a"></i>${c.a} amber</span><span><i class="rb-g"></i>${c.g} green</span><span><i style="background:var(--line)"></i>${c.n} not rated</span></div>`;}
+  function ragBtns(id){const v=RAG[id]||'';
+    return `<div class="ragbtns" data-id="${id}">${[['r','R','Red'],['a','A','Amber'],['g','G','Green']].map(([k,l,t])=>`<button data-v="${k}" class="${v===k?'on':''}" title="${t}" aria-label="${t}">${l}</button>`).join('')}</div>`;}
+  function setRag(id,v){if(RAG[id]===v)delete RAG[id];else RAG[id]=v;saveRag();}
+  function renderProgress(){
+    setCrumb('My progress');
+    const T=D.tracker||[];
+    const units=ragState.unit==='all'?T:T.filter(u=>u.id===ragState.unit);
+    const all=ragCounts(allPoints(T));
+    const chips=[['all','All units'],...T.map(u=>[u.id,u.code])].map(([id,l])=>`<button class="chip ${ragState.unit===id?'on':''}" data-unit="${id}">${l}</button>`).join('');
+    const body=units.map(u=>{
+      const c=ragCounts(allPoints([u]));
+      const topics=u.topics.map(t=>{
+        const rows=t.points.filter(p=>!ragState.focus||RAG[p.id]!=='g').map(p=>{
+          const v=RAG[p.id]||'';
+          const lk=p.lesson&&findPoint(p.lesson)?`<button class="raglink" data-lesson="${p.lesson}">Open the lesson ›</button>`:'';
+          return `<div class="ragrow ${v}" id="rag-${p.id.replace(/\./g,'-')}">
+            <div class="ragrow-h"><div class="ragrow-t"><div class="n">${t.code} · ${p.n}</div><div class="tt">${p.title}</div></div>${ragBtns(p.id)}</div>
+            <div class="ragrow-b"><b>What you need to know</b><ul>${p.know.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>${lk}</div>
+          </div>`;}).join('');
+        return rows?`<div class="ragtopic"><h3><span class="spec-code">${t.code}</span>${t.title}</h3>${rows}</div>`:'';
+      }).join('');
+      return `<div class="section">
+        <div class="section-h"><h2>${u.code} · ${u.title}</h2><span class="tag">${u.qual}</span></div>
+        ${ragBar(c)}${ragSum(c)}
+        ${topics||'<p class="intro">Everything here is green. Nice.</p>'}
+      </div>`;
+    }).join('');
+    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
+      <div class="page-h"><h1>My progress</h1><div class="lead">Rate every topic Red, Amber or Green, then revise the reds and ambers first. Tap a topic to see what you need to know. Your ratings save on this device.</div></div>
+      <div class="rag-key"><div class="rk-r"><b>RED</b>I can't explain or apply this yet. Full revision.</div><div class="rk-a"><b>AMBER</b>I get the idea but I make mistakes. Needs practice.</div><div class="rk-g"><b>GREEN</b>I could answer an exam question on this. Light review.</div></div>
+      <div class="section"><div class="section-h"><h2>Whole course</h2><span class="tag">${all.r+all.a+all.g} of ${all.r+all.a+all.g+all.n} rated</span></div>
+        ${ragBar(all)}${ragSum(all)}
+        <div class="ragtools">${chips}<button class="chip ${ragState.focus?'on':''}" id="ragFocus">Hide greens</button><button class="ragreset" id="ragReset">Reset</button></div>
+        <p style="font-size:.84rem;color:var(--mute);margin:.7rem 0 0">Re-rate every few weeks. Topics can move both ways, so be honest.</p></div>
+      ${body}`;
+    app.querySelectorAll('.chip[data-unit]').forEach(b=>b.onclick=()=>{ragState.unit=b.dataset.unit;renderProgress();});
+    document.getElementById('ragFocus').onclick=()=>{ragState.focus=!ragState.focus;renderProgress();};
+    const rs=document.getElementById('ragReset');
+    rs.onclick=()=>{if(rs.classList.contains('arm')){RAG={};saveRag();renderProgress();}else{rs.classList.add('arm');rs.textContent='Tap again to clear all';setTimeout(()=>{if(rs.isConnected){rs.classList.remove('arm');rs.textContent='Reset';}},4000);}};
+    app.querySelectorAll('.ragrow-t').forEach(el=>el.onclick=()=>el.closest('.ragrow').classList.toggle('open'));
+    app.querySelectorAll('.raglink').forEach(b=>b.onclick=()=>{location.hash='lesson/'+b.dataset.lesson;});
+    app.querySelectorAll('.ragbtns button').forEach(b=>b.onclick=()=>{
+      const id=b.parentNode.dataset.id;setRag(id,b.dataset.v);
+      const y=window.scrollY,open=[...app.querySelectorAll('.ragrow.open')].map(r=>r.id);
+      renderProgress();open.forEach(i=>{const r=document.getElementById(i);if(r)r.classList.add('open');});window.scrollTo(0,y);});
+  }
+  function lessonPointFor(slug){return allPoints().find(p=>p.lesson===slug);}
+  function lessonRagHtml(slug){const p=lessonPointFor(slug);if(!p)return '';
+    return `<div class="lesson-rag"><span><b>How confident are you?</b></span>${ragBtns(p.id)}<button class="raglink" onclick="location.hash='progress'">See all my progress ›</button></div>`;}
+  function wireLessonRag(){app.querySelectorAll('.lesson-rag .ragbtns button').forEach(b=>b.onclick=()=>{
+    const box=b.parentNode;setRag(box.dataset.id,b.dataset.v);
+    box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',RAG[box.dataset.id]===x.dataset.v));});}
 
   route();
 })();
