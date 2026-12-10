@@ -124,6 +124,9 @@
   .subcard .scm{font-size:.84rem;color:var(--mute);margin-top:.2rem}
   .subcard.static{cursor:default}
   .subcard.static:hover{border-color:var(--tile-bd)}
+  .mpgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.8rem}
+  .mpgrid .subcard{margin-bottom:0}
+  .mpscore{display:inline-block;margin-left:.4rem;padding:.05rem .5rem;border-radius:999px;background:var(--teal);color:#fff;font-family:var(--fsans,inherit);font-size:.8rem;vertical-align:middle}
 
   .section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
     padding:1.2rem;margin-bottom:1.3rem}
@@ -682,6 +685,7 @@
       <div class="page-h"><h1>${titles[which]}</h1>${lead}</div>${body}`;
     if(which==='exams'){
       app.querySelectorAll('.cwbtn[data-cw]').forEach(b=>b.onclick=()=>{location.hash='exams/cw/'+b.dataset.cw;});
+      app.querySelectorAll('.mpbtn[data-mp]').forEach(b=>b.onclick=()=>openModelPaper(b.dataset.mp));
     }
   }
   function renderCwExample(slug){
@@ -782,7 +786,28 @@
         </table></div>
         <p style="font-size:.86rem;color:var(--mute);margin-top:.9rem">Every answer builds chains from the extract: <b>point → because → this means → therefore</b>. From 8 marks up, finish with a judgement — <i>“it depends on…”</i>.</p>
       </div>
+      ${modelPapersHtml()}
       ${pearsonHtml()}`;
+  }
+  function modelPapersHtml(){
+    const mps=(D.modelPapers||[]);
+    if(!mps.length) return '';
+    const cards=mps.map(m=>`<button class="subcard mpbtn" data-mp="${m.id}">
+        <div class="sct">${m.title} <span class="mpscore">${m.score}/${m.out}</span></div>
+        <div class="scm">${m.sub} · ${m.pages} pages</div></button>`).join('');
+    return `<div class="section">
+      <div class="section-h"><h2>Model papers</h2><span class="tag">Real Unit 1 scripts</span></div>
+      <div class="intro">Two complete WBS11 papers written by students, with names removed. Read how high-scoring answers are built: the chains, the use of the extract, and the judgements at the end.</div>
+      <div class="mpgrid">${cards}</div>
+    </div>`;
+  }
+  function openModelPaper(id){
+    const m=(D.modelPapers||[]).find(x=>x.id===id);if(!m)return;
+    document.getElementById('ovPill').textContent='Model paper';
+    document.getElementById('ovTitle').textContent=`${m.title} · ${m.score}/${m.out}`;
+    let imgs='';for(let i=0;i<m.pages;i++)imgs+=`<img src="${m.base}/p${String(i+1).padStart(2,'0')}.jpg" alt="Page ${i+1}" loading="lazy">`;
+    document.getElementById('ovBody').innerHTML=`<div class="note"><span>📄</span><div><b>${m.pages} pages.</b> ${m.sub}</div></div><div class="wspages">${imgs}</div>`;
+    ovKey=null;showOv();
   }
   function pearsonHtml(){
     const links=(D.pearsonLinks||[]);

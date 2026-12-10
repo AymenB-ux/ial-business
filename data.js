@@ -389,3 +389,10 @@ window.HUB_DATA = {
     ],
   }
 };
+
+window.HUB_DATA.modelPapers = [
+  { id:"mp_2026_jan", title:"January 2026 · WBS11/01", score:61, out:80, base:"assets/model_papers/mp_2026_jan", pages:16,
+    sub:"Full student script, marked. Sections: A 23/30 · B 24/30 · C 14/20." },
+  { id:"mp_2025_jan", title:"January 2025 · WBS11/01", score:62, out:80, base:"assets/model_papers/mp_2025_jan", pages:16,
+    sub:"Full student script with the examiner's annotations. Sections: A 25/30 · B 21/30 · C 16/20." }
+];
