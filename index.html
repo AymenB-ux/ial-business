@@ -380,6 +380,35 @@
   .sownote{font-size:.84rem;color:var(--mute);margin-top:.25rem}
   .sowtable tr.asm .sownote,.sowtable tr.rev .sownote{margin-top:0;color:var(--ink);font-weight:600}
   @media (max-width:640px){.sowtable .wc{width:auto}.sowtable th:nth-child(1),.sowtable td.wk{display:none}}
+  /* answer-building sheet */
+  .xs-call{border-radius:12px;padding:.8rem 1rem;margin:.8rem 0;font-size:.92rem;line-height:1.5}
+  .xs-call b.h{display:block;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.2rem}
+  .xs-start{background:var(--teal-s);border:1px solid var(--tile-bd)}
+  .xs-warn{background:#fff4e8;border:1px solid #f3d3b0}
+  .xs-warn b.h{color:var(--orange)}
+  .xs-tip{background:var(--green-s);border:1px solid #bfe5d3}
+  .xs-tip b.h{color:var(--green)}
+  [data-theme=dark] .xs-warn{background:#2a2016;border-color:#4a3520}
+  [data-theme=dark] .xs-tip{border-color:#1f4a3c}
+  .xs-sub{font-family:var(--fserif);font-size:1.15rem;font-weight:700;color:var(--teal);margin:1.4rem 0 .15rem}
+  .xs-subl{font-size:.86rem;color:var(--mute);margin:0 0 .6rem}
+  .xs-grid{display:grid;gap:.5rem}
+  .xs-row{display:grid;grid-template-columns:3.2rem 11rem 1fr;gap:.8rem;align-items:start;border:1px solid var(--line);border-radius:12px;padding:.65rem .8rem;background:var(--card)}
+  .xs-l{font:800 1.25rem var(--fserif);color:#fff;background:var(--teal);border-radius:10px;text-align:center;padding:.35rem 0}
+  .xs-n{font-weight:700;line-height:1.25}.xs-n small{display:block;font-weight:400;color:var(--mute);font-size:.8rem}
+  .xs-d{font-size:.9rem}
+  .xs-weak{color:var(--mute)}.xs-weak b{color:#d64545}.xs-strong b{color:var(--green)}
+  .xs-para{border-left:5px solid var(--teal2);background:var(--card);border-radius:0 12px 12px 0;padding:.8rem 1rem;font-size:.95rem;line-height:1.7;border:1px solid var(--line);border-left-width:5px}
+  .pc-p{background:#e5eefc}.pc-e{background:#fde9d6}.pc-a{background:#e1f5ea}.pc-c{background:#f1e4fb}
+  [data-theme=dark] .pc-p{background:#1d2c48}[data-theme=dark] .pc-e{background:#3a2a19}[data-theme=dark] .pc-a{background:#173326}[data-theme=dark] .pc-c{background:#2e2140}
+  .xs-para span{border-radius:4px;padding:.05rem .15rem}
+  .xs-types{display:grid;grid-template-columns:repeat(6,minmax(150px,1fr));gap:.5rem;overflow-x:auto}
+  .xs-t{border:1px solid var(--line);border-radius:12px;padding:.7rem;background:var(--card);font-size:.86rem}
+  .xs-t .mk{font:700 1.05rem var(--fserif);color:var(--teal)}
+  .xs-t .cw{font-weight:700;color:var(--orange);margin:.1rem 0 .3rem}
+  .xs-t .lv{font-size:.76rem;color:var(--mute);margin-bottom:.4rem}
+  .xs-t ol{margin:0;padding-left:1.1rem}.xs-t li{margin:.15rem 0}
+  @media (max-width:700px){.xs-row{grid-template-columns:2.6rem 1fr}.xs-row .xs-d{grid-column:1/-1}.xs-types{grid-template-columns:repeat(6,170px)}}
   .empty{border:2px dashed var(--tile-bd);border-radius:14px;padding:2.2rem 1rem;text-align:center;color:var(--mute)}
   .empty h3{color:var(--teal);margin:.3rem 0 .3rem;font-size:1.1rem}
   .empty p{font-size:.88rem;max-width:42ch;margin:.2rem auto 0}
@@ -410,9 +439,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796894582"></script>
-<script src="data.js?v=1796894582"></script>
-<script src="icons.js?v=1796894582"></script>
+<script src="assets.js?v=1796894834"></script>
+<script src="data.js?v=1796894834"></script>
+<script src="icons.js?v=1796894834"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -855,8 +884,74 @@
         </table></div>
         <p style="font-size:.86rem;color:var(--mute);margin-top:.9rem">Every answer builds chains from the extract: <b>point → because → this means → therefore</b>. From 8 marks up, finish with a judgement — <i>“it depends on…”</i>.</p>
       </div>
+      ${answerSheetHtml()}
       ${modelPapersHtml()}
       ${pearsonHtml()}`;
+  }
+  function answerSheetHtml(){
+    const row=(l,n,s,d)=>`<div class="xs-row"><div class="xs-l">${l}</div><div class="xs-n">${n}<small>${s}</small></div><div class="xs-d">${d}</div></div>`;
+    const mops=(l,n,s,weak,strong)=>row(l,n,s,`<div class="xs-weak"><b>Generic (weak):</b> “${weak}”</div><div class="xs-strong"><b>Using MOPS (strong):</b> “${strong}”</div>`);
+    const types=[
+      ['2 marks','Define','Knowledge only',['A precise definition','Add a short example if it helps','No chain, no judgement']],
+      ['4 marks','Calculate','Knowledge · Application · Analysis',['Write the formula','Pull the right figures from the extract','Show every step of working','Answer with units (%, $, units)']],
+      ['6 marks','Analyse','K2 · App2 · An2 · no judgement',['Definition','PEAC: point 1','PEAC: point 2','NO conclusion or judgement']],
+      ['8 marks','Discuss','3 levels',['Definition','PEACH: point 1','PEACH: point 2','Short supported judgement']],
+      ['10 marks','Assess','4 levels',['Definition','PEAC: for','PEAC: counterbalance','AJIM conclusion','Use 1+ element of MOPS']],
+      ['20 marks','Evaluate','4 levels',['Definition','Option 1: for + counter','Option 2: for + counter','AJIM conclusion','Use 2+ elements of MOPS']]
+    ].map(([m,c,lv,steps])=>`<div class="xs-t"><div class="mk">${m} · ~${TIMING[parseInt(m)]} min</div><div class="cw">${c}…</div><div class="lv">${lv}</div><ol>${steps.map(s=>`<li>${s}</li>`).join('')}</ol></div>`).join('');
+    return `<div class="section">
+      <div class="section-h"><h2>How to build every answer</h2><span class="tag">MOPS · PEAC · AJIM</span></div>
+      <div class="xs-call xs-start"><b class="h">Start here</b>Two ideas run through everything below. <b>One:</b> the marks are in the analysis and evaluation, not the knowledge, so never stop at a definition. <b>Two:</b> every point must be about <b>the business in front of you</b>, not businesses in general. That second idea is what MOPS is for.</div>
+
+      <div class="xs-sub">The four things every long answer needs</div>
+      <p class="xs-subl">These are the four marking strands. The marks come from all four.</p>
+      <div class="xs-grid">
+        ${row('K','Knowledge','Show you know it','Define the key term in the question. Bring in a model or theory where it helps (e.g. Ansoff, break-even).')}
+        ${row('App','Application','Make it about THIS business','Use the extract. Refer to the actual firm, its numbers, its market. This is where MOPS lives.')}
+        ${row('An','Analysis','Follow it through','Build a chain of consequences: this means… which leads to… therefore… End with an effect on the business.')}
+        ${row('Ev','Evaluation','Weigh it and judge','Give the other side, then decide which matters more and why. Say what it depends on. Only in 8 mark questions and above.')}
+      </div>
+      <div class="xs-call xs-warn"><b class="h">The thing that catches people out</b>In 10 and 20 mark answers the top levels need developed chains and a supported judgement. A perfect definition with no chain and no judgement stays in Level 1, however good it is. Spend your time where the marks are.</div>
+
+      <div class="xs-sub">MOPS: how to make a point about the actual business</div>
+      <p class="xs-subl">MOPS is a checklist of four things to look for in the extract. Before you judge anything, ask what the extract told you about each one. You don't need all four every time: use the one or two that matter most for the question.</p>
+      <div class="xs-grid">
+        ${mops('M','Market','What market? Growing? Competitive?','The business could raise its price.','Because the market is highly competitive with three larger rivals, raising the price risks losing customers to them.')}
+        ${mops('O','Objectives','What does this firm want? Owner? Ethos?','This would increase profit.','The founder’s objective is independence, not fast growth, so a strategy that dilutes control may not suit her aims.')}
+        ${mops('P','Product / service','What do they sell? Premium? Mass?','Demand might fall.','As the product is a premium, non-essential luxury, demand is income elastic, so a downturn hits this firm harder than a budget rival.')}
+        ${mops('S','Situation','Size, resources, finances, external world?','The business should invest.','With only $20,000 cash and high existing debt, the firm may not be able to fund the investment without risky borrowing.')}
+      </div>
+      <div class="xs-call xs-tip"><b class="h">The one move to remember</b>Make your point, then add <b>“because [something from the extract]”</b>. That word <i>because</i>, followed by a real detail, is the whole of application. If you can’t say “because”, you’re being generic.</div>
+
+      <div class="xs-sub">PEAC: how to build one paragraph</div>
+      <p class="xs-subl">Every analysis paragraph, whatever the question, follows these four letters.</p>
+      <div class="xs-grid">
+        ${row('P','Point','','State your point in one sentence. “One benefit/drawback is…”')}
+        ${row('E','Explain','','Say what it means and why. Bring in a definition or theory if it helps.')}
+        ${row('A','Apply','','Tie it to the extract using MOPS: “…because [detail from the extract]”.')}
+        ${row('C','Chain','Consequence','Follow it through to an effect on the business: this means… which leads to… therefore…')}
+      </div>
+      <p class="xs-subl" style="margin-top:.9rem"><b>One PEAC paragraph</b> (the colours show each letter):</p>
+      <div class="xs-para"><span class="pc-p">One drawback of a niche market is that it is small.</span> <span class="pc-e">A niche means a limited number of potential customers.</span> <span class="pc-a">Vi-Spring’s bed sells for £80,000, so only the very wealthy can afford it and its market is tiny (MOPS: Product).</span> <span class="pc-c">This means sales volumes are limited, which leads to lower revenue and little room to grow, therefore the firm depends heavily on a small group of buyers.</span></div>
+      <div class="xs-call xs-start"><b class="h">What about PEACH?</b>PEACH is PEAC with an H on the end: a mini judgement (“However, this is more/less significant because…”). Use it in 8 mark Discuss answers so you evaluate as you go.</div>
+
+      <div class="xs-sub">AJIM: how to write the conclusion</div>
+      <p class="xs-subl">The conclusion carries the evaluation marks. This is how you land it.</p>
+      <div class="xs-grid">
+        ${row('A','Answer','Answer the actual question','“On balance, the most significant… is…” / “On balance, the business should…”')}
+        ${row('J','Justify','Say why, using the extract','“…because, as the extract shows, [MOPS detail], this outweighs…”')}
+        ${row('I','It depends','Name what the judgement rests on','“However, this depends on… [how the market reacts / whether costs stay stable].”')}
+        ${row('M','MOPS / magnitude','Anchor it to the business, short vs long run','“In the short run… but in the long run…” / “Given this firm’s [size / objective / market]…”')}
+      </div>
+      <div class="xs-call xs-warn"><b class="h">The most common wasted sentence</b>“It depends” on its own scores nothing. “It depends on X, and here is which way I would go, and why” is a judgement. Always commit to a side.</div>
+      <div class="xs-call xs-tip"><b class="h">Do this</b>Plan your conclusion before you start writing. Decide your answer and your “however” first, so the whole essay drives towards it and you never run out of time before the marks-heavy part.</div>
+
+      <div class="xs-sub">Putting it together, by question type</div>
+      <p class="xs-subl">Same building blocks, assembled differently depending on the marks. Swipe sideways on a phone.</p>
+      <div class="xs-types">${types}</div>
+      <div class="xs-call xs-start"><b class="h">Before you write anything</b>Read the <b>command word</b> and do what it says. <b>Analyse</b> = developed chains, no judgement. <b>Discuss</b> and <b>Assess</b> = both sides and a judgement. <b>Evaluate</b> = both sides, weigh the options and give a firm recommendation. Then read the <b>direction</b>: “benefits”, “risks”, “two factors”. Answering the wrong direction is the easiest way to lose half the marks.</div>
+      <div class="xs-call xs-warn"><b class="h">Timing</b>Each paper is 80 marks in 2 hours, so allow about <b>1.5 minutes per mark</b>. If you’re still on the 8 marker after 15 minutes, you’re borrowing time from the 20 marker, where far more marks are waiting.</div>
+    </div>`;
   }
   function modelPapersHtml(){
     const mps=(D.modelPapers||[]);
