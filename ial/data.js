@@ -40,12 +40,18 @@ window.HUB_DATA = {
     },
     {
       id: "t13", code: "1.3.3", title: "Marketing mix & strategy",
-      blurb: "Objectives, strategy & product design", icon: "mix",
+      blurb: "Product, pricing, promotion, place & strategy", icon: "mix",
       points: [
-        { code: "1.3.3", heading: "Marketing objectives & strategy", slug: "1_3_3_1_objectives", icon:"flag",
-          keydef: "Marketing objectives are measurable goals (e.g. grow market share); strategy is the plan to reach them across the market." },
         { code: "1.3.3", heading: "Product & service design", slug: "1_3_3_2_design", icon:"design",
           keydef: "The design mix balances function, aesthetics and cost — and increasingly, social and environmental trends." },
+        { code: "1.3.3", heading: "Pricing strategies", slug: "1_3_3_3_pricing", icon:"wallet",
+          keydef: "A pricing strategy (cost plus, skimming, penetration and others) sets the price to fit the product, the market and the firm's goal." },
+        { code: "1.3.3", heading: "Promotion & branding", slug: "1_3_3_4_promotion", icon:"flag",
+          keydef: "Promotion communicates with customers (above and below the line); branding gives a product an identity that adds value and lowers PED." },
+        { code: "1.3.3", heading: "Distribution (place)", slug: "1_3_3_5_distribution", icon:"shop",
+          keydef: "Distribution is the route a product takes to the customer — direct or through intermediaries, in shops or online." },
+        { code: "1.3.3", heading: "Marketing strategy", slug: "1_3_3_1_objectives", icon:"mix",
+          keydef: "A marketing strategy manages products over time (product life cycle, Boston matrix) and chooses mass or niche to meet objectives." },
       ]
     },
   ],
