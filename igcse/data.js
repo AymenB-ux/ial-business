@@ -10,6 +10,8 @@ window.HUB_DATA = {
   "sheet": "igcse",
   "unitWord": "topic",
   "subWord": "section",
+  "mpTag": "Real 4BS1 scripts",
+  "mpIntro": "Six complete IGCSE Business papers written by students, with names removed. Look at how the high-scoring answers use the case study, build chains and reach a decision in the 9 and 12 markers.",
   "cwFoot": "Every longer answer builds chains: <b>point → this means → this leads to → therefore</b>. In 9 and 12 mark questions, finish with an AJKO conclusion that picks a side.",
   "timing": {
    "1": 1,
@@ -552,7 +554,7 @@ window.HUB_DATA = {
   }
  ],
  "exams": {},
- "modelPapers": [],
+ "modelPapers": [{"id": "mp_2025jun_p1", "title": "Summer 2025 · Paper 1 (4BS1/01R)", "score": 70, "out": 80, "base": "assets/model_papers/mp_2025jun_p1", "pages": 20, "sub": "Full student script. Investigating small businesses."}, {"id": "mp_2025jun_p2", "title": "Summer 2025 · Paper 2 (4BS1/02R)", "score": 60, "out": 80, "base": "assets/model_papers/mp_2025jun_p2", "pages": 20, "sub": "Full student script. Investigating large businesses."}, {"id": "mp_2024nov_p1", "title": "November 2024 · Paper 1 (4BS1/01)", "score": 64, "out": 80, "base": "assets/model_papers/mp_2024nov_p1", "pages": 22, "sub": "Full student script. Investigating small businesses."}, {"id": "mp_2024nov_p2", "title": "November 2024 · Paper 2 (4BS1/02)", "score": 64, "out": 80, "base": "assets/model_papers/mp_2024nov_p2", "pages": 24, "sub": "Full student script. Investigating large businesses."}, {"id": "mp_2024jun_p1", "title": "Summer 2024 · Paper 1 (4BS1/01R)", "score": 70, "out": 80, "base": "assets/model_papers/mp_2024jun_p1", "pages": 20, "sub": "Full student script. Investigating small businesses."}, {"id": "mp_2024jun_p2", "title": "Summer 2024 · Paper 2 (4BS1/02R)", "score": 65, "out": 80, "base": "assets/model_papers/mp_2024jun_p2", "pages": 20, "sub": "Full student script. Investigating large businesses."}],
  "tracker": [
   {
    "id": "u1",

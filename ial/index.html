@@ -464,9 +464,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796963286"></script>
-<script src="data.js?v=1796963286"></script>
-<script src="icons.js?v=1796963286"></script>
+<script src="assets.js?v=1796964154"></script>
+<script src="data.js?v=1796964154"></script>
+<script src="icons.js?v=1796964154"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -1041,8 +1041,8 @@
         <div class="sct">${m.title} <span class="mpscore">${m.score}/${m.out}</span></div>
         <div class="scm">${m.sub} · ${m.pages} pages</div></button>`).join('');
     return `<div class="section">
-      <div class="section-h"><h2>Model papers</h2><span class="tag">Real Unit 1 scripts</span></div>
-      <div class="intro">Two complete WBS11 papers written by students, with names removed. Read how high-scoring answers are built: the chains, the use of the extract, and the judgements at the end.</div>
+      <div class="section-h"><h2>Model papers</h2><span class="tag">${(D.ui||{}).mpTag||'Real Unit 1 scripts'}</span></div>
+      <div class="intro">${(D.ui||{}).mpIntro||'Two complete WBS11 papers written by students, with names removed. Read how high-scoring answers are built: the chains, the use of the extract, and the judgements at the end.'}</div>
       <div class="mpgrid">${cards}</div>
     </div>`;
   }
