@@ -1236,3 +1236,455 @@ window.HUB_DATA = {
   }
  ]
 };
+
+window.HUB_DATA.revision = {
+ "banks": [
+  {
+   "id": "rqcalc",
+   "label": "Calculation questions",
+   "cw": "“Calculate…”",
+   "marks": 2,
+   "count": 77,
+   "pages": 78,
+   "recipe": "the calculation recipe",
+   "sections": [
+    {
+     "unit": 1,
+     "title": "Business activity and influences on business",
+     "q": [
+      1,
+      7
+     ],
+     "from": 2,
+     "to": 8
+    },
+    {
+     "unit": 2,
+     "title": "People in business",
+     "q": [
+      8,
+      15
+     ],
+     "from": 9,
+     "to": 16
+    },
+    {
+     "unit": 3,
+     "title": "Business finance",
+     "q": [
+      16,
+      63
+     ],
+     "from": 17,
+     "to": 64
+    },
+    {
+     "unit": 4,
+     "title": "Marketing",
+     "q": [
+      64,
+      76
+     ],
+     "from": 65,
+     "to": 77
+    },
+    {
+     "unit": 5,
+     "title": "Business operations",
+     "q": [
+      77,
+      77
+     ],
+     "from": 78,
+     "to": 78
+    }
+   ]
+  },
+  {
+   "id": "rq3",
+   "label": "3-mark questions",
+   "cw": "“Explain one…”",
+   "marks": 3,
+   "count": 100,
+   "pages": 39,
+   "recipe": "the 3-mark recipe",
+   "sections": [
+    {
+     "unit": 1,
+     "title": "Business activity and influences on business",
+     "q": [
+      1,
+      17
+     ],
+     "from": 2,
+     "to": 8
+    },
+    {
+     "unit": 2,
+     "title": "People in business",
+     "q": [
+      18,
+      44
+     ],
+     "from": 9,
+     "to": 18
+    },
+    {
+     "unit": 3,
+     "title": "Business finance",
+     "q": [
+      45,
+      54
+     ],
+     "from": 19,
+     "to": 22
+    },
+    {
+     "unit": 4,
+     "title": "Marketing",
+     "q": [
+      55,
+      87
+     ],
+     "from": 23,
+     "to": 34
+    },
+    {
+     "unit": 5,
+     "title": "Business operations",
+     "q": [
+      88,
+      100
+     ],
+     "from": 35,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "id": "rq6",
+   "label": "6-mark questions",
+   "cw": "“Analyse…”",
+   "marks": 6,
+   "count": 78,
+   "pages": 86,
+   "recipe": "the 6-mark recipe",
+   "sections": [
+    {
+     "unit": 1,
+     "title": "Business activity and influences on business",
+     "q": [
+      1,
+      18
+     ],
+     "from": 2,
+     "to": 19
+    },
+    {
+     "unit": 2,
+     "title": "People in business",
+     "q": [
+      19,
+      29
+     ],
+     "from": 20,
+     "to": 30
+    },
+    {
+     "unit": 3,
+     "title": "Business finance",
+     "q": [
+      30,
+      52
+     ],
+     "from": 31,
+     "to": 60
+    },
+    {
+     "unit": 4,
+     "title": "Marketing",
+     "q": [
+      53,
+      70
+     ],
+     "from": 61,
+     "to": 78
+    },
+    {
+     "unit": 5,
+     "title": "Business operations",
+     "q": [
+      71,
+      78
+     ],
+     "from": 79,
+     "to": 86
+    }
+   ]
+  },
+  {
+   "id": "rq9",
+   "label": "9-mark questions",
+   "cw": "“Justify which one…”",
+   "marks": 9,
+   "count": 60,
+   "pages": 78,
+   "recipe": "the 9-mark recipe",
+   "sections": [
+    {
+     "unit": 1,
+     "title": "Business activity and influences on business",
+     "q": [
+      1,
+      3
+     ],
+     "from": 2,
+     "to": 5
+    },
+    {
+     "unit": 2,
+     "title": "People in business",
+     "q": [
+      4,
+      19
+     ],
+     "from": 6,
+     "to": 26
+    },
+    {
+     "unit": 3,
+     "title": "Business finance",
+     "q": [
+      20,
+      30
+     ],
+     "from": 27,
+     "to": 40
+    },
+    {
+     "unit": 4,
+     "title": "Marketing",
+     "q": [
+      31,
+      55
+     ],
+     "from": 41,
+     "to": 72
+    },
+    {
+     "unit": 5,
+     "title": "Business operations",
+     "q": [
+      56,
+      60
+     ],
+     "from": 73,
+     "to": 78
+    }
+   ]
+  },
+  {
+   "id": "rq12",
+   "label": "12-mark questions",
+   "cw": "“Evaluate…”",
+   "marks": 12,
+   "count": 26,
+   "pages": 53,
+   "recipe": "the 12-mark recipe",
+   "sections": [
+    {
+     "unit": 1,
+     "title": "Business activity and influences on business",
+     "q": [
+      1,
+      9
+     ],
+     "from": 2,
+     "to": 19
+    },
+    {
+     "unit": 2,
+     "title": "People in business",
+     "q": [
+      10,
+      11
+     ],
+     "from": 20,
+     "to": 23
+    },
+    {
+     "unit": 3,
+     "title": "Business finance",
+     "q": [
+      12,
+      12
+     ],
+     "from": 24,
+     "to": 25
+    },
+    {
+     "unit": 4,
+     "title": "Marketing",
+     "q": [
+      13,
+      22
+     ],
+     "from": 26,
+     "to": 45
+    },
+    {
+     "unit": 5,
+     "title": "Business operations",
+     "q": [
+      23,
+      26
+     ],
+     "from": 46,
+     "to": 53
+    }
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "id": "rg1",
+   "unit": 1,
+   "title": "Business activity and influences on business",
+   "pages": 22,
+   "parts": [
+    {
+     "label": "Start here: score tracker",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "label": "Rounds 1 to 10",
+     "from": 2,
+     "to": 9
+    },
+    {
+     "label": "Exam technique",
+     "from": 10,
+     "to": 17
+    },
+    {
+     "label": "Answers",
+     "from": 18,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "id": "rg2",
+   "unit": 2,
+   "title": "People in business",
+   "pages": 21,
+   "parts": [
+    {
+     "label": "Start here: score tracker",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "label": "Rounds 1 to 10",
+     "from": 2,
+     "to": 9
+    },
+    {
+     "label": "Exam technique",
+     "from": 10,
+     "to": 17
+    },
+    {
+     "label": "Answers",
+     "from": 18,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "id": "rg3",
+   "unit": 3,
+   "title": "Business finance",
+   "pages": 22,
+   "parts": [
+    {
+     "label": "Start here: score tracker",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "label": "Rounds 1 to 10",
+     "from": 2,
+     "to": 9
+    },
+    {
+     "label": "Exam technique",
+     "from": 10,
+     "to": 17
+    },
+    {
+     "label": "Answers",
+     "from": 18,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "id": "rg4",
+   "unit": 4,
+   "title": "Marketing",
+   "pages": 23,
+   "parts": [
+    {
+     "label": "Start here: score tracker",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "label": "Rounds 1 to 10",
+     "from": 2,
+     "to": 10
+    },
+    {
+     "label": "Exam technique",
+     "from": 11,
+     "to": 18
+    },
+    {
+     "label": "Answers",
+     "from": 19,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "id": "rg5",
+   "unit": 5,
+   "title": "Business operations",
+   "pages": 23,
+   "parts": [
+    {
+     "label": "Start here: score tracker",
+     "from": 1,
+     "to": 1
+    },
+    {
+     "label": "Rounds 1 to 10",
+     "from": 2,
+     "to": 10
+    },
+    {
+     "label": "Exam technique",
+     "from": 11,
+     "to": 18
+    },
+    {
+     "label": "Answers",
+     "from": 19,
+     "to": 23
+    }
+   ]
+  }
+ ]
+};

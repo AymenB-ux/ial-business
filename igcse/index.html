@@ -411,6 +411,28 @@
   @media (max-width:700px){.xs-row{grid-template-columns:2.6rem 1fr}.xs-row .xs-d{grid-column:1/-1}.xs-types{grid-template-columns:repeat(6,170px)}}
   #coursesBtn{text-decoration:none;display:inline-flex;align-items:center}
   #coursesBtn[hidden]{display:none}
+  /* revision guide + page viewer */
+  .rvbank{border-top:1px solid var(--line);padding:.9rem 0 .4rem}
+  .rvbank:first-of-type{border-top:0}
+  .rvbank-h{font-weight:700;color:var(--teal);font-family:var(--fserif);font-size:1.08rem}
+  .rvbank-h span{font:400 .85rem var(--fsans);color:var(--mute);margin-left:.35rem}
+  .rvlinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.45rem;margin-top:.5rem}
+  .rvl{display:flex;justify-content:space-between;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);background:var(--tile);border:1px solid var(--tile-bd);border-radius:10px;padding:.5rem .7rem;font-size:.9rem}
+  .rvl:hover{border-color:var(--teal2)}
+  .rvl b{font-weight:600}
+  .rvl .rr{color:var(--orange);font-weight:700;font-size:.82rem;white-space:nowrap}
+  .rvl.recipe{background:var(--green-s);border-color:#bfe5d3}
+  .rvl.all{background:transparent}
+  [data-theme=dark] .rvl.recipe{border-color:#1f4a3c}
+  .rvguide{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem;padding:.8rem 0;border-top:1px solid var(--line)}
+  .rvguide:first-of-type{border-top:0}
+  .pv-wrap{background:var(--tile);border-radius:14px;padding:1rem;display:flex;justify-content:center}
+  .pv-wrap img{max-width:min(820px,100%);width:100%;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12);border-radius:4px}
+  .pv-bar{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem 0;background:var(--paper)}
+  .pv-bar button{font:700 .9rem var(--fsans);border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+  .pv-bar button.next{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .pv-bar button:disabled{opacity:.4;cursor:default}
+  .pv-mid{font-size:.88rem;color:var(--mute);text-align:center}
   .empty{border:2px dashed var(--tile-bd);border-radius:14px;padding:2.2rem 1rem;text-align:center;color:var(--mute)}
   .empty h3{color:var(--teal);margin:.3rem 0 .3rem;font-size:1.1rem}
   .empty p{font-size:.88rem;max-width:42ch;margin:.2rem auto 0}
@@ -442,9 +464,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796962964"></script>
-<script src="data.js?v=1796962964"></script>
-<script src="icons.js?v=1796962964"></script>
+<script src="assets.js?v=1796963286"></script>
+<script src="data.js?v=1796963286"></script>
+<script src="icons.js?v=1796963286"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -484,6 +506,8 @@
     if(parts[0]==='lesson'&&parts[1]){const found=findPoint(parts[1]);if(found){renderLesson(found.topic,found.point);return;}}
     if(parts[0]==='exams'&&parts[1]==='cw'&&parts[2]){renderCwExample(parts[2]);return;}
     if(parts[0]==='progress'){renderProgress();return;}
+    if(parts[0]==='revision'&&D.revision){renderRevision();return;}
+    if(/^view-/.test(parts[0])&&D.revision){renderPageView(parts[0]);return;}
     if(parts[0]==='calendar'&&D.sow){renderCalendar();return;}
     if(['spec','exams','assess','calendar'].includes(parts[0])){renderUtil(parts[0]);return;}
     renderHome();
@@ -496,6 +520,7 @@
     const util=[
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
+      ...(D.revision?[{id:'revision',ic:'book',tt:'Revision guide and practice questions',sub:'Question banks and revision challenges'}]:[]),
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
       {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of work, week by week'},
       {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
@@ -1149,6 +1174,62 @@
       location.hash='progress';
       setTimeout(()=>{const r=document.getElementById('rag-'+b.dataset.id.replace(/\./g,'-'));if(r){r.classList.add('open');r.scrollIntoView({block:'center'});}},60);
     });
+  }
+
+  /* ---------- REVISION GUIDE + PRACTICE QUESTIONS ---------- */
+  function revDoc(id){const R=D.revision;return R.banks.find(b=>b.id===id)||R.guides.find(g=>g.id===id);}
+  function revTitle(d){return d.label?`${d.label} · ${d.cw}`:`Unit ${d.unit} revision challenge · ${d.title}`;}
+  function pg(a,b){return a===b?`p. ${a}`:`pp. ${a}–${b}`;}
+  function renderRevision(){
+    setCrumb('Revision guide and practice questions');
+    const R=D.revision;
+    const onGH=/github\.io$/.test(location.hostname);
+    const banks=R.banks.map(b=>`<div class="rvbank">
+        <div class="rvbank-h">${b.label} · ${b.cw}<span>${b.count} questions</span></div>
+        <div class="rvlinks">
+          <a class="rvl recipe" href="#view-${b.id}-1-1"><b>How to answer: ${b.recipe}</b><span class="rr">p. 1 →</span></a>
+          ${b.sections.map(s=>`<a class="rvl" href="#view-${b.id}-${s.from}-${s.to}"><b>Unit ${s.unit} · ${s.title}</b><span class="rr">Q${s.q[0]}${s.q[1]!==s.q[0]?'–Q'+s.q[1]:''} →</span></a>`).join('')}
+          <a class="rvl all" href="#view-${b.id}-1-${b.pages}"><b>All ${b.count} questions</b><span class="rr">${b.pages} pages →</span></a>
+          ${onGH?`<a class="rvl all" href="assets/rev/${b.id}.pdf" target="_blank" rel="noopener"><b>Print or download</b><span class="rr">PDF ↓</span></a>`:''}
+        </div></div>`).join('');
+    const guides=R.guides.map(g=>`<div class="rvguide">
+        <div class="rvbank-h">Unit ${g.unit} · ${g.title}<span>${g.pages} pages</span></div>
+        <div class="rvlinks">
+          ${g.parts.map(p=>`<a class="rvl ${p.label==='Answers'?'all':''}" href="#view-${g.id}-${p.from}-${p.to}"><b>${p.label}</b><span class="rr">${pg(p.from,p.to)} →</span></a>`).join('')}
+          <a class="rvl all" href="#view-${g.id}-1-${g.pages}"><b>The whole challenge</b><span class="rr">${g.pages} pages →</span></a>
+          ${onGH?`<a class="rvl all" href="assets/rev/${g.id}.pdf" target="_blank" rel="noopener"><b>Print or download</b><span class="rr">PDF ↓</span></a>`:''}
+        </div></div>`).join('');
+    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
+      <div class="page-h"><h1>Revision guide and practice questions</h1><div class="lead">Everything for revision in one place: a revision challenge for each unit, and banks of past exam questions sorted by mark type and unit, each with a THINK box and a writing frame.</div></div>
+      <div class="section"><div class="section-h"><h2>Practice question banks</h2><span class="tag">Past exam questions</span></div>
+        <div class="intro">Pick a mark type, read its recipe page first, then choose a unit. Write your answer in the frame, then self-assess in purple pen.</div>
+        ${banks}</div>
+      <div class="section"><div class="section-h"><h2>Revision guide</h2><span class="tag">Revision challenges</span></div>
+        <div class="intro">One challenge per unit: ten timed rounds, then exam technique. No notes, mark yourself with the answers at the back, and redo any round under 70% in three days.</div>
+        ${guides}</div>`;
+  }
+  function renderPageView(key){
+    const m=key.match(/^view-([a-z0-9]+)-(\d+)-(\d+)$/);const d=m&&revDoc(m[1]);
+    if(!d){location.hash='revision';return;}
+    const a=+m[2],b=+m[3];
+    if(!renderPageView.st||renderPageView.st.key!==key) renderPageView.st={key,p:a};
+    const st=renderPageView.st;
+    setCrumb('Revision guide and practice questions');
+    const draw=()=>{
+      const n=st.p-a+1,tot=b-a+1;
+      app.innerHTML=`<button class="backlink" onclick="location.hash='revision'">← Back</button>
+        <div class="page-h"><h1>${d.label||('Unit '+d.unit+' revision challenge')}</h1><div class="lead">${revTitle(d)}</div></div>
+        <div class="pv-wrap"><img src="assets/rev/${d.id}/p${String(st.p).padStart(2,'0')}.jpg" alt="Page ${st.p}"></div>
+        <div class="pv-bar"><button id="pvPrev" ${st.p<=a?'disabled':''}>← Previous</button>
+          <div class="pv-mid">Page ${st.p} · ${n} of ${tot}</div>
+          <button class="next" id="pvNext" ${st.p>=b?'disabled':''}>Next →</button></div>`;
+      const nx=new Image();if(st.p<b)nx.src=`assets/rev/${d.id}/p${String(st.p+1).padStart(2,'0')}.jpg`;
+      document.getElementById('pvPrev').onclick=()=>{if(st.p>a){st.p--;draw();window.scrollTo(0,0);}};
+      document.getElementById('pvNext').onclick=()=>{if(st.p<b){st.p++;draw();window.scrollTo(0,0);}};
+    };
+    draw();
+    document.onkeydown=e=>{if(!location.hash.startsWith('#view-'))return;
+      if(e.key==='ArrowRight'&&st.p<b){st.p++;draw();} if(e.key==='ArrowLeft'&&st.p>a){st.p--;draw();}};
   }
 
   route();
