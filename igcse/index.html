@@ -437,6 +437,12 @@
   .pv-bar button.next{background:var(--teal);color:#fff;border-color:var(--teal)}
   .pv-bar button:disabled{opacity:.4;cursor:default}
   .pv-mid{font-size:.88rem;color:var(--mute);text-align:center}
+  .grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:860px){.grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .ygroup-h{font:700 .95rem var(--fsans);color:var(--teal);margin:.9rem 0 .5rem;display:flex;align-items:center;gap:.5rem}
+  .ygroup-h::after{content:'';flex:1;height:1px;background:var(--line)}
+  .unit-tile{position:relative}
+  .ytag{position:absolute;top:.6rem;right:.6rem;font:700 .7rem var(--fsans);color:#fff;background:var(--orange);border-radius:999px;padding:.12rem .5rem}
   .empty{border:2px dashed var(--tile-bd);border-radius:14px;padding:2.2rem 1rem;text-align:center;color:var(--mute)}
   .empty h3{color:var(--teal);margin:.3rem 0 .3rem;font-size:1.1rem}
   .empty p{font-size:.88rem;max-width:42ch;margin:.2rem auto 0}
@@ -468,9 +474,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796971309"></script>
-<script src="data.js?v=1796971309"></script>
-<script src="icons.js?v=1796971309"></script>
+<script src="assets.js?v=1796971427"></script>
+<script src="data.js?v=1796971427"></script>
+<script src="icons.js?v=1796971427"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -530,7 +536,7 @@
       {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
     ];
     const builtIds=new Set(D.topics.map(t=>t.id));
-    const unitTiles=(D.units||[]).map(u=>{
+    const unitTile=u=>{
       const live=(u.topics||[]).some(tp=>tp.id&&builtIds.has(tp.id));
       const nTop=(u.topics||[]).length;
       return `<button class="tile unit-tile" onclick="location.hash='${u.id}'">
@@ -538,8 +544,12 @@
         <div class="tt">${u.code}</div>
         <div class="tcode">${u.title}</div>
         <div class="tsub">${nTop} ${(D.ui||{}).subWord||'topic'}${nTop===1?'':'s'}${live?'':' · coming soon'}</div>
+        ${u.year?`<span class="ytag">${u.year}</span>`:''}
       </button>`;
-    }).join('');
+    };
+    const unitTiles=(D.units||[]).map(unitTile).join('');
+    const groups=(D.ui||{}).unitGroups;
+    const unitBlock=groups?groups.map(g=>`<div class="ygroup-h">${g.label}</div><div class="grid g3">${g.ids.map(id=>unitTile((D.units||[]).find(u=>u.id===id))).join('')}</div>`).join(''):`<div class="grid">${unitTiles}</div>`;
     const utilTiles=util.map(u=>`
       <button class="tile" onclick="location.hash='${u.id}'">
         ${ic(u.ic,'ic')}
@@ -550,7 +560,7 @@
       <div class="page-h"><h1>${(D.ui||{}).homeTitle||'Year 12/13 IAL Business'}</h1>
         <div class="lead">Everything for the course in one place. Choose a unit, or a section below.</div></div>
       <div class="unit-sec-h">${(D.ui||{}).unitsLabel||'The four units'}</div>
-      <div class="grid">${unitTiles}</div>
+      ${unitBlock}
       <div class="unit-sec-h">Across the course</div>
       <div class="grid">${utilTiles}</div>`;
   }

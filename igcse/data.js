@@ -26,7 +26,24 @@ window.HUB_DATA = {
    "6": 7,
    "9": 11,
    "12": 15
-  }
+  },
+  "unitGroups": [
+   {
+    "label": "Year 10 · Topics 1 to 3",
+    "ids": [
+     "u1",
+     "u2",
+     "u3"
+    ]
+   },
+   {
+    "label": "Year 11 · Topics 4 and 5",
+    "ids": [
+     "u4",
+     "u5"
+    ]
+   }
+  ]
  },
  "topics": [
   {
@@ -703,7 +720,8 @@ window.HUB_DATA = {
      "title": "What makes a business successful?",
      "id": "t18"
     }
-   ]
+   ],
+   "year": "Year 10"
   },
   {
    "id": "u2",
@@ -738,7 +756,8 @@ window.HUB_DATA = {
      "title": "Organisation structure and employees",
      "id": "t25"
     }
-   ]
+   ],
+   "year": "Year 10"
   },
   {
    "id": "u3",
@@ -773,7 +792,8 @@ window.HUB_DATA = {
      "title": "Accounts analysis",
      "id": "t35"
     }
-   ]
+   ],
+   "year": "Year 10"
   },
   {
    "id": "u4",
@@ -798,7 +818,8 @@ window.HUB_DATA = {
      "title": "The marketing mix",
      "id": "t43"
     }
-   ]
+   ],
+   "year": "Year 11"
   },
   {
    "id": "u5",
@@ -828,7 +849,8 @@ window.HUB_DATA = {
      "title": "Quality",
      "id": "t54"
     }
-   ]
+   ],
+   "year": "Year 11"
   }
  ],
  "qualification": {
