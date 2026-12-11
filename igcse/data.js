@@ -348,6 +348,128 @@ window.HUB_DATA = {
      "keydef": "A business is organised into functional areas: human resources, finance, marketing and production, each with its own role."
     }
    ]
+  },
+  {
+   "id": "t31",
+   "code": "3.1",
+   "title": "Business finance: sources",
+   "blurb": "Why finance is needed, internal and external sources",
+   "icon": "wallet",
+   "points": [
+    {
+     "code": "3.1.1",
+     "heading": "The need for finance",
+     "slug": "ig_3_1_1",
+     "icon": "wallet",
+     "keydef": "Businesses need finance for start-up, for expansion, and to cover short-term needs (day-to-day running costs) and long-term needs (buying non-current assets)."
+    },
+    {
+     "code": "3.1.2",
+     "heading": "Internal sources of finance",
+     "slug": "ig_3_1_2",
+     "icon": "wallet",
+     "keydef": "Internal sources of finance come from within the business: personal savings, retained profit and selling assets."
+    },
+    {
+     "code": "3.1.3",
+     "heading": "External sources of finance",
+     "slug": "ig_3_1_3",
+     "icon": "wallet",
+     "keydef": "External sources come from outside the business: overdrafts, trade payables, loans, share capital, venture capital and crowdfunding."
+    }
+   ]
+  },
+  {
+   "id": "t32",
+   "code": "3.2",
+   "title": "Cash-flow forecasting",
+   "blurb": "Why cash matters and how to forecast it",
+   "icon": "chart",
+   "points": [
+    {
+     "code": "3.2.1",
+     "heading": "The importance of cash",
+     "slug": "ig_3_2_1",
+     "icon": "wallet",
+     "keydef": "Cash is needed to pay suppliers, overheads and employees. A business that runs out of cash can become insolvent, even if it is making a profit."
+    },
+    {
+     "code": "3.2.2",
+     "heading": "Cash-flow forecasts",
+     "slug": "ig_3_2_2",
+     "icon": "chart",
+     "keydef": "A cash-flow forecast predicts cash inflows and outflows. Net cash flow = inflows − outflows; closing balance = opening balance + net cash flow."
+    }
+   ]
+  },
+  {
+   "id": "t33",
+   "code": "3.3",
+   "title": "Costs and break-even analysis",
+   "blurb": "Revenue, costs, break-even and break-even charts",
+   "icon": "scale",
+   "points": [
+    {
+     "code": "3.3.1",
+     "heading": "Revenue and costs",
+     "slug": "ig_3_3_1",
+     "icon": "chart",
+     "keydef": "Revenue = price × quantity sold. Total costs = fixed costs + variable costs. Profit = revenue − total costs."
+    },
+    {
+     "code": "3.3.2",
+     "heading": "Break-even calculations",
+     "slug": "ig_3_3_2",
+     "icon": "scale",
+     "keydef": "Break-even is where total revenue equals total costs. Break-even output = fixed costs ÷ (selling price − variable cost per unit)."
+    },
+    {
+     "code": "3.3.3",
+     "heading": "Interpretation of break-even charts",
+     "slug": "ig_3_3_3",
+     "icon": "chart",
+     "keydef": "A break-even chart shows revenue and cost lines; where they cross is the break-even point. The margin of safety is actual output minus break-even output."
+    }
+   ]
+  },
+  {
+   "id": "t34",
+   "code": "3.4",
+   "title": "Financial documents",
+   "blurb": "Statement of comprehensive income and financial position",
+   "icon": "paper",
+   "points": [
+    {
+     "code": "3.4.1",
+     "heading": "Statement of comprehensive income",
+     "slug": "ig_3_4_1",
+     "icon": "paper",
+     "keydef": "The statement of comprehensive income shows a business's revenue, costs and profit over a period of time."
+    },
+    {
+     "code": "3.4.2",
+     "heading": "Statement of financial position",
+     "slug": "ig_3_4_2",
+     "icon": "paper",
+     "keydef": "The statement of financial position shows what a business owns (assets), what it owes (liabilities) and its equity at one point in time."
+    }
+   ]
+  },
+  {
+   "id": "t35",
+   "code": "3.5",
+   "title": "Accounts analysis",
+   "blurb": "Profitability and liquidity ratios",
+   "icon": "elastic",
+   "points": [
+    {
+     "code": "3.5.1",
+     "heading": "Accounting ratios",
+     "slug": "ig_3_5_1",
+     "icon": "elastic",
+     "keydef": "Ratios such as gross profit margin, operating profit margin, markup, ROCE, the current ratio and the acid test ratio measure profitability and liquidity."
+    }
+   ]
   }
  ],
  "units": [
@@ -446,23 +568,28 @@ window.HUB_DATA = {
    "topics": [
     {
      "code": "3.1",
-     "title": "Business finance: sources"
+     "title": "Business finance: sources",
+     "id": "t31"
     },
     {
      "code": "3.2",
-     "title": "Cash-flow forecasting"
+     "title": "Cash-flow forecasting",
+     "id": "t32"
     },
     {
      "code": "3.3",
-     "title": "Costs and break-even analysis"
+     "title": "Costs and break-even analysis",
+     "id": "t33"
     },
     {
      "code": "3.4",
-     "title": "Financial documents"
+     "title": "Financial documents",
+     "id": "t34"
     },
     {
      "code": "3.5",
-     "title": "Accounts analysis"
+     "title": "Accounts analysis",
+     "id": "t35"
     }
    ]
   },

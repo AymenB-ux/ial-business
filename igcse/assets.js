@@ -144,5 +144,60 @@ window.ASSETS={
   "base": "assets/ig_2_5_3",
   "slides": 63,
   "ws_pages": 14
+ },
+ "ig_3_1_1": {
+  "base": "assets/ig_3_1_1",
+  "slides": 50,
+  "ws_pages": 12
+ },
+ "ig_3_1_2": {
+  "base": "assets/ig_3_1_2",
+  "slides": 58,
+  "ws_pages": 14
+ },
+ "ig_3_1_3": {
+  "base": "assets/ig_3_1_3",
+  "slides": 89,
+  "ws_pages": 19
+ },
+ "ig_3_2_1": {
+  "base": "assets/ig_3_2_1",
+  "slides": 65,
+  "ws_pages": 14
+ },
+ "ig_3_2_2": {
+  "base": "assets/ig_3_2_2",
+  "slides": 94,
+  "ws_pages": 22
+ },
+ "ig_3_3_1": {
+  "base": "assets/ig_3_3_1",
+  "slides": 60,
+  "ws_pages": 14
+ },
+ "ig_3_3_2": {
+  "base": "assets/ig_3_3_2",
+  "slides": 58,
+  "ws_pages": 14
+ },
+ "ig_3_3_3": {
+  "base": "assets/ig_3_3_3",
+  "slides": 53,
+  "ws_pages": 14
+ },
+ "ig_3_4_1": {
+  "base": "assets/ig_3_4_1",
+  "slides": 49,
+  "ws_pages": 12
+ },
+ "ig_3_4_2": {
+  "base": "assets/ig_3_4_2",
+  "slides": 59,
+  "ws_pages": 14
+ },
+ "ig_3_5_1": {
+  "base": "assets/ig_3_5_1",
+  "slides": 89,
+  "ws_pages": 20
  }
 };
