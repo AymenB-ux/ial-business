@@ -363,6 +363,17 @@
   .lesson-rag{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.2rem 0 1rem;font-size:.9rem;color:var(--mute)}
   /* scheme of work */
   .sow-term{margin-top:1.2rem}
+  .tw-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:860px){.tw-grid{grid-template-columns:1fr}}
+  .tw-card{margin:0}
+  .tw-wc{font:700 .8rem var(--fsans);color:var(--orange);text-transform:uppercase;letter-spacing:.04em;margin:-.2rem 0 .6rem}
+  .tw-meta{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--mute);margin-bottom:.6rem}
+  .tw-type{font-weight:700;color:#fff;background:var(--teal);border-radius:999px;padding:.1rem .55rem}
+  .tw-type.t-assess{background:var(--orange)}.tw-type.t-review{background:var(--navy)}.tw-type.t-break{background:var(--mute)}
+  .tw-brk{color:var(--mute);font-style:italic}
+  .tw-next{margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line);opacity:.85}
+  .tw-next-h{font:700 .75rem var(--fsans);text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin-bottom:.4rem}
+  .tw-foot{margin:1rem 0 0}
   .sowtable{width:100%;border-collapse:collapse;font-size:.9rem}
   .sowtable th{text-align:left;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);padding:.4rem .5rem;border-bottom:2px solid var(--line)}
   .sowtable td{padding:.6rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
@@ -475,9 +486,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796971820"></script>
-<script src="data.js?v=1796971820"></script>
-<script src="icons.js?v=1796971820"></script>
+<script src="assets.js?v=1796976213"></script>
+<script src="data.js?v=1796976213"></script>
+<script src="icons.js?v=1796976213"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -520,6 +531,7 @@
     if(['revision','revguide','practice'].includes(parts[0])&&D.revision){renderRevision(parts[0]);return;}
     if(/^view-/.test(parts[0])&&D.revision){renderPageView(parts[0]);return;}
     if(parts[0]==='calendar'&&D.sow){renderCalendar();return;}
+    if(parts[0]==='week'&&D.sow){renderThisWeek();return;}
     if(['spec','exams','assess','calendar'].includes(parts[0])){renderUtil(parts[0]);return;}
     renderHome();
   }
@@ -529,6 +541,7 @@
   function renderHome(){
     setCrumb('');
     const util=[
+      ...(D.sow?[{id:'week',ic:'flag',tt:'This week',sub:'What we are learning now'}]:[]),
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
       ...(D.revision?[{id:'revguide',ic:'book',tt:'Revision guides',sub:'One booklet per unit'},{id:'practice',ic:'target',tt:'Practice questions',sub:'Past questions by mark type'}]:[]),
@@ -1151,6 +1164,85 @@
   const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function fmtD(iso){const d=new Date(iso+'T00:00:00');return d.getDate()+' '+MON[d.getMonth()]+' '+String(d.getFullYear()).slice(2);}
   function pointById(id){for(const u of (D.tracker||[]))for(const t of u.topics)for(const p of t.points)if(p.id===id)return{u,t,p};return null;}
+  function sowItemHtml(id){
+          if(id.startsWith('L:')){const L=findPoint(id.slice(2));if(!L)return '';const p=L.point;
+            return `<div><a class="sowitem" href="#lesson/${p.slug}"><span class="sc">${p.code}</span><span class="st">${p.heading}</span><span class="sl">Lesson</span></a></div>`;}
+          const f=pointById(id);if(!f)return '';
+          const v=RAG[id]||'';const hasL=f.p.lesson&&findPoint(f.p.lesson);
+          return `<div><button class="sowitem" data-id="${id}" ${hasL?`data-lesson="${f.p.lesson}"`:''}><span class="dot ${v}" title="${v==='r'?'Red':v==='a'?'Amber':v==='g'?'Green':'Not rated'}"></span><span class="sc">${f.t.code} · ${f.p.n}</span><span class="st">${f.p.title}</span>${hasL?'<span class="sl">Lesson</span>':''}</button></div>`;}
+  function wireSow(){
+    app.querySelectorAll('.sowitem').forEach(b=>b.onclick=()=>{
+      if(!b.dataset.id)return;
+      if(b.dataset.lesson){location.hash='lesson/'+b.dataset.lesson;return;}
+      const f=pointById(b.dataset.id);if(f){ragState.unit=f.u.id;ragState.focus=false;}
+      location.hash='progress';
+      setTimeout(()=>{const r=document.getElementById('rag-'+b.dataset.id.replace(/\./g,'-'));if(r){r.classList.add('open');r.scrollIntoView({block:'center'});}},60);
+    });
+  }
+
+  /* ---------- THIS WEEK ---------- */
+  /* UAE unified school calendar (MoE). Weeks are Mondays. Later years repeat the last known year, shifted by 52 weeks. */
+  const UAE_CAL=[
+    {start:'2026-08-31',end:'2027-07-02',breaks:{'2026-10-12':'Half-term break','2026-12-14':'Winter break','2026-12-21':'Winter break','2026-12-28':'Winter break','2027-04-05':'Spring break'}},
+    {start:'2027-08-30',end:'2028-06-30',breaks:{'2027-10-11':'Half-term break','2027-12-13':'Winter break','2027-12-20':'Winter break','2027-12-27':'Winter break','2028-03-27':'Spring break'}}
+  ];
+  const DAY=864e5;
+  function dOf(iso){return new Date(iso+'T00:00:00');}
+  function isoD(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+  function monday(d){const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x;}
+  function addW(d,n){const x=new Date(d);x.setDate(x.getDate()+7*n);return x;}
+  function calYear(mon){
+    const last=UAE_CAL[UAE_CAL.length-1];
+    for(let k=0;k<12;k++){
+      const C=k===0?UAE_CAL:[{start:isoD(addW(dOf(last.start),52*k)),end:isoD(addW(dOf(last.end),52*k)),breaks:Object.fromEntries(Object.entries(last.breaks).map(([d,n])=>[isoD(addW(dOf(d),52*k)),n]))}];
+      for(const A of C){if(mon>=dOf(A.start)&&mon<=dOf(A.end))return A;}
+    }
+    return null;
+  }
+  /* The plan is a run of teaching weeks: the nth school week of the year (holidays skipped) is the nth teaching week of the plan. */
+  function locateWeek(Y,mon){
+    const A=calYear(mon);
+    if(!A)return{hol:'Summer holiday'};
+    const iso=isoD(mon);
+    if(A.breaks[iso])return{hol:A.breaks[iso]};
+    let n=0;for(let d=dOf(A.start);d<mon;d=addW(d,1)){if(!A.breaks[isoD(d)])n++;}
+    const PT=Y.terms.flatMap(t=>t.weeks.filter(w=>w.type!=='break').map(w=>({...w,term:t.title})));
+    if(n<PT.length)return{w:PT[n],i:n,total:PT.length};
+    return{after:true};
+  }
+  function weekBody(L,Y){
+    if(L.hol)return `<div class="tw-brk">${L.hol}</div>`;
+    if(L.after)return `<div class="tw-brk">${Y.after}</div>`;
+    const w=L.w;
+    return (w.items||[]).map(sowItemHtml).join('')+(w.note?`<div class="sownote">${w.note}</div>`:'');
+  }
+  const TWT={teach:'Lessons',assess:'Assessment',review:'Review'};
+  function renderThisWeek(){
+    setCrumb('This week');
+    const now=new Date();const wkend=[0,6].includes(now.getDay());
+    let mon=monday(now);if(wkend)mon=addW(mon,1);
+    const cards=(D.sow||[]).map(Y=>{
+      const L=locateWeek(Y,mon);
+      const meta=L.w?`<div class="tw-meta"><span class="tw-type t-${L.w.type}">${TWT[L.w.type]||''}</span><span>${(L.w.term.split(' · ')[1]||L.w.term)}</span></div>`:'';
+      let nxt='';
+      if(!L.after){
+        const N=locateWeek(Y,addW(mon,1));
+        let extra='';
+        if(N.hol){for(let j=2;j<14;j++){const B=locateWeek(Y,addW(mon,j));if(!B.hol){extra=`<div class="tw-next-h" style="margin-top:.7rem">Back on ${fmtD(isoD(addW(mon,j)))}</div>${weekBody(B,Y)}`;break;}}}
+        nxt=`<div class="tw-next"><div class="tw-next-h">Next week · ${fmtD(isoD(addW(mon,1)))}</div>${weekBody(N,Y)}${extra}</div>`;
+      }
+      return `<div class="section tw-card">
+        <div class="section-h"><h2>${Y.label}</h2><span class="tag">${Y.units}</span></div>
+        <div class="tw-wc">${wkend?'Coming up':'This week'} · week of ${fmtD(isoD(mon))}</div>
+        ${meta}${weekBody(L,Y)}${nxt}
+      </div>`;
+    }).join('');
+    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
+      <div class="page-h"><h1>This week</h1><div class="lead">What each year group is learning this week. It moves on by itself every Monday, following the UAE school calendar. Tap a lesson to open it.</div></div>
+      <div class="tw-grid">${cards}</div>
+      <p class="tw-foot"><a href="#calendar">See the full calendar ›</a></p>`;
+    wireSow();
+  }
   let sowYear=null;
   function renderCalendar(){
     setCrumb('Calendar');
@@ -1166,12 +1258,7 @@
         const now=today>=s&&today<e;
         const tag=now?'<span class="nowtag">This week</span>':'';
         if(w.type==='break') return `<tr class="brk ${now?'now':''}"><td class="wk"></td><td class="wc">${fmtD(w.wc)}${tag}</td><td>${w.note}</td></tr>`;
-        const items=(w.items||[]).map(id=>{
-          if(id.startsWith('L:')){const L=findPoint(id.slice(2));if(!L)return '';const p=L.point;
-            return `<div><a class="sowitem" href="#lesson/${p.slug}"><span class="sc">${p.code}</span><span class="st">${p.heading}</span><span class="sl">Lesson</span></a></div>`;}
-          const f=pointById(id);if(!f)return '';
-          const v=RAG[id]||'';const hasL=f.p.lesson&&findPoint(f.p.lesson);
-          return `<div><button class="sowitem" data-id="${id}" ${hasL?`data-lesson="${f.p.lesson}"`:''}><span class="dot ${v}" title="${v==='r'?'Red':v==='a'?'Amber':v==='g'?'Green':'Not rated'}"></span><span class="sc">${f.t.code} · ${f.p.n}</span><span class="st">${f.p.title}</span>${hasL?'<span class="sl">Lesson</span>':''}</button></div>`;}).join('');
+        const items=(w.items||[]).map(sowItemHtml).join('');
         const cls=w.type==='assess'?'asm':w.type==='review'?'rev':'';
         return `<tr class="${cls} ${now?'now':''}"><td class="wk">${w.n}</td><td class="wc">${fmtD(w.wc)}${tag}</td><td>${items}${w.note?`<div class="sownote">${w.note}</div>`:''}</td></tr>`;
       }).join('');
@@ -1187,13 +1274,7 @@
       ${terms}
       <div class="section"><div class="section-h"><h2>After April</h2><span class="tag">Exams</span></div><p style="margin:.2rem 0 0">${Y.after}</p></div>`;
     app.querySelectorAll('.chip[data-y]').forEach(b=>b.onclick=()=>{sowYear=b.dataset.y;renderCalendar();});
-    app.querySelectorAll('.sowitem').forEach(b=>b.onclick=()=>{
-      if(!b.dataset.id)return;
-      if(b.dataset.lesson){location.hash='lesson/'+b.dataset.lesson;return;}
-      const f=pointById(b.dataset.id);if(f){ragState.unit=f.u.id;ragState.focus=false;}
-      location.hash='progress';
-      setTimeout(()=>{const r=document.getElementById('rag-'+b.dataset.id.replace(/\./g,'-'));if(r){r.classList.add('open');r.scrollIntoView({block:'center'});}},60);
-    });
+    wireSow();
   }
 
   /* ---------- REVISION GUIDE + PRACTICE QUESTIONS ---------- */
