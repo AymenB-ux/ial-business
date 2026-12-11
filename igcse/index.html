@@ -378,6 +378,15 @@
   .twpop .tw-nx{font-size:.8rem;color:var(--mute);margin-top:.3rem}
   .twpop-f{margin-top:.6rem;font-size:.85rem}
   @media(max-width:560px){.twbtn{padding:.4rem .65rem;font-size:.75rem}.twpop{position:fixed;left:.75rem;right:.75rem;top:4.4rem;width:auto}}
+  .spec-full{display:grid;gap:.7rem;margin-top:.5rem}
+  .spec-sub{border-left:3px solid var(--teal);padding:.1rem 0 .1rem .8rem}
+  .spec-sub-h{font-weight:700;margin-bottom:.3rem;display:flex;gap:.5rem;align-items:baseline}
+  .spec-n{font:800 .8rem var(--fsans);color:var(--orange)}
+  .spec-items{list-style:none;margin:0;padding:0;display:grid;gap:.25rem;font-size:.92rem}
+  .spec-items>li{display:flex;gap:.45rem}
+  .spec-l{color:var(--mute);font-weight:700;min-width:1.2rem}
+  .spec-bul{margin:.2rem 0 .1rem;padding-left:1.1rem;color:var(--ink2,var(--ink));font-size:.88rem}
+  .spec-bul li{margin:.05rem 0}
   .tw-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
   @media(max-width:860px){.tw-grid{grid-template-columns:1fr}}
   .tw-card{margin:0}
@@ -502,9 +511,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796980160"></script>
-<script src="data.js?v=1796980160"></script>
-<script src="icons.js?v=1796980160"></script>
+<script src="assets.js?v=1796985605"></script>
+<script src="data.js?v=1796985605"></script>
+<script src="icons.js?v=1796985605"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -901,7 +910,9 @@
       const topics=u.topics.map(t=>`
         <div class="spectopic">
           <div class="spectopic-h"><span class="spec-code">${t.code}</span><span class="spec-title">${t.title}</span></div>
-          <ul class="spec-subs">${t.subs.map(s=>`<li>${s}</li>`).join('')}</ul>
+          ${typeof t.subs[0]==='string'?`<ul class="spec-subs">${t.subs.map(s=>`<li>${s}</li>`).join('')}</ul>`:
+            `<div class="spec-full">${t.subs.map(s=>`<div class="spec-sub"><div class="spec-sub-h"><span class="spec-n">${s.n}</span>${s.title}</div>
+              <ol class="spec-items">${s.items.map(it=>`<li><span class="spec-l">${it.l})</span><div>${it.t}${it.b&&it.b.length?`<ul class="spec-bul">${it.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></li>`).join('')}</ol></div>`).join('')}</div>`}
         </div>`).join('');
       return `<div class="section">
         <div class="section-h"><h2>${u.code} · ${u.title}</h2><span class="tag">${u.qual}${u.here?' · this hub':''}</span></div>
