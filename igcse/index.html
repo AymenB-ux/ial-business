@@ -363,6 +363,21 @@
   .lesson-rag{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.2rem 0 1rem;font-size:.9rem;color:var(--mute)}
   /* scheme of work */
   .sow-term{margin-top:1.2rem}
+  .twwrap{position:relative}
+  .twbtn{white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;gap:.45rem;background:#ffc93c;color:#1b2a4a;border:0;border-radius:999px;padding:.42rem .85rem;font:800 .82rem var(--fsans);cursor:pointer;box-shadow:0 0 0 3px #ffc93c40}
+  .twbtn:hover{background:#ffd666}
+  .twdot{width:.55rem;height:.55rem;border-radius:50%;background:#e4572e;animation:twp 1.6s infinite}
+  @keyframes twp{0%{box-shadow:0 0 0 0 #e4572e99}70%{box-shadow:0 0 0 .45rem #e4572e00}100%{box-shadow:0 0 0 0 #e4572e00}}
+  .twpop{position:absolute;right:0;top:calc(100% + .55rem);width:min(360px,88vw);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px #0003;padding:.9rem 1rem;z-index:50;max-height:75vh;overflow:auto}
+  .twpop-h{font:800 .72rem var(--fsans);color:var(--orange);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5rem}
+  .twpop .tw-y{padding:.55rem 0;border-top:1px solid var(--line)}
+  .twpop .tw-y:first-of-type{border-top:0;padding-top:.1rem}
+  .twpop .tw-yh{display:flex;align-items:center;gap:.45rem;font-weight:700;margin-bottom:.3rem}
+  .twpop .tw-meta{margin:0}
+  .twpop .sowitem{font-size:.88rem}
+  .twpop .tw-nx{font-size:.8rem;color:var(--mute);margin-top:.3rem}
+  .twpop-f{margin-top:.6rem;font-size:.85rem}
+  @media(max-width:560px){.twbtn{padding:.4rem .65rem;font-size:.75rem}.twpop{position:fixed;left:.75rem;right:.75rem;top:4.4rem;width:auto}}
   .tw-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
   @media(max-width:860px){.tw-grid{grid-template-columns:1fr}}
   .tw-card{margin:0}
@@ -469,6 +484,7 @@
     </div>
     <div class="hspace"></div>
     <a class="navbtn ghost" id="coursesBtn" href="../" hidden title="Switch course">⇄ Courses</a>
+    <div class="twwrap"><button class="twbtn" id="weekBtn" hidden title="What we are doing this week"><span class="twdot"></span><span class="twlbl">This week</span></button><div class="twpop" id="weekPop" hidden></div></div>
     <button class="navbtn ghost" id="themeBtn" title="Light / dark">◐</button>
     <button class="navbtn" id="homeBtn" hidden>⌂ Home</button>
   </div>
@@ -486,9 +502,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796976213"></script>
-<script src="data.js?v=1796976213"></script>
-<script src="icons.js?v=1796976213"></script>
+<script src="assets.js?v=1796976469"></script>
+<script src="data.js?v=1796976469"></script>
+<script src="icons.js?v=1796976469"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -541,7 +557,6 @@
   function renderHome(){
     setCrumb('');
     const util=[
-      ...(D.sow?[{id:'week',ic:'flag',tt:'This week',sub:'What we are learning now'}]:[]),
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
       ...(D.revision?[{id:'revguide',ic:'book',tt:'Revision guides',sub:'One booklet per unit'},{id:'practice',ic:'target',tt:'Practice questions',sub:'Past questions by mark type'}]:[]),
@@ -1170,8 +1185,8 @@
           const f=pointById(id);if(!f)return '';
           const v=RAG[id]||'';const hasL=f.p.lesson&&findPoint(f.p.lesson);
           return `<div><button class="sowitem" data-id="${id}" ${hasL?`data-lesson="${f.p.lesson}"`:''}><span class="dot ${v}" title="${v==='r'?'Red':v==='a'?'Amber':v==='g'?'Green':'Not rated'}"></span><span class="sc">${f.t.code} · ${f.p.n}</span><span class="st">${f.p.title}</span>${hasL?'<span class="sl">Lesson</span>':''}</button></div>`;}
-  function wireSow(){
-    app.querySelectorAll('.sowitem').forEach(b=>b.onclick=()=>{
+  function wireSow(root){
+    (root||app).querySelectorAll('.sowitem').forEach(b=>b.onclick=()=>{
       if(!b.dataset.id)return;
       if(b.dataset.lesson){location.hash='lesson/'+b.dataset.lesson;return;}
       const f=pointById(b.dataset.id);if(f){ragState.unit=f.u.id;ragState.focus=false;}
@@ -1243,6 +1258,32 @@
       <p class="tw-foot"><a href="#calendar">See the full calendar ›</a></p>`;
     wireSow();
   }
+
+  /* header "This week" pill */
+  function nextLabel(Y,mon){
+    const N=locateWeek(Y,addW(mon,1));
+    if(N.hol){for(let j=2;j<14;j++){const B=locateWeek(Y,addW(mon,j));if(!B.hol)return `Next: ${N.hol}, back ${fmtD(isoD(addW(mon,j)))}`;}return 'Next: '+N.hol;}
+    if(N.after)return '';
+    const w=N.w;const it=(w.items||[]).map(id=>{if(id.startsWith('L:')){const L=findPoint(id.slice(2));return L?L.point.heading:'';}const f=pointById(id);return f?f.p.title:'';}).filter(Boolean);
+    return 'Next week: '+(it.length?it.join(', '):(w.note||'')).replace(/\..*$/,'');
+  }
+  function buildWeekPop(){
+    const now=new Date();const wkend=[0,6].includes(now.getDay());
+    let mon=monday(now);if(wkend)mon=addW(mon,1);
+    const ys=(D.sow||[]).map(Y=>{const L=locateWeek(Y,mon);
+      const meta=L.w?`<span class="tw-type t-${L.w.type}">${TWT[L.w.type]||''}</span>`:'';
+      return `<div class="tw-y"><div class="tw-yh">${Y.label}${meta}</div>${weekBody(L,Y)}${L.after?'':`<div class="tw-nx">${nextLabel(Y,mon)}</div>`}</div>`;}).join('');
+    return `<div class="twpop-h">${wkend?'Coming up':'This week'} · week of ${fmtD(isoD(mon))}</div>${ys}<div class="twpop-f"><a href="#week">Full week view ›</a> · <a href="#calendar">Calendar ›</a></div>`;
+  }
+  (function(){
+    const b=document.getElementById('weekBtn'),p=document.getElementById('weekPop');
+    if(!b||!D.sow)return; b.hidden=false;
+    b.onclick=e=>{e.stopPropagation();if(p.hidden){p.innerHTML=buildWeekPop();p.hidden=false;
+      p.querySelectorAll('a,.sowitem').forEach(x=>x.addEventListener('click',()=>{p.hidden=true;}));
+      wireSow(p);}else p.hidden=true;};
+    document.addEventListener('click',e=>{if(!p.hidden&&!p.contains(e.target))p.hidden=true;});
+    window.addEventListener('hashchange',()=>{p.hidden=true;});
+  })();
   let sowYear=null;
   function renderCalendar(){
     setCrumb('Calendar');
