@@ -43,7 +43,9 @@ window.HUB_DATA = {
      "u5"
     ]
    }
-  ]
+  ],
+  "calendarLead": "The scheme of work, week by week, following the UAE unified school calendar. Year 10 covers Topics 1 to 3, Year 11 covers Topics 4 and 5. Tap a lesson to open it.",
+  "calendarNote": "Term dates and breaks follow the UAE Ministry of Education unified calendar. Ramadan and Eid weeks are estimates until they are confirmed."
  },
  "topics": [
   {
@@ -3226,6 +3228,679 @@ window.HUB_DATA = {
      ]
     }
    ]
+  }
+ ],
+ "sow": [
+  {
+   "id": "y10",
+   "label": "Year 10",
+   "years": "2026–27",
+   "units": "Topics 1 to 3",
+   "terms": [
+    {
+     "title": "Autumn term · Topic 1 Business activity and influences on business",
+     "weeks": [
+      {
+       "wc": "2026-08-31",
+       "type": "teach",
+       "n": 1,
+       "items": [
+        "L:ig_1_1_1"
+       ],
+       "note": "Welcome to IGCSE Business: the course, the two papers and command words"
+      },
+      {
+       "wc": "2026-09-07",
+       "type": "teach",
+       "n": 2,
+       "items": [
+        "L:ig_1_1_2"
+       ]
+      },
+      {
+       "wc": "2026-09-14",
+       "type": "teach",
+       "n": 3,
+       "items": [
+        "L:ig_1_2_1"
+       ]
+      },
+      {
+       "wc": "2026-09-21",
+       "type": "teach",
+       "n": 4,
+       "items": [
+        "L:ig_1_2_2"
+       ]
+      },
+      {
+       "wc": "2026-09-28",
+       "type": "teach",
+       "n": 5,
+       "items": [
+        "L:ig_1_2_3"
+       ],
+       "note": "End of section check: 1.1 and 1.2"
+      },
+      {
+       "wc": "2026-10-05",
+       "type": "teach",
+       "n": 6,
+       "items": [
+        "L:ig_1_3_1"
+       ]
+      },
+      {
+       "wc": "2026-10-12",
+       "type": "break",
+       "note": "Half-term break"
+      },
+      {
+       "wc": "2026-10-19",
+       "type": "teach",
+       "n": 7,
+       "items": [
+        "L:ig_1_4_1"
+       ]
+      },
+      {
+       "wc": "2026-10-26",
+       "type": "teach",
+       "n": 8,
+       "items": [
+        "L:ig_1_5_1",
+        "L:ig_1_5_2"
+       ]
+      },
+      {
+       "wc": "2026-11-02",
+       "type": "teach",
+       "n": 9,
+       "items": [
+        "L:ig_1_5_3",
+        "L:ig_1_5_4"
+       ],
+       "note": "End of section check: 1.3 to 1.5 (include exchange rate calculations)"
+      },
+      {
+       "wc": "2026-11-09",
+       "type": "teach",
+       "n": 10,
+       "items": [
+        "L:ig_1_6_1",
+        "L:ig_1_6_2"
+       ]
+      },
+      {
+       "wc": "2026-11-16",
+       "type": "teach",
+       "n": 11,
+       "items": [
+        "L:ig_1_6_3",
+        "L:ig_1_7_1"
+       ]
+      },
+      {
+       "wc": "2026-11-23",
+       "type": "teach",
+       "n": 12,
+       "items": [
+        "L:ig_1_8_1",
+        "L:ig_1_8_2"
+       ],
+       "note": "End of section check: 1.6 to 1.8"
+      },
+      {
+       "wc": "2026-11-30",
+       "type": "review",
+       "n": 13,
+       "items": [],
+       "note": "Topic 1 review. Short week: UAE National Day"
+      },
+      {
+       "wc": "2026-12-07",
+       "type": "assess",
+       "n": 14,
+       "items": [],
+       "note": "Topic 1 test"
+      },
+      {
+       "wc": "2026-12-14",
+       "type": "break",
+       "note": "Winter break"
+      },
+      {
+       "wc": "2026-12-21",
+       "type": "break",
+       "note": "Winter break"
+      },
+      {
+       "wc": "2026-12-28",
+       "type": "break",
+       "note": "Winter break"
+      }
+     ]
+    },
+    {
+     "title": "Spring term · Topic 2 People in business",
+     "weeks": [
+      {
+       "wc": "2027-01-04",
+       "type": "teach",
+       "n": 1,
+       "items": [
+        "L:ig_2_1_1"
+       ]
+      },
+      {
+       "wc": "2027-01-11",
+       "type": "teach",
+       "n": 2,
+       "items": [
+        "L:ig_2_1_2"
+       ],
+       "note": "End of section check: 2.1"
+      },
+      {
+       "wc": "2027-01-18",
+       "type": "teach",
+       "n": 3,
+       "items": [
+        "L:ig_2_2_1"
+       ]
+      },
+      {
+       "wc": "2027-01-25",
+       "type": "teach",
+       "n": 4,
+       "items": [
+        "L:ig_2_2_2"
+       ]
+      },
+      {
+       "wc": "2027-02-01",
+       "type": "teach",
+       "n": 5,
+       "items": [
+        "L:ig_2_2_3"
+       ]
+      },
+      {
+       "wc": "2027-02-08",
+       "type": "teach",
+       "n": 6,
+       "items": [
+        "L:ig_2_2_4"
+       ],
+       "note": "End of section check: 2.2. Ramadan expected to begin around this week: shorter school day"
+      },
+      {
+       "wc": "2027-02-15",
+       "type": "teach",
+       "n": 7,
+       "items": [
+        "L:ig_2_3_1"
+       ]
+      },
+      {
+       "wc": "2027-02-22",
+       "type": "teach",
+       "n": 8,
+       "items": [
+        "L:ig_2_4_1"
+       ]
+      },
+      {
+       "wc": "2027-03-01",
+       "type": "teach",
+       "n": 9,
+       "items": [
+        "L:ig_2_4_2"
+       ],
+       "note": "End of section check: 2.3 and 2.4"
+      },
+      {
+       "wc": "2027-03-08",
+       "type": "teach",
+       "n": 10,
+       "items": [
+        "L:ig_2_5_1"
+       ],
+       "note": "Eid al-Fitr expected this week"
+      },
+      {
+       "wc": "2027-03-15",
+       "type": "teach",
+       "n": 11,
+       "items": [
+        "L:ig_2_5_2"
+       ]
+      },
+      {
+       "wc": "2027-03-22",
+       "type": "teach",
+       "n": 12,
+       "items": [
+        "L:ig_2_5_3"
+       ],
+       "note": "End of section check: 2.5"
+      },
+      {
+       "wc": "2027-03-29",
+       "type": "assess",
+       "n": 13,
+       "items": [],
+       "note": "Topic 2 review and test"
+      },
+      {
+       "wc": "2027-04-05",
+       "type": "break",
+       "note": "Spring break"
+      }
+     ]
+    },
+    {
+     "title": "Summer term · Topic 3 Business finance",
+     "weeks": [
+      {
+       "wc": "2027-04-12",
+       "type": "teach",
+       "n": 1,
+       "items": [
+        "L:ig_3_1_1"
+       ]
+      },
+      {
+       "wc": "2027-04-19",
+       "type": "teach",
+       "n": 2,
+       "items": [
+        "L:ig_3_1_2"
+       ]
+      },
+      {
+       "wc": "2027-04-26",
+       "type": "teach",
+       "n": 3,
+       "items": [
+        "L:ig_3_1_3"
+       ],
+       "note": "End of section check: 3.1"
+      },
+      {
+       "wc": "2027-05-03",
+       "type": "teach",
+       "n": 4,
+       "items": [
+        "L:ig_3_2_1"
+       ]
+      },
+      {
+       "wc": "2027-05-10",
+       "type": "teach",
+       "n": 5,
+       "items": [
+        "L:ig_3_2_2"
+       ],
+       "note": "End of section check: 3.2 (cash-flow calculations)"
+      },
+      {
+       "wc": "2027-05-17",
+       "type": "teach",
+       "n": 6,
+       "items": [
+        "L:ig_3_3_1"
+       ],
+       "note": "Short week: Eid al-Adha"
+      },
+      {
+       "wc": "2027-05-24",
+       "type": "teach",
+       "n": 7,
+       "items": [
+        "L:ig_3_3_2"
+       ]
+      },
+      {
+       "wc": "2027-05-31",
+       "type": "teach",
+       "n": 8,
+       "items": [
+        "L:ig_3_3_3"
+       ],
+       "note": "End of section check: 3.3 (break-even calculations)"
+      },
+      {
+       "wc": "2027-06-07",
+       "type": "teach",
+       "n": 9,
+       "items": [
+        "L:ig_3_4_1",
+        "L:ig_3_4_2"
+       ]
+      },
+      {
+       "wc": "2027-06-14",
+       "type": "teach",
+       "n": 10,
+       "items": [
+        "L:ig_3_5_1"
+       ],
+       "note": "End of section check: 3.4 and 3.5 (ratio calculations)"
+      },
+      {
+       "wc": "2027-06-21",
+       "type": "assess",
+       "n": 11,
+       "items": [],
+       "note": "End of Year 10 exam: Topics 1 to 3"
+      },
+      {
+       "wc": "2027-06-28",
+       "type": "review",
+       "n": 12,
+       "items": [],
+       "note": "Exam feedback and purple-pen corrections. Year ends 2 July"
+      }
+     ]
+    }
+   ],
+   "after": "Year 10 ends on 2 July 2027. Topics 4 and 5 follow in Year 11."
+  },
+  {
+   "id": "y11",
+   "label": "Year 11",
+   "years": "2027–28",
+   "units": "Topics 4 and 5",
+   "terms": [
+    {
+     "title": "Autumn term · Topic 4 Marketing",
+     "weeks": [
+      {
+       "wc": "2027-08-30",
+       "type": "review",
+       "n": 1,
+       "items": [],
+       "note": "Welcome back: recap of Topics 1 to 3 and the two papers"
+      },
+      {
+       "wc": "2027-09-06",
+       "type": "teach",
+       "n": 2,
+       "items": [
+        "L:ig_4_1_1"
+       ]
+      },
+      {
+       "wc": "2027-09-13",
+       "type": "teach",
+       "n": 3,
+       "items": [
+        "L:ig_4_1_2"
+       ]
+      },
+      {
+       "wc": "2027-09-20",
+       "type": "teach",
+       "n": 4,
+       "items": [
+        "L:ig_4_1_3"
+       ],
+       "note": "End of section check: 4.1"
+      },
+      {
+       "wc": "2027-09-27",
+       "type": "teach",
+       "n": 5,
+       "items": [
+        "L:ig_4_2_1"
+       ]
+      },
+      {
+       "wc": "2027-10-04",
+       "type": "teach",
+       "n": 6,
+       "items": [
+        "L:ig_4_2_2"
+       ]
+      },
+      {
+       "wc": "2027-10-11",
+       "type": "break",
+       "note": "Half-term break"
+      },
+      {
+       "wc": "2027-10-18",
+       "type": "teach",
+       "n": 7,
+       "items": [
+        "L:ig_4_2_3"
+       ],
+       "note": "End of section check: 4.2"
+      },
+      {
+       "wc": "2027-10-25",
+       "type": "teach",
+       "n": 8,
+       "items": [
+        "L:ig_4_3_1"
+       ],
+       "note": "Product: part 1"
+      },
+      {
+       "wc": "2027-11-01",
+       "type": "teach",
+       "n": 9,
+       "items": [
+        "L:ig_4_3_1"
+       ],
+       "note": "Product: part 2 (product life cycle and Boston matrix)"
+      },
+      {
+       "wc": "2027-11-08",
+       "type": "teach",
+       "n": 10,
+       "items": [
+        "L:ig_4_3_2"
+       ]
+      },
+      {
+       "wc": "2027-11-15",
+       "type": "teach",
+       "n": 11,
+       "items": [
+        "L:ig_4_3_3"
+       ]
+      },
+      {
+       "wc": "2027-11-22",
+       "type": "teach",
+       "n": 12,
+       "items": [
+        "L:ig_4_3_4"
+       ],
+       "note": "Promotion: part 1"
+      },
+      {
+       "wc": "2027-11-29",
+       "type": "teach",
+       "n": 13,
+       "items": [
+        "L:ig_4_3_4"
+       ],
+       "note": "Promotion: part 2. End of section check: 4.3. Short week: UAE National Day"
+      },
+      {
+       "wc": "2027-12-06",
+       "type": "assess",
+       "n": 14,
+       "items": [],
+       "note": "Topic 4 test"
+      },
+      {
+       "wc": "2027-12-13",
+       "type": "break",
+       "note": "Winter break"
+      },
+      {
+       "wc": "2027-12-20",
+       "type": "break",
+       "note": "Winter break"
+      },
+      {
+       "wc": "2027-12-27",
+       "type": "break",
+       "note": "Winter break"
+      }
+     ]
+    },
+    {
+     "title": "Spring term · Mocks, then Topic 5 Business operations",
+     "weeks": [
+      {
+       "wc": "2028-01-03",
+       "type": "review",
+       "n": 1,
+       "items": [],
+       "note": "Mock revision: Topics 1 to 4"
+      },
+      {
+       "wc": "2028-01-10",
+       "type": "assess",
+       "n": 2,
+       "items": [],
+       "note": "Mock exams: Paper 1 and Paper 2"
+      },
+      {
+       "wc": "2028-01-17",
+       "type": "assess",
+       "n": 3,
+       "items": [],
+       "note": "Mock exams continued"
+      },
+      {
+       "wc": "2028-01-24",
+       "type": "review",
+       "n": 4,
+       "items": [],
+       "note": "Mock feedback and targeted revision. Ramadan expected to begin around this week"
+      },
+      {
+       "wc": "2028-01-31",
+       "type": "review",
+       "n": 5,
+       "items": [],
+       "note": "Mock corrections in purple pen"
+      },
+      {
+       "wc": "2028-02-07",
+       "type": "teach",
+       "n": 6,
+       "items": [
+        "L:ig_5_1_1"
+       ]
+      },
+      {
+       "wc": "2028-02-14",
+       "type": "teach",
+       "n": 7,
+       "items": [
+        "L:ig_5_1_2"
+       ],
+       "note": "End of section check: 5.1"
+      },
+      {
+       "wc": "2028-02-21",
+       "type": "teach",
+       "n": 8,
+       "items": [
+        "L:ig_5_2_1"
+       ],
+       "note": "Eid al-Fitr expected around the end of this week"
+      },
+      {
+       "wc": "2028-02-28",
+       "type": "teach",
+       "n": 9,
+       "items": [
+        "L:ig_5_2_2"
+       ]
+      },
+      {
+       "wc": "2028-03-06",
+       "type": "teach",
+       "n": 10,
+       "items": [
+        "L:ig_5_2_3"
+       ],
+       "note": "End of section check: 5.2"
+      },
+      {
+       "wc": "2028-03-13",
+       "type": "teach",
+       "n": 11,
+       "items": [
+        "L:ig_5_3_1"
+       ]
+      },
+      {
+       "wc": "2028-03-20",
+       "type": "teach",
+       "n": 12,
+       "items": [
+        "L:ig_5_4_1"
+       ],
+       "note": "End of section check: 5.3 and 5.4"
+      },
+      {
+       "wc": "2028-03-27",
+       "type": "break",
+       "note": "Spring break"
+      }
+     ]
+    },
+    {
+     "title": "Summer term · Revision",
+     "weeks": [
+      {
+       "wc": "2028-04-03",
+       "type": "assess",
+       "n": 1,
+       "items": [],
+       "note": "Topic 5 test"
+      },
+      {
+       "wc": "2028-04-10",
+       "type": "review",
+       "n": 2,
+       "items": [],
+       "note": "Exam technique: 6, 9 and 12 markers"
+      },
+      {
+       "wc": "2028-04-17",
+       "type": "review",
+       "n": 3,
+       "items": [],
+       "note": "Revision: Topics 1 and 2"
+      },
+      {
+       "wc": "2028-04-24",
+       "type": "review",
+       "n": 4,
+       "items": [],
+       "note": "Revision: Topics 3 to 5"
+      },
+      {
+       "wc": "2028-05-01",
+       "type": "review",
+       "n": 5,
+       "items": [],
+       "note": "Past papers under timed conditions"
+      }
+     ]
+    }
+   ],
+   "after": "From late April: study leave and revision. Both IGCSE papers (4BS1/01 and 4BS1/02) are sat in the May/June 2028 series."
   }
  ]
 };

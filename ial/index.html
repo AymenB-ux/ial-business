@@ -374,6 +374,7 @@
   .sowtable tr.now td{box-shadow:inset 0 0 0 9999px rgba(21,112,127,.08)}
   .nowtag{display:inline-block;margin-left:.35rem;font:700 .68rem var(--fsans);color:#fff;background:var(--orange);border-radius:999px;padding:.08rem .45rem;vertical-align:1px}
   .sowitem{display:flex;align-items:baseline;gap:.45rem;background:none;border:0;padding:.1rem 0;text-align:left;cursor:pointer;font:inherit;color:var(--ink)}
+  a.sowitem{text-decoration:none}
   .sowitem:hover .st{color:var(--orange);text-decoration:underline}
   .sowitem .dot{flex:none;width:.6rem;height:.6rem;border-radius:50%;background:var(--line);transform:translateY(-1px)}
   .sowitem .dot.r{background:#d64545}.sowitem .dot.a{background:var(--amber)}.sowitem .dot.g{background:var(--green)}
@@ -474,9 +475,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796971593"></script>
-<script src="data.js?v=1796971593"></script>
-<script src="icons.js?v=1796971593"></script>
+<script src="assets.js?v=1796971820"></script>
+<script src="data.js?v=1796971820"></script>
+<script src="icons.js?v=1796971820"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -1165,7 +1166,10 @@
         const now=today>=s&&today<e;
         const tag=now?'<span class="nowtag">This week</span>':'';
         if(w.type==='break') return `<tr class="brk ${now?'now':''}"><td class="wk"></td><td class="wc">${fmtD(w.wc)}${tag}</td><td>${w.note}</td></tr>`;
-        const items=(w.items||[]).map(id=>{const f=pointById(id);if(!f)return '';
+        const items=(w.items||[]).map(id=>{
+          if(id.startsWith('L:')){const L=findPoint(id.slice(2));if(!L)return '';const p=L.point;
+            return `<div><a class="sowitem" href="#lesson/${p.slug}"><span class="sc">${p.code}</span><span class="st">${p.heading}</span><span class="sl">Lesson</span></a></div>`;}
+          const f=pointById(id);if(!f)return '';
           const v=RAG[id]||'';const hasL=f.p.lesson&&findPoint(f.p.lesson);
           return `<div><button class="sowitem" data-id="${id}" ${hasL?`data-lesson="${f.p.lesson}"`:''}><span class="dot ${v}" title="${v==='r'?'Red':v==='a'?'Amber':v==='g'?'Green':'Not rated'}"></span><span class="sc">${f.t.code} · ${f.p.n}</span><span class="st">${f.p.title}</span>${hasL?'<span class="sl">Lesson</span>':''}</button></div>`;}).join('');
         const cls=w.type==='assess'?'asm':w.type==='review'?'rev':'';
@@ -1177,13 +1181,14 @@
       </div>`;
     }).join('');
     app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
-      <div class="page-h"><h1>Calendar</h1><div class="lead">${(D.ui||{}).calendarLead||'The scheme of work, week by week. Year 12 covers Units 1 and 2, Year 13 covers Units 3 and 4.'} Tap a topic to open its lesson, or to rate it in My progress. The dot shows your rating.</div></div>
+      <div class="page-h"><h1>Calendar</h1><div class="lead">${(D.ui||{}).calendarLead||'The scheme of work, week by week. Year 12 covers Units 1 and 2, Year 13 covers Units 3 and 4. Tap a topic to open its lesson, or to rate it in My progress. The dot shows your rating.'}</div></div>
       <div class="ragtools" style="margin-top:0">${chips}</div>
-      <div class="note" style="margin-top:.8rem"><span>▣</span><div><b>${Y.label} · ${Y.years} · ${Y.units}.</b> Holiday weeks, Ramadan and Eid are estimates until the school calendar is published.</div></div>
+      <div class="note" style="margin-top:.8rem"><span>▣</span><div><b>${Y.label} · ${Y.years} · ${Y.units}.</b> ${(D.ui||{}).calendarNote||'Holiday weeks, Ramadan and Eid are estimates until the school calendar is published.'}</div></div>
       ${terms}
       <div class="section"><div class="section-h"><h2>After April</h2><span class="tag">Exams</span></div><p style="margin:.2rem 0 0">${Y.after}</p></div>`;
     app.querySelectorAll('.chip[data-y]').forEach(b=>b.onclick=()=>{sowYear=b.dataset.y;renderCalendar();});
     app.querySelectorAll('.sowitem').forEach(b=>b.onclick=()=>{
+      if(!b.dataset.id)return;
       if(b.dataset.lesson){location.hash='lesson/'+b.dataset.lesson;return;}
       const f=pointById(b.dataset.id);if(f){ragState.unit=f.u.id;ragState.focus=false;}
       location.hash='progress';
