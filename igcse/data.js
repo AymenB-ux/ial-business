@@ -6,7 +6,9 @@ window.HUB_DATA = {
   "title": "Mr Aymen's IGCSE Business Hub",
   "homeTitle": "Year 10/11 IGCSE Business",
   "unitsLabel": "The five topics",
-  "ragKey": "igcse-rag-v1",
+  "ragKey": "igcse-rag-v2",
+  "ragLead": "Don’t RAG a whole topic. Work through each statement one at a time and rate how you feel right now. Every red and amber becomes a revision task: that is your revision list. Tap a statement’s buttons to rate it. Your ratings save on this device.",
+  "ragKeyText": {"r": "I could not answer a question on this.", "a": "I know some of it but I need to check my notes.", "g": "I could explain this to someone else without help."},
   "sheet": "igcse",
   "unitWord": "topic",
   "subWord": "section",
@@ -556,687 +558,1945 @@ window.HUB_DATA = {
  "exams": {},
  "modelPapers": [{"id": "mp_2025jun_p1", "title": "Summer 2025 · Paper 1 (4BS1/01R)", "score": 70, "out": 80, "base": "assets/model_papers/mp_2025jun_p1", "pages": 20, "sub": "Full student script. Investigating small businesses."}, {"id": "mp_2025jun_p2", "title": "Summer 2025 · Paper 2 (4BS1/02R)", "score": 60, "out": 80, "base": "assets/model_papers/mp_2025jun_p2", "pages": 20, "sub": "Full student script. Investigating large businesses."}, {"id": "mp_2024nov_p1", "title": "November 2024 · Paper 1 (4BS1/01)", "score": 64, "out": 80, "base": "assets/model_papers/mp_2024nov_p1", "pages": 22, "sub": "Full student script. Investigating small businesses."}, {"id": "mp_2024nov_p2", "title": "November 2024 · Paper 2 (4BS1/02)", "score": 64, "out": 80, "base": "assets/model_papers/mp_2024nov_p2", "pages": 24, "sub": "Full student script. Investigating large businesses."}, {"id": "mp_2024jun_p1", "title": "Summer 2024 · Paper 1 (4BS1/01R)", "score": 70, "out": 80, "base": "assets/model_papers/mp_2024jun_p1", "pages": 20, "sub": "Full student script. Investigating small businesses."}, {"id": "mp_2024jun_p2", "title": "Summer 2024 · Paper 2 (4BS1/02R)", "score": 65, "out": 80, "base": "assets/model_papers/mp_2024jun_p2", "pages": 20, "sub": "Full student script. Investigating large businesses."}],
  "tracker": [
-  {
-   "id": "u1",
-   "code": "Topic 1",
-   "qual": "4BS1",
-   "title": "Business activity and influences on business",
-   "topics": [
-    {
-     "code": "1.1",
-     "title": "Business objectives",
-     "points": [
-      {
-       "id": "1.1.1",
-       "n": 1,
-       "title": "Financial and non-financial aims",
-       "know": [
-        "Financial aims: survival, profit, sales, market share and financial security.",
-        "Non-financial aims: social objectives, personal satisfaction, challenge, independence and control."
-       ]
-      },
-      {
-       "id": "1.1.2",
-       "n": 2,
-       "title": "Why objectives change",
-       "know": [
-        "How and why objectives change as a business evolves: market conditions, technology, performance, legislation and internal reasons."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.2",
-     "title": "Types of organisations",
-     "points": [
-      {
-       "id": "1.2.1",
-       "n": 1,
-       "title": "Types of business ownership",
-       "know": [
-        "Sole trader, partnership, private and public limited companies, and public corporations."
-       ]
-      },
-      {
-       "id": "1.2.2",
-       "n": 2,
-       "title": "Ownership, risk and control",
-       "know": [
-        "Risk, ownership and limited liability.",
-        "Reasons for and against public ownership; control, sources of finance and use of profits.",
-        "Which form of ownership suits which business, and its stakeholders."
-       ]
-      },
-      {
-       "id": "1.2.3",
-       "n": 3,
-       "title": "Other forms of organisation",
-       "know": [
-        "Franchises, social enterprises and multinationals."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.3",
-     "title": "Classification of businesses",
-     "points": [
-      {
-       "id": "1.3.1",
-       "n": 1,
-       "title": "Primary, secondary and tertiary",
-       "know": [
-        "Primary: extracting raw materials. Secondary: turning materials into goods. Tertiary: providing services.",
-        "How the balance between the sectors changes."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.4",
-     "title": "Decisions on location",
-     "points": [
-      {
-       "id": "1.4.1",
-       "n": 1,
-       "title": "Factors affecting location",
-       "know": [
-        "Proximity to the market, labour, materials and competitors.",
-        "The nature of the business activity.",
-        "The internet: e-commerce and/or fixed premises; legal controls and trade blocs."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.5",
-     "title": "Business and the international economy",
-     "points": [
-      {
-       "id": "1.5.1",
-       "n": 1,
-       "title": "Globalisation",
-       "know": [
-        "What globalisation means, and the opportunities and threats it brings for businesses."
-       ]
-      },
-      {
-       "id": "1.5.2",
-       "n": 2,
-       "title": "Multinationals",
-       "know": [
-        "Benefits to the business of being a multinational.",
-        "Benefits and drawbacks for the host country."
-       ]
-      },
-      {
-       "id": "1.5.3",
-       "n": 3,
-       "title": "Exchange rate calculations",
-       "know": [
-        "Converting prices and costs between currencies using an exchange rate."
-       ]
-      },
-      {
-       "id": "1.5.4",
-       "n": 4,
-       "title": "Exchange rate changes",
-       "know": [
-        "How appreciation and depreciation affect competitiveness, importers and exporters."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.6",
-     "title": "Government objectives and policies",
-     "points": [
-      {
-       "id": "1.6.1",
-       "n": 1,
-       "title": "Government spending and taxation",
-       "know": [
-        "Government spending on public services, how it is funded through taxation, and the limits on spending."
-       ]
-      },
-      {
-       "id": "1.6.2",
-       "n": 2,
-       "title": "How government affects business",
-       "know": [
-        "Infrastructure, legislation and trade policy, including trading blocs and tariffs."
-       ]
-      },
-      {
-       "id": "1.6.3",
-       "n": 3,
-       "title": "Interest rates",
-       "know": [
-        "How changes in interest rates affect businesses and consumer spending."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.7",
-     "title": "External factors",
-     "points": [
-      {
-       "id": "1.7.1",
-       "n": 1,
-       "title": "External influences on business",
-       "know": [
-        "Social, technological, environmental and political factors, and how they affect business decisions."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "1.8",
-     "title": "What makes a business successful?",
-     "points": [
-      {
-       "id": "1.8.1",
-       "n": 1,
-       "title": "Measuring success",
-       "know": [
-        "Revenue, market share, customer satisfaction, profit, growth, and owner, shareholder and employee satisfaction."
-       ]
-      },
-      {
-       "id": "1.8.2",
-       "n": 2,
-       "title": "Why businesses fail",
-       "know": [
-        "Cash-flow problems or lack of finance, lack of competitiveness, and failing to adapt to change."
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "u2",
-   "code": "Topic 2",
-   "qual": "4BS1",
-   "title": "People in business",
-   "topics": [
-    {
-     "code": "2.1",
-     "title": "Internal and external communication",
-     "points": [
-      {
-       "id": "2.1.1",
-       "n": 1,
-       "title": "Methods of communication",
-       "know": [
-        "Why communication matters, the methods available including IT, and their benefits and limitations."
-       ]
-      },
-      {
-       "id": "2.1.2",
-       "n": 2,
-       "title": "Barriers to communication",
-       "know": [
-        "Barriers to effective communication, the problems they cause, and how to remove them."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "2.2",
-     "title": "Recruitment and selection process",
-     "points": [
-      {
-       "id": "2.2.1",
-       "n": 1,
-       "title": "Types of employment",
-       "know": [
-        "Full-time, part-time, job share, and casual, seasonal or temporary work."
-       ]
-      },
-      {
-       "id": "2.2.2",
-       "n": 2,
-       "title": "Recruitment documents",
-       "know": [
-        "Job description, person specification, application form and CV/résumé."
-       ]
-      },
-      {
-       "id": "2.2.3",
-       "n": 3,
-       "title": "Internal and external recruitment",
-       "know": [
-        "Internal vs external recruitment, job adverts, shortlisting and interviews."
-       ]
-      },
-      {
-       "id": "2.2.4",
-       "n": 4,
-       "title": "Legal controls",
-       "know": [
-        "Equal opportunities and minimum wage laws, and their effect on recruitment and pay."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "2.3",
-     "title": "Training",
-     "points": [
-      {
-       "id": "2.3.1",
-       "n": 1,
-       "title": "Training",
-       "know": [
-        "Why training matters; induction, on-the-job and off-the-job training.",
-        "Training to meet health and safety rules; benefits and limitations of each type."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "2.4",
-     "title": "Motivation and rewards",
-     "points": [
-      {
-       "id": "2.4.1",
-       "n": 1,
-       "title": "Motivation theory",
-       "know": [
-        "Why motivation matters: attracting and keeping staff, productivity.",
-        "The theories of Herzberg, Maslow and Taylor."
-       ]
-      },
-      {
-       "id": "2.4.2",
-       "n": 2,
-       "title": "Financial and non-financial methods",
-       "know": [
-        "Financial: pay, bonus, commission, promotion and fringe benefits.",
-        "Non-financial: job rotation, job enrichment and autonomy."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "2.5",
-     "title": "Organisation structure and employees",
-     "points": [
-      {
-       "id": "2.5.1",
-       "n": 1,
-       "title": "Organisation charts",
-       "know": [
-        "Hierarchical vs flat structures; centralised vs decentralised."
-       ]
-      },
-      {
-       "id": "2.5.2",
-       "n": 2,
-       "title": "Roles and accountability",
-       "know": [
-        "Span of control, chain of command and delegation."
-       ]
-      },
-      {
-       "id": "2.5.3",
-       "n": 3,
-       "title": "Functional areas",
-       "know": [
-        "The roles of human resources, finance, marketing and production."
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "u3",
-   "code": "Topic 3",
-   "qual": "4BS1",
-   "title": "Business finance",
-   "topics": [
-    {
-     "code": "3.1",
-     "title": "Business finance: sources",
-     "points": [
-      {
-       "id": "3.1.1",
-       "n": 1,
-       "title": "Why businesses need finance",
-       "know": [
-        "Short-term and long-term finance needs; finance for start-up and for expansion."
-       ]
-      },
-      {
-       "id": "3.1.2",
-       "n": 2,
-       "title": "Internal sources",
-       "know": [
-        "Personal savings, retained profit and selling assets."
-       ]
-      },
-      {
-       "id": "3.1.3",
-       "n": 3,
-       "title": "External sources",
-       "know": [
-        "Overdrafts and trade payables; loan capital and share capital, including flotation.",
-        "Venture capital and crowdfunding."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "3.2",
-     "title": "Cash-flow forecasting",
-     "points": [
-      {
-       "id": "3.2.1",
-       "n": 1,
-       "title": "Importance of cash",
-       "know": [
-        "Why cash matters: paying suppliers, overheads and employees, and avoiding insolvency.",
-        "The difference between cash and profit."
-       ]
-      },
-      {
-       "id": "3.2.2",
-       "n": 2,
-       "title": "Cash-flow forecasts",
-       "know": [
-        "Completing and interpreting a forecast: inflows, outflows, net cash flow, opening and closing balances."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "3.3",
-     "title": "Costs and break-even analysis",
-     "points": [
-      {
-       "id": "3.3.1",
-       "n": 1,
-       "title": "Revenue, costs and profit",
-       "know": [
-        "Revenue, fixed costs, variable costs, total costs, and profit and loss."
-       ]
-      },
-      {
-       "id": "3.3.2",
-       "n": 2,
-       "title": "Break-even",
-       "know": [
-        "The concept of break-even and calculating it by formula or from a diagram."
-       ]
-      },
-      {
-       "id": "3.3.3",
-       "n": 3,
-       "title": "Interpreting break-even",
-       "know": [
-        "Reading break-even charts, the effect of changes in revenue and costs, and the limitations of break-even."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "3.4",
-     "title": "Financial documents",
-     "points": [
-      {
-       "id": "3.4.1",
-       "n": 1,
-       "title": "Statement of comprehensive income",
-       "know": [
-        "The main features and how it is used in decision-making (you won't construct one)."
-       ]
-      },
-      {
-       "id": "3.4.2",
-       "n": 2,
-       "title": "Statement of financial position",
-       "know": [
-        "The main features and how to interpret it (you won't construct one)."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "3.5",
-     "title": "Accounts analysis",
-     "points": [
-      {
-       "id": "3.5.1",
-       "n": 1,
-       "title": "Ratio calculations",
-       "know": [
-        "Gross profit margin, operating profit margin, markup, ROCE, current ratio and acid test ratio."
-       ]
-      },
-      {
-       "id": "3.5.2",
-       "n": 2,
-       "title": "Liquidity and comparisons",
-       "know": [
-        "Interpreting liquidity, and comparing with previous years or other businesses."
-       ]
-      },
-      {
-       "id": "3.5.3",
-       "n": 3,
-       "title": "Using financial information",
-       "know": [
-        "Using financial documents to assess performance and inform decisions."
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "u4",
-   "code": "Topic 4",
-   "qual": "4BS1",
-   "title": "Marketing",
-   "topics": [
-    {
-     "code": "4.1",
-     "title": "Market research",
-     "points": [
-      {
-       "id": "4.1.1",
-       "n": 1,
-       "title": "Purpose of market research",
-       "know": [
-        "Understanding customer needs, finding gaps in the market, reducing risk and informing decisions."
-       ]
-      },
-      {
-       "id": "4.1.2",
-       "n": 2,
-       "title": "Primary and secondary research",
-       "know": [
-        "Primary: surveys, questionnaires, focus groups, observation and test marketing.",
-        "Secondary: internet, market reports and government reports."
-       ]
-      },
-      {
-       "id": "4.1.3",
-       "n": 3,
-       "title": "Data and reliability",
-       "know": [
-        "Qualitative vs quantitative data, social media as a source, and how reliable the data is."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "4.2",
-     "title": "The market",
-     "points": [
-      {
-       "id": "4.2.1",
-       "n": 1,
-       "title": "Importance of marketing",
-       "know": [
-        "Meeting customer needs and building loyalty; market vs product orientation.",
-        "Market share; niche vs mass marketing."
-       ]
-      },
-      {
-       "id": "4.2.2",
-       "n": 2,
-       "title": "Changing customer needs",
-       "know": [
-        "Responding to changes in customer needs, spending patterns and competition."
-       ]
-      },
-      {
-       "id": "4.2.3",
-       "n": 3,
-       "title": "Market segmentation",
-       "know": [
-        "Segmenting by location, demographics, lifestyle, income and age."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "4.3",
-     "title": "The marketing mix",
-     "points": [
-      {
-       "id": "4.3.1",
-       "n": 1,
-       "title": "Product",
-       "know": [
-        "Developing new products, goods vs services, packaging.",
-        "The product life cycle and extension strategies; the Boston matrix."
-       ]
-      },
-      {
-       "id": "4.3.2",
-       "n": 2,
-       "title": "Price",
-       "know": [
-        "Cost-plus, penetration, competition, skimming and promotional pricing, and when to use each."
-       ]
-      },
-      {
-       "id": "4.3.3",
-       "n": 3,
-       "title": "Place",
-       "know": [
-        "Retailers and e-tailers (e-commerce) as ways of distributing products."
-       ]
-      },
-      {
-       "id": "4.3.4",
-       "n": 4,
-       "title": "Promotion",
-       "know": [
-        "Advertising, sponsorship, product trials, special offers and branding; above and below the line.",
-        "Public relations and digital promotion: targeted and viral online advertising, e-newsletters; the importance of a brand."
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "u5",
-   "code": "Topic 5",
-   "qual": "4BS1",
-   "title": "Business operations",
-   "topics": [
-    {
-     "code": "5.1",
-     "title": "Economies and diseconomies of scale",
-     "points": [
-      {
-       "id": "5.1.1",
-       "n": 1,
-       "title": "Economies of scale",
-       "know": [
-        "Internal and external economies of scale and how they reduce average costs."
-       ]
-      },
-      {
-       "id": "5.1.2",
-       "n": 2,
-       "title": "Diseconomies of scale",
-       "know": [
-        "Diseconomies of scale and the limits to growth."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "5.2",
-     "title": "Production",
-     "points": [
-      {
-       "id": "5.2.1",
-       "n": 1,
-       "title": "Methods of production",
-       "know": [
-        "Job, batch and flow production; labour and capital intensive methods.",
-        "Calculating productivity and the effect of improving it."
-       ]
-      },
-      {
-       "id": "5.2.2",
-       "n": 2,
-       "title": "Lean production",
-       "know": [
-        "Just in time (JIT), Kaizen, and using resources effectively."
-       ]
-      },
-      {
-       "id": "5.2.3",
-       "n": 3,
-       "title": "Technology in production",
-       "know": [
-        "Using technology such as robotics; balancing cost, productivity, quality and flexibility."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "5.3",
-     "title": "Factors of production",
-     "points": [
-      {
-       "id": "5.3.1",
-       "n": 1,
-       "title": "Factors of production",
-       "know": [
-        "The changing relationship between enterprise, capital, land and labour; capital vs labour intensive activities."
-       ]
-      }
-     ]
-    },
-    {
-     "code": "5.4",
-     "title": "Quality",
-     "points": [
-      {
-       "id": "5.4.1",
-       "n": 1,
-       "title": "Quality",
-       "know": [
-        "Quality in goods and services, quality control and total quality management (TQM).",
-        "Quality as a source of competitive advantage."
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+ {
+  "id": "u1",
+  "code": "Topic 1",
+  "qual": "4BS1",
+  "title": "Business activity and influences on business",
+  "topics": [
+   {
+    "code": "1",
+    "title": "What is business activity?",
+    "points": [
+     {
+      "id": "s1.1",
+      "n": 1,
+      "title": "Explain the difference between needs and wants, and between goods and services",
+      "know": []
+     },
+     {
+      "id": "s1.2",
+      "n": 2,
+      "title": "Explain the purpose of business activity and how businesses meet customer needs",
+      "know": []
+     },
+     {
+      "id": "s1.3",
+      "n": 3,
+      "title": "Name and define the four factors of production (land, labour, capital, enterprise)",
+      "know": []
+     },
+     {
+      "id": "s1.4",
+      "n": 4,
+      "title": "Explain opportunity cost and apply it to a business decision",
+      "know": []
+     },
+     {
+      "id": "s1.5",
+      "n": 5,
+      "title": "Explain what added value is and describe ways a business can increase it",
+      "know": []
+     },
+     {
+      "id": "s1.6",
+      "n": 6,
+      "title": "Describe the characteristics and role of an entrepreneur",
+      "know": []
+     },
+     {
+      "id": "s1.7",
+      "n": 7,
+      "title": "Explain the risks and rewards of starting a business",
+      "know": []
+     },
+     {
+      "id": "s1.8",
+      "n": 8,
+      "title": "Explain why business is dynamic and must respond to change",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "2",
+    "title": "Business Objectives",
+    "points": [
+     {
+      "id": "s2.1",
+      "n": 1,
+      "title": "State the main business objectives: survival, profit, growth, market share, customer satisfaction, social and ethical aims",
+      "know": []
+     },
+     {
+      "id": "s2.2",
+      "n": 2,
+      "title": "Explain why objectives differ between businesses and change over time",
+      "know": []
+     },
+     {
+      "id": "s2.3",
+      "n": 3,
+      "title": "Explain the objectives of a social enterprise and how they differ from a private business",
+      "know": []
+     },
+     {
+      "id": "s2.4",
+      "n": 4,
+      "title": "Identify the main stakeholders of a business (owners, employees, customers, suppliers, government, local community, pressure groups)",
+      "know": []
+     },
+     {
+      "id": "s2.5",
+      "n": 5,
+      "title": "Explain the objectives of each stakeholder group",
+      "know": []
+     },
+     {
+      "id": "s2.6",
+      "n": 6,
+      "title": "Explain how and why stakeholder objectives conflict, and how a business might resolve this",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "3",
+    "title": "Sole Traders, Partnerships, Social Enterprises and Franchises",
+    "points": [
+     {
+      "id": "s3.1",
+      "n": 1,
+      "title": "Describe the features of a sole trader and explain its advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s3.2",
+      "n": 2,
+      "title": "Describe the features of a partnership and the purpose of a deed of partnership",
+      "know": []
+     },
+     {
+      "id": "s3.3",
+      "n": 3,
+      "title": "Explain the advantages and disadvantages of a partnership",
+      "know": []
+     },
+     {
+      "id": "s3.4",
+      "n": 4,
+      "title": "Explain what unlimited liability means and why it is a risk to the owner",
+      "know": []
+     },
+     {
+      "id": "s3.5",
+      "n": 5,
+      "title": "Describe the features and aims of a social enterprise",
+      "know": []
+     },
+     {
+      "id": "s3.6",
+      "n": 6,
+      "title": "Explain how a franchise works, including the roles of franchisor and franchisee",
+      "know": []
+     },
+     {
+      "id": "s3.7",
+      "n": 7,
+      "title": "Explain the advantages and disadvantages of franchising for BOTH the franchisor and the franchisee",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "4",
+    "title": "Limited Companies and Multinationals",
+    "points": [
+     {
+      "id": "s4.1",
+      "n": 1,
+      "title": "Explain what limited liability means and why it protects shareholders",
+      "know": []
+     },
+     {
+      "id": "s4.2",
+      "n": 2,
+      "title": "Describe the features of a private limited company (Ltd) — shares, shareholders, control",
+      "know": []
+     },
+     {
+      "id": "s4.3",
+      "n": 3,
+      "title": "Describe the features of a public limited company (plc) — stock exchange, flotation",
+      "know": []
+     },
+     {
+      "id": "s4.4",
+      "n": 4,
+      "title": "Explain the key differences between an Ltd and a plc",
+      "know": []
+     },
+     {
+      "id": "s4.5",
+      "n": 5,
+      "title": "Explain the advantages and disadvantages of each type of limited company",
+      "know": []
+     },
+     {
+      "id": "s4.6",
+      "n": 6,
+      "title": "Explain what is meant by a multinational company and why companies expand overseas",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "5",
+    "title": "Public Corporations",
+    "points": [
+     {
+      "id": "s5.1",
+      "n": 1,
+      "title": "Explain what a public corporation is and give examples",
+      "know": []
+     },
+     {
+      "id": "s5.2",
+      "n": 2,
+      "title": "Explain who owns and controls a public corporation",
+      "know": []
+     },
+     {
+      "id": "s5.3",
+      "n": 3,
+      "title": "Explain the objectives of public corporations and how they differ from private-sector objectives",
+      "know": []
+     },
+     {
+      "id": "s5.4",
+      "n": 4,
+      "title": "Explain the advantages and disadvantages of public ownership",
+      "know": []
+     },
+     {
+      "id": "s5.5",
+      "n": 5,
+      "title": "Explain what privatisation and nationalisation mean, and their effects on stakeholders",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "6",
+    "title": "Appropriateness of different forms of ownership",
+    "points": [
+     {
+      "id": "s6.1",
+      "n": 1,
+      "title": "Explain the factors that influence the choice of business ownership (size, capital needed, liability/risk, control, sharing profit, privacy)",
+      "know": []
+     },
+     {
+      "id": "s6.2",
+      "n": 2,
+      "title": "Explain why a business may change its legal structure as it grows",
+      "know": []
+     },
+     {
+      "id": "s6.3",
+      "n": 3,
+      "title": "Compare the trade-offs between control, risk and access to finance",
+      "know": []
+     },
+     {
+      "id": "s6.4",
+      "n": 4,
+      "title": "Recommend and justify the most appropriate form of ownership for a given business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "7",
+    "title": "Classification of Business",
+    "points": [
+     {
+      "id": "s7.1",
+      "n": 1,
+      "title": "Define the primary, secondary and tertiary sectors and classify businesses into each",
+      "know": []
+     },
+     {
+      "id": "s7.2",
+      "n": 2,
+      "title": "Explain the chain of production and how the sectors are interdependent",
+      "know": []
+     },
+     {
+      "id": "s7.3",
+      "n": 3,
+      "title": "Explain how the relative importance of each sector changes as a country develops (including deindustrialisation)",
+      "know": []
+     },
+     {
+      "id": "s7.4",
+      "n": 4,
+      "title": "Explain the difference between the private sector and the public sector",
+      "know": []
+     },
+     {
+      "id": "s7.5",
+      "n": 5,
+      "title": "Explain the impact of a change in sector balance on employment and businesses",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "8",
+    "title": "Decisions on location",
+    "points": [
+     {
+      "id": "s8.1",
+      "n": 1,
+      "title": "Identify the main factors affecting location: market, labour, raw materials, competitors, costs and rent, transport and infrastructure, government incentives, technology",
+      "know": []
+     },
+     {
+      "id": "s8.2",
+      "n": 2,
+      "title": "Explain how location factors differ for primary, secondary and tertiary businesses",
+      "know": []
+     },
+     {
+      "id": "s8.3",
+      "n": 3,
+      "title": "Explain why a business may relocate or locate overseas (offshoring)",
+      "know": []
+     },
+     {
+      "id": "s8.4",
+      "n": 4,
+      "title": "Explain how technology and e-commerce have changed location decisions",
+      "know": []
+     },
+     {
+      "id": "s8.5",
+      "n": 5,
+      "title": "Recommend and justify the best location for a given business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "9",
+    "title": "Globalisation",
+    "points": [
+     {
+      "id": "s9.1",
+      "n": 1,
+      "title": "Define globalisation",
+      "know": []
+     },
+     {
+      "id": "s9.2",
+      "n": 2,
+      "title": "Explain the reasons for the growth of globalisation (transport, technology, communication, fewer trade barriers)",
+      "know": []
+     },
+     {
+      "id": "s9.3",
+      "n": 3,
+      "title": "Explain the opportunities globalisation creates for businesses",
+      "know": []
+     },
+     {
+      "id": "s9.4",
+      "n": 4,
+      "title": "Explain the threats globalisation creates for businesses",
+      "know": []
+     },
+     {
+      "id": "s9.5",
+      "n": 5,
+      "title": "Explain the impact of globalisation on consumers, workers and economies",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "10",
+    "title": "The importance and growth of multinational companies",
+    "points": [
+     {
+      "id": "s10.1",
+      "n": 1,
+      "title": "Define a multinational company (MNC) and give examples",
+      "know": []
+     },
+     {
+      "id": "s10.2",
+      "n": 2,
+      "title": "Explain the reasons why a business becomes a multinational",
+      "know": []
+     },
+     {
+      "id": "s10.3",
+      "n": 3,
+      "title": "Explain the benefits of MNCs to the host country",
+      "know": []
+     },
+     {
+      "id": "s10.4",
+      "n": 4,
+      "title": "Explain the drawbacks of MNCs to the host country",
+      "know": []
+     },
+     {
+      "id": "s10.5",
+      "n": 5,
+      "title": "Evaluate the impact of an MNC on different stakeholder groups",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "11",
+    "title": "International Trade and Exchange Rates",
+    "points": [
+     {
+      "id": "s11.1",
+      "n": 1,
+      "title": "Explain what imports and exports are, and why countries trade",
+      "know": []
+     },
+     {
+      "id": "s11.2",
+      "n": 2,
+      "title": "Explain what an exchange rate is",
+      "know": []
+     },
+     {
+      "id": "s11.3",
+      "n": 3,
+      "title": "Convert between currencies using a given exchange rate",
+      "know": []
+     },
+     {
+      "id": "s11.4",
+      "n": 4,
+      "title": "Explain the effect of a rising and a falling exchange rate on importers and exporters (SPICED / WPIDEC)",
+      "know": []
+     },
+     {
+      "id": "s11.5",
+      "n": 5,
+      "title": "Explain what tariffs and quotas are and describe their effects on business",
+      "know": []
+     },
+     {
+      "id": "s11.6",
+      "n": 6,
+      "title": "Explain what a trading bloc is, and its advantages and disadvantages",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "12",
+    "title": "Government Objectives and Policies",
+    "points": [
+     {
+      "id": "s12.1",
+      "n": 1,
+      "title": "State the main government economic objectives (economic growth, low inflation, low unemployment, balance of payments, protecting the environment)",
+      "know": []
+     },
+     {
+      "id": "s12.2",
+      "n": 2,
+      "title": "Explain how taxation (income tax, corporation tax, VAT) affects businesses and consumers",
+      "know": []
+     },
+     {
+      "id": "s12.3",
+      "n": 3,
+      "title": "Explain how a change in interest rates affects businesses and consumers",
+      "know": []
+     },
+     {
+      "id": "s12.4",
+      "n": 4,
+      "title": "Explain how government spending and legislation affect business decisions",
+      "know": []
+     },
+     {
+      "id": "s12.5",
+      "n": 5,
+      "title": "Explain the stages of the business cycle and the impact of boom and recession on business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "13",
+    "title": "External Factors",
+    "points": [
+     {
+      "id": "s13.1",
+      "n": 1,
+      "title": "Explain how economic factors (unemployment, inflation, incomes, interest rates) affect business",
+      "know": []
+     },
+     {
+      "id": "s13.2",
+      "n": 2,
+      "title": "Explain how technological change affects business",
+      "know": []
+     },
+     {
+      "id": "s13.3",
+      "n": 3,
+      "title": "Explain how ethical and environmental issues affect business decisions and reputation",
+      "know": []
+     },
+     {
+      "id": "s13.4",
+      "n": 4,
+      "title": "Explain how competition affects business behaviour",
+      "know": []
+     },
+     {
+      "id": "s13.5",
+      "n": 5,
+      "title": "Explain how a business can respond to external change",
+      "know": []
+     },
+     {
+      "id": "s13.6",
+      "n": 6,
+      "title": "Evaluate which external factor has the greatest impact in a given context",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "14",
+    "title": "Measuring success in business",
+    "points": [
+     {
+      "id": "s14.1",
+      "n": 1,
+      "title": "Explain how success can be measured using financial data (revenue, profit, market share)",
+      "know": []
+     },
+     {
+      "id": "s14.2",
+      "n": 2,
+      "title": "Calculate and interpret market share",
+      "know": []
+     },
+     {
+      "id": "s14.3",
+      "n": 3,
+      "title": "Explain non-financial measures of success (customer satisfaction, reputation, social and environmental aims, employee wellbeing)",
+      "know": []
+     },
+     {
+      "id": "s14.4",
+      "n": 4,
+      "title": "Explain why 'success' depends on the business's own objectives and its stakeholders",
+      "know": []
+     },
+     {
+      "id": "s14.5",
+      "n": 5,
+      "title": "Compare the performance of two businesses using given data",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "15",
+    "title": "Reasons for business failure",
+    "points": [
+     {
+      "id": "s15.1",
+      "n": 1,
+      "title": "Explain internal causes of failure (poor cash flow, poor management, lack of finance, overtrading, poor marketing)",
+      "know": []
+     },
+     {
+      "id": "s15.2",
+      "n": 2,
+      "title": "Explain external causes of failure (recession, competition, changing tastes, legislation, exchange rates)",
+      "know": []
+     },
+     {
+      "id": "s15.3",
+      "n": 3,
+      "title": "Explain why cash flow problems are such a common cause of failure",
+      "know": []
+     },
+     {
+      "id": "s15.4",
+      "n": 4,
+      "title": "Suggest ways a business could reduce the risk of failure",
+      "know": []
+     },
+     {
+      "id": "s15.5",
+      "n": 5,
+      "title": "Evaluate the main reason a specific business failed",
+      "know": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u2",
+  "code": "Topic 2",
+  "qual": "4BS1",
+  "title": "People in business",
+  "topics": [
+   {
+    "code": "16",
+    "title": "The importance of good communication in business",
+    "points": [
+     {
+      "id": "s16.1",
+      "n": 1,
+      "title": "Explain the difference between internal and external communication",
+      "know": []
+     },
+     {
+      "id": "s16.2",
+      "n": 2,
+      "title": "Describe methods of communication (verbal, written, digital) and select the most appropriate one",
+      "know": []
+     },
+     {
+      "id": "s16.3",
+      "n": 3,
+      "title": "Explain the difference between one-way and two-way communication and the role of feedback",
+      "know": []
+     },
+     {
+      "id": "s16.4",
+      "n": 4,
+      "title": "Explain the benefits of effective communication to a business",
+      "know": []
+     },
+     {
+      "id": "s16.5",
+      "n": 5,
+      "title": "Explain the consequences of poor communication (motivation, errors, costs, customer service)",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "17",
+    "title": "Barriers to communication",
+    "points": [
+     {
+      "id": "s17.1",
+      "n": 1,
+      "title": "Identify barriers to communication (language and jargon, long chain of command, wrong medium, poor listening, technology failure, distractions)",
+      "know": []
+     },
+     {
+      "id": "s17.2",
+      "n": 2,
+      "title": "Explain the effect of each barrier on the business",
+      "know": []
+     },
+     {
+      "id": "s17.3",
+      "n": 3,
+      "title": "Suggest ways to remove or reduce each barrier",
+      "know": []
+     },
+     {
+      "id": "s17.4",
+      "n": 4,
+      "title": "Explain how communication becomes harder as a business grows",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "18",
+    "title": "Recruitment and Selection",
+    "points": [
+     {
+      "id": "s18.1",
+      "n": 1,
+      "title": "Describe the stages of the recruitment process (job analysis, job description, person specification, advertising)",
+      "know": []
+     },
+     {
+      "id": "s18.2",
+      "n": 2,
+      "title": "Explain the difference between internal and external recruitment, with advantages and disadvantages of each",
+      "know": []
+     },
+     {
+      "id": "s18.3",
+      "n": 3,
+      "title": "Describe selection methods (application form, CV, interview, testing, references) and their advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s18.4",
+      "n": 4,
+      "title": "Explain the costs and benefits of recruitment to a business",
+      "know": []
+     },
+     {
+      "id": "s18.5",
+      "n": 5,
+      "title": "Recommend and justify the best recruitment and selection method for a given job",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "19",
+    "title": "Legal controls over employment",
+    "points": [
+     {
+      "id": "s19.1",
+      "n": 1,
+      "title": "Explain the purpose of employment legislation",
+      "know": []
+     },
+     {
+      "id": "s19.2",
+      "n": 2,
+      "title": "Describe laws covering contracts of employment, minimum wage, working hours and holiday",
+      "know": []
+     },
+     {
+      "id": "s19.3",
+      "n": 3,
+      "title": "Describe laws on discrimination and equal pay",
+      "know": []
+     },
+     {
+      "id": "s19.4",
+      "n": 4,
+      "title": "Describe health and safety responsibilities of employers and employees",
+      "know": []
+     },
+     {
+      "id": "s19.5",
+      "n": 5,
+      "title": "Explain the impact of employment law on business costs, reputation and decision making",
+      "know": []
+     },
+     {
+      "id": "s19.6",
+      "n": 6,
+      "title": "Explain the consequences for a business of breaking employment law",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "20",
+    "title": "Training",
+    "points": [
+     {
+      "id": "s20.1",
+      "n": 1,
+      "title": "Explain the purpose of induction training",
+      "know": []
+     },
+     {
+      "id": "s20.2",
+      "n": 2,
+      "title": "Explain the difference between on-the-job and off-the-job training",
+      "know": []
+     },
+     {
+      "id": "s20.3",
+      "n": 3,
+      "title": "Explain the advantages and disadvantages of each type of training",
+      "know": []
+     },
+     {
+      "id": "s20.4",
+      "n": 4,
+      "title": "Explain the benefits of training to the business and to the employee",
+      "know": []
+     },
+     {
+      "id": "s20.5",
+      "n": 5,
+      "title": "Explain the costs and drawbacks of training",
+      "know": []
+     },
+     {
+      "id": "s20.6",
+      "n": 6,
+      "title": "Recommend and justify a suitable type of training for a given situation",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "21",
+    "title": "Importance of Motivation",
+    "points": [
+     {
+      "id": "s21.1",
+      "n": 1,
+      "title": "Explain what motivation means in a business context",
+      "know": []
+     },
+     {
+      "id": "s21.2",
+      "n": 2,
+      "title": "Explain the benefits of a motivated workforce (productivity, quality, retention, lower absenteeism)",
+      "know": []
+     },
+     {
+      "id": "s21.3",
+      "n": 3,
+      "title": "Explain the consequences of a demotivated workforce",
+      "know": []
+     },
+     {
+      "id": "s21.4",
+      "n": 4,
+      "title": "Outline Maslow's hierarchy of needs and apply it to the workplace",
+      "know": []
+     },
+     {
+      "id": "s21.5",
+      "n": 5,
+      "title": "Outline Herzberg's motivators and hygiene factors (and/or Taylor) and apply it to the workplace",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "22",
+    "title": "Methods of Motivation",
+    "points": [
+     {
+      "id": "s22.1",
+      "n": 1,
+      "title": "Describe financial methods of motivation (wage, salary, piece rate, commission, bonus, profit sharing, fringe benefits)",
+      "know": []
+     },
+     {
+      "id": "s22.2",
+      "n": 2,
+      "title": "Explain the advantages and disadvantages of each financial method",
+      "know": []
+     },
+     {
+      "id": "s22.3",
+      "n": 3,
+      "title": "Describe non-financial methods (job rotation, job enlargement, job enrichment, teamworking, promotion, praise, empowerment)",
+      "know": []
+     },
+     {
+      "id": "s22.4",
+      "n": 4,
+      "title": "Explain the advantages and disadvantages of each non-financial method",
+      "know": []
+     },
+     {
+      "id": "s22.5",
+      "n": 5,
+      "title": "Recommend and justify a suitable method of motivation for a given business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "23",
+    "title": "Organisational Structures and employees",
+    "points": [
+     {
+      "id": "s23.1",
+      "n": 1,
+      "title": "Interpret an organisational chart",
+      "know": []
+     },
+     {
+      "id": "s23.2",
+      "n": 2,
+      "title": "Define chain of command, span of control, hierarchy, delegation, subordinate and line manager",
+      "know": []
+     },
+     {
+      "id": "s23.3",
+      "n": 3,
+      "title": "Compare tall and flat structures, including advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s23.4",
+      "n": 4,
+      "title": "Explain the difference between centralised and decentralised decision making",
+      "know": []
+     },
+     {
+      "id": "s23.5",
+      "n": 5,
+      "title": "Explain how organisational structure affects communication, motivation and costs",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "24",
+    "title": "Departmental Functions",
+    "points": [
+     {
+      "id": "s24.1",
+      "n": 1,
+      "title": "Name the main functional areas: human resources, finance, marketing, operations/production and customer service",
+      "know": []
+     },
+     {
+      "id": "s24.2",
+      "n": 2,
+      "title": "Explain the role and key activities of each department",
+      "know": []
+     },
+     {
+      "id": "s24.3",
+      "n": 3,
+      "title": "Explain how the functional areas depend on and support each other",
+      "know": []
+     },
+     {
+      "id": "s24.4",
+      "n": 4,
+      "title": "Explain how the functions change as a business grows",
+      "know": []
+     },
+     {
+      "id": "s24.5",
+      "n": 5,
+      "title": "Explain the consequences of one department underperforming",
+      "know": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u3",
+  "code": "Topic 3",
+  "qual": "4BS1",
+  "title": "Business finance",
+  "topics": [
+   {
+    "code": "25",
+    "title": "Sources of Finance",
+    "points": [
+     {
+      "id": "s25.1",
+      "n": 1,
+      "title": "Explain why a business needs finance (start-up, running costs, expansion, working capital)",
+      "know": []
+     },
+     {
+      "id": "s25.2",
+      "n": 2,
+      "title": "Explain the difference between short-term and long-term finance",
+      "know": []
+     },
+     {
+      "id": "s25.3",
+      "n": 3,
+      "title": "Describe internal sources of finance (owner's capital, retained profit, sale of assets) with advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s25.4",
+      "n": 4,
+      "title": "Describe external sources (bank loan, overdraft, trade credit, share capital, venture capital, crowdfunding, leasing, hire purchase, grants) with advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s25.5",
+      "n": 5,
+      "title": "Explain the factors that affect the choice of source (size, legal structure, purpose, cost, risk)",
+      "know": []
+     },
+     {
+      "id": "s25.6",
+      "n": 6,
+      "title": "Recommend and justify the most appropriate source of finance for a given business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "26",
+    "title": "Cash Flow Forecasting",
+    "points": [
+     {
+      "id": "s26.1",
+      "n": 1,
+      "title": "Explain the difference between cash and profit",
+      "know": []
+     },
+     {
+      "id": "s26.2",
+      "n": 2,
+      "title": "Explain what a cash flow forecast is and why a business uses one",
+      "know": []
+     },
+     {
+      "id": "s26.3",
+      "n": 3,
+      "title": "Complete a cash flow forecast: cash inflows, cash outflows, net cash flow, opening and closing balance",
+      "know": []
+     },
+     {
+      "id": "s26.4",
+      "n": 4,
+      "title": "Interpret a cash flow forecast and identify problem months",
+      "know": []
+     },
+     {
+      "id": "s26.5",
+      "n": 5,
+      "title": "Suggest and evaluate ways to improve cash flow",
+      "know": []
+     },
+     {
+      "id": "s26.6",
+      "n": 6,
+      "title": "Explain the limitations of a cash flow forecast",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "27",
+    "title": "Costs",
+    "points": [
+     {
+      "id": "s27.1",
+      "n": 1,
+      "title": "Define fixed costs, variable costs and total costs, and give examples of each",
+      "know": []
+     },
+     {
+      "id": "s27.2",
+      "n": 2,
+      "title": "Calculate total costs, total revenue and profit",
+      "know": []
+     },
+     {
+      "id": "s27.3",
+      "n": 3,
+      "title": "Calculate average (unit) cost",
+      "know": []
+     },
+     {
+      "id": "s27.4",
+      "n": 4,
+      "title": "Explain the difference between revenue, profit and cash",
+      "know": []
+     },
+     {
+      "id": "s27.5",
+      "n": 5,
+      "title": "Explain how costs change as output changes",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "28",
+    "title": "Break Even",
+    "points": [
+     {
+      "id": "s28.1",
+      "n": 1,
+      "title": "Calculate contribution per unit",
+      "know": []
+     },
+     {
+      "id": "s28.2",
+      "n": 2,
+      "title": "Calculate the break-even point in units and in revenue",
+      "know": []
+     },
+     {
+      "id": "s28.3",
+      "n": 3,
+      "title": "Construct and fully label a break-even chart",
+      "know": []
+     },
+     {
+      "id": "s28.4",
+      "n": 4,
+      "title": "Identify break-even point, margin of safety, profit and loss on a chart",
+      "know": []
+     },
+     {
+      "id": "s28.5",
+      "n": 5,
+      "title": "Explain the effect of a change in price, fixed costs or variable costs on the break-even point",
+      "know": []
+     },
+     {
+      "id": "s28.6",
+      "n": 6,
+      "title": "Explain the benefits and limitations of break-even analysis",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "29",
+    "title": "Statement of comprehensive income",
+    "points": [
+     {
+      "id": "s29.1",
+      "n": 1,
+      "title": "Explain the purpose of the statement of comprehensive income (profit and loss account)",
+      "know": []
+     },
+     {
+      "id": "s29.2",
+      "n": 2,
+      "title": "Identify revenue, cost of sales, gross profit, expenses and profit for the year",
+      "know": []
+     },
+     {
+      "id": "s29.3",
+      "n": 3,
+      "title": "Calculate missing figures within the statement",
+      "know": []
+     },
+     {
+      "id": "s29.4",
+      "n": 4,
+      "title": "Calculate gross profit margin and net profit margin",
+      "know": []
+     },
+     {
+      "id": "s29.5",
+      "n": 5,
+      "title": "Interpret the statement and suggest how the business could improve its profit",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "30",
+    "title": "Statement of Financial Position",
+    "points": [
+     {
+      "id": "s30.1",
+      "n": 1,
+      "title": "Explain the purpose of the statement of financial position (balance sheet)",
+      "know": []
+     },
+     {
+      "id": "s30.2",
+      "n": 2,
+      "title": "Identify non-current assets, current assets, current liabilities, non-current liabilities and equity",
+      "know": []
+     },
+     {
+      "id": "s30.3",
+      "n": 3,
+      "title": "Calculate net current assets (working capital) and complete missing figures",
+      "know": []
+     },
+     {
+      "id": "s30.4",
+      "n": 4,
+      "title": "Explain the difference between an asset and a liability",
+      "know": []
+     },
+     {
+      "id": "s30.5",
+      "n": 5,
+      "title": "Interpret what the statement shows about the financial health of the business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "31",
+    "title": "Ratio Analysis",
+    "points": [
+     {
+      "id": "s31.1",
+      "n": 1,
+      "title": "Calculate and interpret gross profit margin",
+      "know": []
+     },
+     {
+      "id": "s31.2",
+      "n": 2,
+      "title": "Calculate and interpret net profit margin",
+      "know": []
+     },
+     {
+      "id": "s31.3",
+      "n": 3,
+      "title": "Calculate and interpret the current ratio (liquidity)",
+      "know": []
+     },
+     {
+      "id": "s31.4",
+      "n": 4,
+      "title": "Calculate and interpret return on capital employed (ROCE)",
+      "know": []
+     },
+     {
+      "id": "s31.5",
+      "n": 5,
+      "title": "Compare performance over time or between two businesses using ratios",
+      "know": []
+     },
+     {
+      "id": "s31.6",
+      "n": 6,
+      "title": "Suggest ways to improve each ratio and explain the limitations of ratio analysis",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "32",
+    "title": "The use of financial documents",
+    "points": [
+     {
+      "id": "s32.1",
+      "n": 1,
+      "title": "Identify the users of financial information (owners, managers, shareholders, lenders, employees, suppliers, government, customers)",
+      "know": []
+     },
+     {
+      "id": "s32.2",
+      "n": 2,
+      "title": "Explain why each user group needs the information and what they look for",
+      "know": []
+     },
+     {
+      "id": "s32.3",
+      "n": 3,
+      "title": "Explain why accurate financial records are important to a business",
+      "know": []
+     },
+     {
+      "id": "s32.4",
+      "n": 4,
+      "title": "Explain the limitations of financial documents (historic data, no non-financial information, window dressing)",
+      "know": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u4",
+  "code": "Topic 4",
+  "qual": "4BS1",
+  "title": "Marketing",
+  "topics": [
+   {
+    "code": "33",
+    "title": "Market Research",
+    "points": [
+     {
+      "id": "s33.1",
+      "n": 1,
+      "title": "Explain the purpose of market research",
+      "know": []
+     },
+     {
+      "id": "s33.2",
+      "n": 2,
+      "title": "Describe primary research methods (survey, questionnaire, interview, observation, focus group) with advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s33.3",
+      "n": 3,
+      "title": "Describe secondary research sources (internal data, internet, government statistics, competitor data) with advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s33.4",
+      "n": 4,
+      "title": "Explain the difference between qualitative and quantitative data",
+      "know": []
+     },
+     {
+      "id": "s33.5",
+      "n": 5,
+      "title": "Explain sampling and why a reliable, representative sample matters",
+      "know": []
+     },
+     {
+      "id": "s33.6",
+      "n": 6,
+      "title": "Interpret market research data presented in tables, charts and graphs",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "34",
+    "title": "The importance of marketing",
+    "points": [
+     {
+      "id": "s34.1",
+      "n": 1,
+      "title": "Explain what marketing is and its role within a business",
+      "know": []
+     },
+     {
+      "id": "s34.2",
+      "n": 2,
+      "title": "Explain the difference between a product-orientated and a market-orientated business",
+      "know": []
+     },
+     {
+      "id": "s34.3",
+      "n": 3,
+      "title": "Explain the aims of marketing (awareness, sales, market share, brand loyalty)",
+      "know": []
+     },
+     {
+      "id": "s34.4",
+      "n": 4,
+      "title": "Explain the difference between a mass market and a niche market, with advantages and disadvantages of each",
+      "know": []
+     },
+     {
+      "id": "s34.5",
+      "n": 5,
+      "title": "Explain how marketing links to the other functional areas",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "35",
+    "title": "Market Segmentation",
+    "points": [
+     {
+      "id": "s35.1",
+      "n": 1,
+      "title": "Explain what market segmentation means",
+      "know": []
+     },
+     {
+      "id": "s35.2",
+      "n": 2,
+      "title": "Describe the main ways a market is segmented (age, gender, income, location, lifestyle, interests)",
+      "know": []
+     },
+     {
+      "id": "s35.3",
+      "n": 3,
+      "title": "Identify the target market for a given product",
+      "know": []
+     },
+     {
+      "id": "s35.4",
+      "n": 4,
+      "title": "Explain the benefits of segmentation to a business",
+      "know": []
+     },
+     {
+      "id": "s35.5",
+      "n": 5,
+      "title": "Explain the drawbacks and risks of segmentation",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "36",
+    "title": "Product",
+    "points": [
+     {
+      "id": "s36.1",
+      "n": 1,
+      "title": "Explain what makes a product successful, including the idea of a USP",
+      "know": []
+     },
+     {
+      "id": "s36.2",
+      "n": 2,
+      "title": "Describe the stages of the product life cycle and what happens to sales at each stage",
+      "know": []
+     },
+     {
+      "id": "s36.3",
+      "n": 3,
+      "title": "Explain extension strategies and why a business uses them",
+      "know": []
+     },
+     {
+      "id": "s36.4",
+      "n": 4,
+      "title": "Explain the importance of branding and packaging",
+      "know": []
+     },
+     {
+      "id": "s36.5",
+      "n": 5,
+      "title": "Explain the importance of new product development and the risks involved",
+      "know": []
+     },
+     {
+      "id": "s36.6",
+      "n": 6,
+      "title": "Explain what a product portfolio is and why businesses have one",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "37",
+    "title": "Price",
+    "points": [
+     {
+      "id": "s37.1",
+      "n": 1,
+      "title": "Describe the main pricing strategies: cost-plus, penetration, skimming, competitive, psychological and promotional/loss leader",
+      "know": []
+     },
+     {
+      "id": "s37.2",
+      "n": 2,
+      "title": "Explain when each pricing strategy is most appropriate",
+      "know": []
+     },
+     {
+      "id": "s37.3",
+      "n": 3,
+      "title": "Calculate a selling price using cost-plus pricing",
+      "know": []
+     },
+     {
+      "id": "s37.4",
+      "n": 4,
+      "title": "Explain the factors that influence price (costs, competition, demand, stage of product life cycle, target market)",
+      "know": []
+     },
+     {
+      "id": "s37.5",
+      "n": 5,
+      "title": "Recommend and justify a pricing strategy for a given product",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "38",
+    "title": "Place",
+    "points": [
+     {
+      "id": "s38.1",
+      "n": 1,
+      "title": "Describe the main distribution channels (direct to consumer, via retailer, via wholesaler)",
+      "know": []
+     },
+     {
+      "id": "s38.2",
+      "n": 2,
+      "title": "Explain the advantages and disadvantages of each channel",
+      "know": []
+     },
+     {
+      "id": "s38.3",
+      "n": 3,
+      "title": "Explain the growth of e-commerce and its impact on businesses and consumers",
+      "know": []
+     },
+     {
+      "id": "s38.4",
+      "n": 4,
+      "title": "Explain the factors affecting the choice of distribution channel",
+      "know": []
+     },
+     {
+      "id": "s38.5",
+      "n": 5,
+      "title": "Recommend and justify a distribution channel for a given product",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "39",
+    "title": "Promotion",
+    "points": [
+     {
+      "id": "s39.1",
+      "n": 1,
+      "title": "Describe above-the-line promotion and the main advertising media, with advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s39.2",
+      "n": 2,
+      "title": "Describe below-the-line methods (sales promotion, PR, sponsorship, direct mail, personal selling)",
+      "know": []
+     },
+     {
+      "id": "s39.3",
+      "n": 3,
+      "title": "Explain digital promotion (social media, targeted advertising, influencers, viral marketing)",
+      "know": []
+     },
+     {
+      "id": "s39.4",
+      "n": 4,
+      "title": "Explain the factors affecting the choice of promotional method (budget, target market, product, competitors)",
+      "know": []
+     },
+     {
+      "id": "s39.5",
+      "n": 5,
+      "title": "Evaluate how effective a promotional method is likely to be for a given business",
+      "know": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u5",
+  "code": "Topic 5",
+  "qual": "4BS1",
+  "title": "Business operations",
+  "topics": [
+   {
+    "code": "40",
+    "title": "Economies and Diseconomies of Scale",
+    "points": [
+     {
+      "id": "s40.1",
+      "n": 1,
+      "title": "Explain what economies of scale are and their effect on average (unit) cost",
+      "know": []
+     },
+     {
+      "id": "s40.2",
+      "n": 2,
+      "title": "Describe internal economies of scale: purchasing, technical, financial, managerial, marketing and risk-bearing",
+      "know": []
+     },
+     {
+      "id": "s40.3",
+      "n": 3,
+      "title": "Explain external economies of scale",
+      "know": []
+     },
+     {
+      "id": "s40.4",
+      "n": 4,
+      "title": "Explain diseconomies of scale (communication, coordination, motivation) and their effect on unit cost",
+      "know": []
+     },
+     {
+      "id": "s40.5",
+      "n": 5,
+      "title": "Interpret or draw the unit cost curve and identify the minimum efficient scale",
+      "know": []
+     },
+     {
+      "id": "s40.6",
+      "n": 6,
+      "title": "Explain how economies of scale affect a business's competitiveness and pricing",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "41",
+    "title": "Production and Productivity",
+    "points": [
+     {
+      "id": "s41.1",
+      "n": 1,
+      "title": "Explain the difference between production and productivity",
+      "know": []
+     },
+     {
+      "id": "s41.2",
+      "n": 2,
+      "title": "Calculate labour productivity",
+      "know": []
+     },
+     {
+      "id": "s41.3",
+      "n": 3,
+      "title": "Describe job, batch and flow production, with advantages and disadvantages of each",
+      "know": []
+     },
+     {
+      "id": "s41.4",
+      "n": 4,
+      "title": "Explain the factors that affect productivity (training, motivation, technology, quality of inputs)",
+      "know": []
+     },
+     {
+      "id": "s41.5",
+      "n": 5,
+      "title": "Explain how a business can increase productivity and the possible drawbacks of doing so",
+      "know": []
+     },
+     {
+      "id": "s41.6",
+      "n": 6,
+      "title": "Recommend and justify a method of production for a given business",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "42",
+    "title": "Lean Production",
+    "points": [
+     {
+      "id": "s42.1",
+      "n": 1,
+      "title": "Explain what lean production means and its main aim (reducing waste)",
+      "know": []
+     },
+     {
+      "id": "s42.2",
+      "n": 2,
+      "title": "Explain just-in-time (JIT) stock control, with advantages and disadvantages",
+      "know": []
+     },
+     {
+      "id": "s42.3",
+      "n": 3,
+      "title": "Explain just-in-case stock control and the role of buffer stock",
+      "know": []
+     },
+     {
+      "id": "s42.4",
+      "n": 4,
+      "title": "Explain kaizen (continuous improvement) and how it is used",
+      "know": []
+     },
+     {
+      "id": "s42.5",
+      "n": 5,
+      "title": "Explain the benefits and risks of lean production for a business and its stakeholders",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "43",
+    "title": "Technology in Production",
+    "points": [
+     {
+      "id": "s43.1",
+      "n": 1,
+      "title": "Describe types of technology used in production (automation, robotics, CAD/CAM, EPOS, AI)",
+      "know": []
+     },
+     {
+      "id": "s43.2",
+      "n": 2,
+      "title": "Explain the benefits of using technology in production",
+      "know": []
+     },
+     {
+      "id": "s43.3",
+      "n": 3,
+      "title": "Explain the drawbacks of technology (cost, training, redundancy, breakdown, impact on motivation)",
+      "know": []
+     },
+     {
+      "id": "s43.4",
+      "n": 4,
+      "title": "Explain the impact of technology on employees and on customers",
+      "know": []
+     },
+     {
+      "id": "s43.5",
+      "n": 5,
+      "title": "Evaluate whether a business should invest in new technology",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "44",
+    "title": "Factors of Production",
+    "points": [
+     {
+      "id": "s44.1",
+      "n": 1,
+      "title": "Name and define the four factors of production and classify examples of each",
+      "know": []
+     },
+     {
+      "id": "s44.2",
+      "n": 2,
+      "title": "Explain how a business combines the factors of production to make goods and services",
+      "know": []
+     },
+     {
+      "id": "s44.3",
+      "n": 3,
+      "title": "Explain the difference between capital-intensive and labour-intensive production",
+      "know": []
+     },
+     {
+      "id": "s44.4",
+      "n": 4,
+      "title": "Explain the advantages and disadvantages of capital-intensive and labour-intensive production",
+      "know": []
+     },
+     {
+      "id": "s44.5",
+      "n": 5,
+      "title": "Recommend which approach suits a given business and justify it",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "45",
+    "title": "Quality",
+    "points": [
+     {
+      "id": "s45.1",
+      "n": 1,
+      "title": "Explain what quality means to a customer and to a business",
+      "know": []
+     },
+     {
+      "id": "s45.2",
+      "n": 2,
+      "title": "Explain the difference between quality control and quality assurance",
+      "know": []
+     },
+     {
+      "id": "s45.3",
+      "n": 3,
+      "title": "Explain total quality management (TQM) and quality circles",
+      "know": []
+     },
+     {
+      "id": "s45.4",
+      "n": 4,
+      "title": "Explain the benefits of good quality (reputation, repeat custom, higher prices, fewer returns)",
+      "know": []
+     },
+     {
+      "id": "s45.5",
+      "n": 5,
+      "title": "Explain the costs and consequences of poor quality",
+      "know": []
+     },
+     {
+      "id": "s45.6",
+      "n": 6,
+      "title": "Explain the importance of good customer service and how it is delivered",
+      "know": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ux",
+  "code": "Exam practice",
+  "qual": "4BS1",
+  "title": "Question types and command words",
+  "topics": [
+   {
+    "code": "1 mark",
+    "title": "1-mark questions",
+    "points": [
+     {
+      "id": "x1.1",
+      "n": 1,
+      "title": "Answer multiple-choice questions accurately under time pressure",
+      "know": []
+     },
+     {
+      "id": "x1.2",
+      "n": 2,
+      "title": "Respond correctly to 'state', 'identify' and 'give' — one short fact, no explanation needed",
+      "know": []
+     },
+     {
+      "id": "x1.3",
+      "n": 3,
+      "title": "Recognise and eliminate distractor options in multiple choice",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "2 mark",
+    "title": "2-mark questions",
+    "points": [
+     {
+      "id": "x2.1",
+      "n": 1,
+      "title": "Define key terms precisely using correct business vocabulary",
+      "know": []
+     },
+     {
+      "id": "x2.2",
+      "n": 2,
+      "title": "Give two separate points, or one point plus a short development",
+      "know": []
+     },
+     {
+      "id": "x2.3",
+      "n": 3,
+      "title": "Complete simple calculations showing the correct formula and units",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "3 mark",
+    "title": "3-mark questions",
+    "points": [
+     {
+      "id": "x3.1",
+      "n": 1,
+      "title": "Respond to 'explain' with a point plus a linked chain of reasoning (This means... This leads to... Therefore...)",
+      "know": []
+     },
+     {
+      "id": "x3.2",
+      "n": 2,
+      "title": "Apply the point to the business in the case study rather than answering generally",
+      "know": []
+     },
+     {
+      "id": "x3.3",
+      "n": 3,
+      "title": "Complete multi-step calculations, showing full working and correct units",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "6 mark",
+    "title": "6-mark questions",
+    "points": [
+     {
+      "id": "x6.1",
+      "n": 1,
+      "title": "Respond to 'analyse' by developing points in a sustained chain of reasoning",
+      "know": []
+     },
+     {
+      "id": "x6.2",
+      "n": 2,
+      "title": "Use evidence and figures from the case study as application",
+      "know": []
+     },
+     {
+      "id": "x6.3",
+      "n": 3,
+      "title": "Write two well-developed points rather than several undeveloped ones",
+      "know": []
+     },
+     {
+      "id": "x6.4",
+      "n": 4,
+      "title": "Manage timing so 6-mark questions do not eat into longer answers",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "9 mark",
+    "title": "9-mark questions",
+    "points": [
+     {
+      "id": "x9.1",
+      "n": 1,
+      "title": "Structure an 'evaluate' answer with arguments on both sides",
+      "know": []
+     },
+     {
+      "id": "x9.2",
+      "n": 2,
+      "title": "Develop each side with a full chain of analysis, applied to the business",
+      "know": []
+     },
+     {
+      "id": "x9.3",
+      "n": 3,
+      "title": "Write a justified conclusion that answers the question directly rather than repeating both sides",
+      "know": []
+     },
+     {
+      "id": "x9.4",
+      "n": 4,
+      "title": "Use 'it depends on...' reasoning to strengthen the judgement",
+      "know": []
+     }
+    ]
+   },
+   {
+    "code": "12 mark",
+    "title": "12-mark questions",
+    "points": [
+     {
+      "id": "x12.1",
+      "n": 1,
+      "title": "Interpret and use the data provided in the extract as evidence",
+      "know": []
+     },
+     {
+      "id": "x12.2",
+      "n": 2,
+      "title": "Build a balanced argument with developed analysis on both sides",
+      "know": []
+     },
+     {
+      "id": "x12.3",
+      "n": 3,
+      "title": "Reach a judgement supported by the specific evidence and context, not general statements",
+      "know": []
+     },
+     {
+      "id": "x12.4",
+      "n": 4,
+      "title": "Explain what the judgement depends on (size, objectives, market, time frame)",
+      "know": []
+     },
+     {
+      "id": "x12.5",
+      "n": 5,
+      "title": "Plan and time a 12-mark answer so it is finished within the exam",
+      "know": []
+     }
+    ]
+   }
+  ]
+ }
+]
 };
 
 window.HUB_DATA.revision = {

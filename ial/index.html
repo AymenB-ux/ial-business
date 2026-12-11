@@ -342,6 +342,9 @@
   .ragrow-t .tt{font-weight:600;line-height:1.25}
   .ragrow-t .tt::after{content:' ▾';color:var(--mute);font-size:.8em}
   .ragrow.open .ragrow-t .tt::after{content:' ▴'}
+  .ragrow.flat .ragrow-t{cursor:default}
+  .ragrow.flat .ragrow-t .tt::after{content:''}
+  .ragrow.flat .ragrow-t .tt{font-weight:500}
   .ragbtns{display:flex;gap:.3rem;flex:none}
   .ragbtns button{width:2.2rem;height:2.2rem;border-radius:9px;border:2px solid var(--line);background:var(--card);font:700 .85rem var(--fsans);cursor:pointer;color:var(--mute)}
   .ragbtns button[data-v=r]:hover,.ragbtns button[data-v=r].on{border-color:#d64545}
@@ -464,9 +467,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796964154"></script>
-<script src="data.js?v=1796964154"></script>
-<script src="icons.js?v=1796964154"></script>
+<script src="assets.js?v=1796964499"></script>
+<script src="data.js?v=1796964499"></script>
+<script src="icons.js?v=1796964499"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -1086,16 +1089,17 @@
     const T=D.tracker||[];
     const units=ragState.unit==='all'?T:T.filter(u=>u.id===ragState.unit);
     const all=ragCounts(allPoints(T));
-    const chips=[['all','All units'],...T.map(u=>[u.id,u.code])].map(([id,l])=>`<button class="chip ${ragState.unit===id?'on':''}" data-unit="${id}">${l}</button>`).join('');
+    const chips=[['all','All '+((D.ui||{}).unitWord||'unit')+'s'],...T.map(u=>[u.id,u.code])].map(([id,l])=>`<button class="chip ${ragState.unit===id?'on':''}" data-unit="${id}">${l}</button>`).join('');
     const body=units.map(u=>{
       const c=ragCounts(allPoints([u]));
       const topics=u.topics.map(t=>{
         const rows=t.points.filter(p=>!ragState.focus||RAG[p.id]!=='g').map(p=>{
           const v=RAG[p.id]||'';
           const lk=p.lesson&&findPoint(p.lesson)?`<button class="raglink" data-lesson="${p.lesson}">Open the lesson ›</button>`:'';
-          return `<div class="ragrow ${v}" id="rag-${p.id.replace(/\./g,'-')}">
+          const exp=(p.know&&p.know.length)||lk;
+          return `<div class="ragrow ${v} ${exp?'':'flat'}" id="rag-${p.id.replace(/\./g,'-')}">
             <div class="ragrow-h"><div class="ragrow-t"><div class="n">${t.code} · ${p.n}</div><div class="tt">${p.title}</div></div>${ragBtns(p.id)}</div>
-            <div class="ragrow-b"><b>What you need to know</b><ul>${p.know.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>${lk}</div>
+            ${exp?`<div class="ragrow-b"><b>What you need to know</b><ul>${p.know.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>${lk}</div>`:''}
           </div>`;}).join('');
         return rows?`<div class="ragtopic"><h3><span class="spec-code">${t.code}</span>${t.title}</h3>${rows}</div>`:'';
       }).join('');
@@ -1106,8 +1110,8 @@
       </div>`;
     }).join('');
     app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
-      <div class="page-h"><h1>My progress</h1><div class="lead">Rate every topic Red, Amber or Green, then revise the reds and ambers first. Tap a topic to see what you need to know. Your ratings save on this device.</div></div>
-      <div class="rag-key"><div class="rk-r"><b>RED</b>I can't explain or apply this yet. Full revision.</div><div class="rk-a"><b>AMBER</b>I get the idea but I make mistakes. Needs practice.</div><div class="rk-g"><b>GREEN</b>I could answer an exam question on this. Light review.</div></div>
+      <div class="page-h"><h1>My progress</h1><div class="lead">${(D.ui||{}).ragLead||'Rate every topic Red, Amber or Green, then revise the reds and ambers first. Tap a topic to see what you need to know. Your ratings save on this device.'}</div></div>
+      <div class="rag-key"><div class="rk-r"><b>RED</b>${(((D.ui||{}).ragKeyText)||{}).r||"I can't explain or apply this yet. Full revision."}</div><div class="rk-a"><b>AMBER</b>${(((D.ui||{}).ragKeyText)||{}).a||"I get the idea but I make mistakes. Needs practice."}</div><div class="rk-g"><b>GREEN</b>${(((D.ui||{}).ragKeyText)||{}).g||"I could answer an exam question on this. Light review."}</div></div>
       <div class="section"><div class="section-h"><h2>Whole course</h2><span class="tag">${all.r+all.a+all.g} of ${all.r+all.a+all.g+all.n} rated</span></div>
         ${ragBar(all)}${ragSum(all)}
         <div class="ragtools">${chips}<button class="chip ${ragState.focus?'on':''}" id="ragFocus">Hide greens</button><button class="ragreset" id="ragReset">Reset</button></div>
