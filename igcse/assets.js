@@ -249,5 +249,40 @@ window.ASSETS={
   "base": "assets/ig_4_3_4",
   "slides": 124,
   "ws_pages": 26
+ },
+ "ig_5_1_1": {
+  "base": "assets/ig_5_1_1",
+  "slides": 60,
+  "ws_pages": 17
+ },
+ "ig_5_1_2": {
+  "base": "assets/ig_5_1_2",
+  "slides": 59,
+  "ws_pages": 16
+ },
+ "ig_5_2_1": {
+  "base": "assets/ig_5_2_1",
+  "slides": 81,
+  "ws_pages": 20
+ },
+ "ig_5_2_2": {
+  "base": "assets/ig_5_2_2",
+  "slides": 61,
+  "ws_pages": 15
+ },
+ "ig_5_2_3": {
+  "base": "assets/ig_5_2_3",
+  "slides": 74,
+  "ws_pages": 18
+ },
+ "ig_5_3_1": {
+  "base": "assets/ig_5_3_1",
+  "slides": 63,
+  "ws_pages": 17
+ },
+ "ig_5_4_1": {
+  "base": "assets/ig_5_4_1",
+  "slides": 60,
+  "ws_pages": 15
  }
 };

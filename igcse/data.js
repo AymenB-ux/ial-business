@@ -567,6 +567,91 @@ window.HUB_DATA = {
      "keydef": "Promotion tells customers about a product and persuades them to buy it: above the line (advertising) and below the line (special offers, sponsorship, PR), plus digital promotion and branding."
     }
    ]
+  },
+  {
+   "id": "t51",
+   "code": "5.1",
+   "title": "Economies and diseconomies of scale",
+   "blurb": "Why average costs fall, then rise, as a business grows",
+   "icon": "down",
+   "points": [
+    {
+     "code": "5.1.1",
+     "heading": "Economies of scale",
+     "slug": "ig_5_1_1",
+     "icon": "down",
+     "keydef": "Economies of scale are the falling average costs a business gets as it grows. They can be internal (purchasing, technical, financial, managerial) or external (shared benefits in an area or industry)."
+    },
+    {
+     "code": "5.1.2",
+     "heading": "Diseconomies of scale",
+     "slug": "ig_5_1_2",
+     "icon": "up",
+     "keydef": "Diseconomies of scale are rising average costs when a business grows too big, often from poor communication, coordination or motivation. They set the limits of growth."
+    }
+   ]
+  },
+  {
+   "id": "t52",
+   "code": "5.2",
+   "title": "Production",
+   "blurb": "Methods of production, lean production and technology",
+   "icon": "design",
+   "points": [
+    {
+     "code": "5.2.1",
+     "heading": "Production processes",
+     "slug": "ig_5_2_1",
+     "icon": "design",
+     "keydef": "Job production makes one-off items, batch production makes groups of identical items, and flow production makes items continuously. Productivity = output ÷ number of workers."
+    },
+    {
+     "code": "5.2.2",
+     "heading": "Lean production",
+     "slug": "ig_5_2_2",
+     "icon": "check",
+     "keydef": "Lean production aims to cut waste: just in time (JIT) holds very little inventory, and Kaizen means small, continuous improvements."
+    },
+    {
+     "code": "5.2.3",
+     "heading": "Technology in production",
+     "slug": "ig_5_2_3",
+     "icon": "design",
+     "keydef": "Technology such as robots and automation can raise productivity and quality, but it costs a lot to buy and may reduce flexibility."
+    }
+   ]
+  },
+  {
+   "id": "t53",
+   "code": "5.3",
+   "title": "Factors of production",
+   "blurb": "Land, labour, capital and enterprise",
+   "icon": "people",
+   "points": [
+    {
+     "code": "5.3.1",
+     "heading": "Factors of production",
+     "slug": "ig_5_3_1",
+     "icon": "people",
+     "keydef": "The factors of production are land, labour, capital and enterprise. Activities can be capital intensive (mainly machines) or labour intensive (mainly people)."
+    }
+   ]
+  },
+  {
+   "id": "t54",
+   "code": "5.4",
+   "title": "Quality",
+   "blurb": "Quality control, TQM and competitive advantage",
+   "icon": "check",
+   "points": [
+    {
+     "code": "5.4.1",
+     "heading": "Quality",
+     "slug": "ig_5_4_1",
+     "icon": "check",
+     "keydef": "Quality control checks products for faults; total quality management (TQM) makes quality every employee's responsibility. High quality can give a competitive advantage."
+    }
+   ]
   }
  ],
  "units": [
@@ -725,19 +810,23 @@ window.HUB_DATA = {
    "topics": [
     {
      "code": "5.1",
-     "title": "Economies and diseconomies of scale"
+     "title": "Economies and diseconomies of scale",
+     "id": "t51"
     },
     {
      "code": "5.2",
-     "title": "Production"
+     "title": "Production",
+     "id": "t52"
     },
     {
      "code": "5.3",
-     "title": "Factors of production"
+     "title": "Factors of production",
+     "id": "t53"
     },
     {
      "code": "5.4",
-     "title": "Quality"
+     "title": "Quality",
+     "id": "t54"
     }
    ]
   }
