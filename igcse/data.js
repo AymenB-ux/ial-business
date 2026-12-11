@@ -470,6 +470,103 @@ window.HUB_DATA = {
      "keydef": "Ratios such as gross profit margin, operating profit margin, markup, ROCE, the current ratio and the acid test ratio measure profitability and liquidity."
     }
    ]
+  },
+  {
+   "id": "t41",
+   "code": "4.1",
+   "title": "Market research",
+   "blurb": "Purpose, methods and using the data",
+   "icon": "search",
+   "points": [
+    {
+     "code": "4.1.1",
+     "heading": "Purpose of market research",
+     "slug": "ig_4_1_1",
+     "icon": "search",
+     "keydef": "Market research is gathering information about customers, competitors and the market to understand customer needs, find gaps, reduce risk and support decisions."
+    },
+    {
+     "code": "4.1.2",
+     "heading": "Methods of market research",
+     "slug": "ig_4_1_2",
+     "icon": "search",
+     "keydef": "Primary research collects new data first-hand (surveys, questionnaires, focus groups, observation, test marketing). Secondary research uses data that already exists (internet, market and government reports)."
+    },
+    {
+     "code": "4.1.3",
+     "heading": "Use of data in market research",
+     "slug": "ig_4_1_3",
+     "icon": "chart",
+     "keydef": "Quantitative data is numerical; qualitative data is about opinions and feelings. Data is only useful if it is reliable, so check the sample, the source and any bias."
+    }
+   ]
+  },
+  {
+   "id": "t42",
+   "code": "4.2",
+   "title": "The market",
+   "blurb": "Importance of marketing, changing markets and segmentation",
+   "icon": "target",
+   "points": [
+    {
+     "code": "4.2.1",
+     "heading": "Importance of marketing",
+     "slug": "ig_4_2_1",
+     "icon": "target",
+     "keydef": "Marketing identifies and meets customer needs. Businesses can be market orientated or product orientated, and can target a niche market or a mass market."
+    },
+    {
+     "code": "4.2.2",
+     "heading": "Responding to changes in the market",
+     "slug": "ig_4_2_2",
+     "icon": "up",
+     "keydef": "Businesses must respond to changes in customer needs, spending patterns and competition to stay competitive."
+    },
+    {
+     "code": "4.2.3",
+     "heading": "Market segmentation",
+     "slug": "ig_4_2_3",
+     "icon": "people",
+     "keydef": "Market segmentation divides a market into groups of customers with similar features, such as location, demographics, lifestyle, income or age."
+    }
+   ]
+  },
+  {
+   "id": "t43",
+   "code": "4.3",
+   "title": "The marketing mix",
+   "blurb": "Product, price, place and promotion",
+   "icon": "mix",
+   "points": [
+    {
+     "code": "4.3.1",
+     "heading": "Product",
+     "slug": "ig_4_3_1",
+     "icon": "design",
+     "keydef": "Product covers developing new products, packaging, the product life cycle and extension strategies, and managing a portfolio with the Boston matrix."
+    },
+    {
+     "code": "4.3.2",
+     "heading": "Price",
+     "slug": "ig_4_3_2",
+     "icon": "wallet",
+     "keydef": "Pricing strategies include cost-plus, penetration, competition, skimming and promotional pricing. The right one depends on costs, competitors and the product."
+    },
+    {
+     "code": "4.3.3",
+     "heading": "Place",
+     "slug": "ig_4_3_3",
+     "icon": "map",
+     "keydef": "Place is how products reach customers: through retailers (shops) or e-tailers (selling online through e-commerce)."
+    },
+    {
+     "code": "4.3.4",
+     "heading": "Promotion",
+     "slug": "ig_4_3_4",
+     "icon": "flag",
+     "keydef": "Promotion tells customers about a product and persuades them to buy it: above the line (advertising) and below the line (special offers, sponsorship, PR), plus digital promotion and branding."
+    }
+   ]
   }
  ],
  "units": [
@@ -603,15 +700,18 @@ window.HUB_DATA = {
    "topics": [
     {
      "code": "4.1",
-     "title": "Market research"
+     "title": "Market research",
+     "id": "t41"
     },
     {
      "code": "4.2",
-     "title": "The market"
+     "title": "The market",
+     "id": "t42"
     },
     {
      "code": "4.3",
-     "title": "The marketing mix"
+     "title": "The marketing mix",
+     "id": "t43"
     }
    ]
   },
