@@ -415,20 +415,21 @@
   #coursesBtn{text-decoration:none;display:inline-flex;align-items:center}
   #coursesBtn[hidden]{display:none}
   /* revision guide + page viewer */
-  .rvbank{border-top:1px solid var(--line);padding:.9rem 0 .4rem}
+  .rvbank{border-top:1px solid var(--line)}
   .rvbank:first-of-type{border-top:0}
-  .rvbank-h{font-weight:700;color:var(--teal);font-family:var(--fserif);font-size:1.08rem}
-  .rvbank-h span{font:400 .85rem var(--fsans);color:var(--mute);margin-left:.35rem}
-  .rvlinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.45rem;margin-top:.5rem}
-  .rvl{display:flex;justify-content:space-between;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);background:var(--tile);border:1px solid var(--tile-bd);border-radius:10px;padding:.5rem .7rem;font-size:.9rem}
-  .rvl:hover{border-color:var(--teal2)}
-  .rvl b{font-weight:600}
+  .rvbank-h{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:.5rem;padding:.85rem .2rem;font-weight:700;color:var(--teal);font-family:var(--fserif);font-size:1.08rem}
+  .rvbank-h::-webkit-details-marker{display:none}
+  .rvbank-h::before{content:'▸';color:var(--orange);font-size:.9rem;transition:transform .15s;display:inline-block;width:.8rem}
+  .rvbank[open] .rvbank-h::before{transform:rotate(90deg)}
+  .rvbank-h span{font:400 .85rem var(--fsans);color:var(--mute);margin-left:auto}
+  .rvlinks{display:flex;flex-direction:column;margin:0 0 .8rem 1.3rem;border-left:2px solid var(--tile-bd)}
+  .rvl{display:flex;justify-content:space-between;align-items:center;gap:1rem;text-decoration:none;color:var(--ink);padding:.5rem .8rem;font-size:.93rem;border-bottom:1px solid var(--line)}
+  .rvl:last-child{border-bottom:0}
+  .rvl:hover{background:var(--tile)}
+  .rvl b{font-weight:500}
   .rvl .rr{color:var(--orange);font-weight:700;font-size:.82rem;white-space:nowrap}
-  .rvl.recipe{background:var(--green-s);border-color:#bfe5d3}
-  .rvl.all{background:transparent}
-  [data-theme=dark] .rvl.recipe{border-color:#1f4a3c}
-  .rvguide{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem;padding:.8rem 0;border-top:1px solid var(--line)}
-  .rvguide:first-of-type{border-top:0}
+  .rvl.recipe b{font-weight:700;color:var(--green)}
+  .rvl.all b{font-weight:700}
   .pv-wrap{background:var(--tile);border-radius:14px;padding:1rem;display:flex;justify-content:center}
   .pv-wrap img{max-width:min(820px,100%);width:100%;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12);border-radius:4px}
   .pv-bar{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem 0;background:var(--paper)}
@@ -467,9 +468,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796970787"></script>
-<script src="data.js?v=1796970787"></script>
-<script src="icons.js?v=1796970787"></script>
+<script src="assets.js?v=1796971309"></script>
+<script src="data.js?v=1796971309"></script>
+<script src="icons.js?v=1796971309"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -1188,28 +1189,26 @@
     setCrumb('Revision guide and practice questions');
     const R=D.revision;
     const onGH=/github\.io$/.test(location.hostname);
-    const banks=R.banks.map(b=>`<div class="rvbank">
-        <div class="rvbank-h">${b.label} · ${b.cw}<span>${b.count} questions</span></div>
+    const banks=R.banks.map(b=>`<details class="rvbank">
+        <summary class="rvbank-h">${b.label} · ${b.cw}<span>${b.count} questions</span></summary>
         <div class="rvlinks">
           <a class="rvl recipe" href="#view-${b.id}-1-1"><b>How to answer: ${b.recipe}</b><span class="rr">p. 1 →</span></a>
           ${b.sections.map(s=>`<a class="rvl" href="#view-${b.id}-${s.from}-${s.to}"><b>Unit ${s.unit} · ${s.title}</b><span class="rr">Q${s.q[0]}${s.q[1]!==s.q[0]?'–Q'+s.q[1]:''} →</span></a>`).join('')}
           <a class="rvl all" href="#view-${b.id}-1-${b.pages}"><b>All ${b.count} questions</b><span class="rr">${b.pages} pages →</span></a>
-          ${onGH?`<a class="rvl all" href="assets/rev/${b.id}.pdf" target="_blank" rel="noopener"><b>Print or download</b><span class="rr">PDF ↓</span></a>`:''}
-        </div></div>`).join('');
-    const guides=R.guides.map(g=>`<div class="rvguide">
-        <div class="rvbank-h">Unit ${g.unit} · ${g.title}<span>${g.pages} pages</span></div>
+        </div></details>`).join('');
+    const guides=R.guides.map(g=>`<details class="rvbank">
+        <summary class="rvbank-h">Unit ${g.unit} · ${g.title}<span>${g.pages} pages</span></summary>
         <div class="rvlinks">
           ${g.topics?`<a class="rvl recipe" href="#view-${g.id}-${g.intro.from}-${g.intro.to}"><b>Start here: how to use it and answering exam questions</b><span class="rr">${pg(g.intro.from,g.intro.to)} →</span></a>
           ${g.topics.map(t=>`<a class="rvl" href="#view-${g.id}-${t.from}-${t.to}"><b>${t.code} ${t.title}</b><span class="rr">${pg(t.from,t.to)} →</span></a>`).join('')}
           ${g.tail?`<a class="rvl" href="#view-${g.id}-${g.tail.from}-${g.tail.to}"><b>${g.tail.label}</b><span class="rr">${pg(g.tail.from,g.tail.to)} →</span></a>`:''}`
           :g.parts.map(p=>`<a class="rvl ${p.label==='Answers'?'all':''}" href="#view-${g.id}-${p.from}-${p.to}"><b>${p.label}</b><span class="rr">${pg(p.from,p.to)} →</span></a>`).join('')}
           <a class="rvl all" href="#view-${g.id}-1-${g.pages}"><b>${g.topics?'The whole guide':'The whole challenge'}</b><span class="rr">${g.pages} pages →</span></a>
-          ${onGH?`<a class="rvl all" href="assets/rev/${g.id}.pdf" target="_blank" rel="noopener"><b>Print or download</b><span class="rr">PDF ↓</span></a>`:''}
-        </div></div>`).join('');
+        </div></details>`).join('');
     app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
       <div class="page-h"><h1>Revision guide and practice questions</h1><div class="lead">Everything for revision in one place: a revision guide for each unit, and banks of past exam questions sorted by mark type and unit, each with a THINK box and a writing frame.</div></div>
       <div class="section"><div class="section-h"><h2>Practice question banks</h2><span class="tag">Past exam questions</span></div>
-        <div class="intro">Pick a mark type, read its recipe page first, then choose a unit. Write your answer in the frame, then self-assess in purple pen.</div>
+        <div class="intro">Tap a mark type to open it. Read its recipe page first, then choose a unit. Write your answer in the frame, then self-assess in purple pen.</div>
         ${banks}</div>
       <div class="section"><div class="section-h"><h2>Revision guide</h2><span class="tag">${D.revision.guides[0].topics?'One booklet per unit':'Revision challenges'}</span></div>
         <div class="intro">${D.revision.guides[0].topics?'One booklet per unit with key words, formulas, diagrams and exam technique for every topic. Pick your unit, then go straight to the topic you need.':'One challenge per unit: ten timed rounds, then exam technique. No notes, mark yourself with the answers at the back, and redo any round under 70% in three days.'}</div>
