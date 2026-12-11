@@ -502,9 +502,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796976469"></script>
-<script src="data.js?v=1796976469"></script>
-<script src="icons.js?v=1796976469"></script>
+<script src="assets.js?v=1796980160"></script>
+<script src="data.js?v=1796980160"></script>
+<script src="icons.js?v=1796980160"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -543,6 +543,7 @@
     if(parts[0]&&parts[0].indexOf('t')===0&&parts.length===1){const t=D.topics.find(x=>x.id===parts[0]);if(t){renderTopic(t);return;}}
     if(parts[0]==='lesson'&&parts[1]){const found=findPoint(parts[1]);if(found){renderLesson(found.topic,found.point);return;}}
     if(parts[0]==='exams'&&parts[1]==='cw'&&parts[2]){renderCwExample(parts[2]);return;}
+    if(parts[0]==='models'&&hasModels()){renderModels();return;}
     if(parts[0]==='progress'){renderProgress();return;}
     if(['revision','revguide','practice'].includes(parts[0])&&D.revision){renderRevision(parts[0]);return;}
     if(/^view-/.test(parts[0])&&D.revision){renderPageView(parts[0]);return;}
@@ -559,6 +560,7 @@
     const util=[
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
+      ...(hasModels()?[{id:'models',ic:'medal',tt:'Model answers',sub:'Marked papers & examiner answers'}]:[]),
       ...(D.revision?[{id:'revguide',ic:'book',tt:'Revision guides',sub:'One booklet per unit'},{id:'practice',ic:'target',tt:'Practice questions',sub:'Past questions by mark type'}]:[]),
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
       {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of work, week by week'},
@@ -855,7 +857,7 @@
     app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
       <div class="page-h"><h1>${titles[which]}</h1>${lead}</div>${body}`;
     if(which==='exams'){
-      app.querySelectorAll('.cwbtn[data-cw]').forEach(b=>b.onclick=()=>{location.hash='exams/cw/'+b.dataset.cw;});
+      app.querySelectorAll('.cwbtn[data-cw]').forEach(b=>b.onclick=()=>{cwBack='exams';location.hash='exams/cw/'+b.dataset.cw;});
       app.querySelectorAll('.mpbtn[data-mp]').forEach(b=>b.onclick=()=>openModelPaper(b.dataset.mp));
     }
   }
@@ -878,7 +880,7 @@
            <div class="reslink-s">Official Edexcel exemplar PDF — the candidate scripts for ${e.qref}</div></div>
          </a>`
       : '';
-    app.innerHTML=`<button class="backlink" onclick="location.hash='exams'">← Exam structures</button>
+    app.innerHTML=`<button class="backlink" onclick="location.hash='${cwBack}'">← ${cwBack==='models'?'Model answers':'Exam structures'}</button>
       <div class="page-h">
         <h1><span class="cweg-word">${c.word}</span> <span class="cweg-mk">${c.marks} marks · ${TIMING[c.marks]||''} mins</span></h1>
         <div class="lead">${c.wants}</div>
@@ -958,7 +960,6 @@
         <p style="font-size:.86rem;color:var(--mute);margin-top:.9rem">${(D.ui||{}).cwFoot||'Every answer builds chains from the extract: <b>point → because → this means → therefore</b>. From 8 marks up, finish with a judgement — <i>“it depends on…”</i>.'}</p>
       </div>
       ${answerSheetHtml()}
-      ${modelPapersHtml()}
       ${pearsonHtml()}`;
   }
   function answerSheetHtml(){
@@ -1077,6 +1078,28 @@
       <div class="xs-call xs-warn"><b class="h">Timing</b>Each paper is 80 marks in 1 hour 30 minutes, four sections of 20. Aim for about 15 to 20 minutes per section, leaving around 10 minutes to check. A 9 marker should take no more than 11 minutes, a 12 marker no more than 15.</div>
     </div>`;
   }
+  let cwBack='exams';
+  function hasModels(){return (D.modelPapers||[]).length||(D.commandWords||[]).some(c=>c.example)||D.cwExemplar||(D.examinerAnswers||[]).length;}
+  function renderModels(){
+    setCrumb('Model answers');
+    const ex=(D.commandWords||[]).filter(c=>c.example);
+    const exRows=ex.map(c=>`<button class="subcard cwgo" data-cw="${c.slug}">
+        <div class="sct">${c.word} <span class="mpscore">${c.marks} marks</span></div>
+        <div class="scm">A real exam question, what the sample answers scored, and the examiner's verdict.</div></button>`).join('');
+    const ea=(D.examinerAnswers||[]);
+    const eaRows=ea.map(m=>`<button class="subcard eago" data-ea="${m.id}">
+        <div class="sct">${m.title}${m.marks?` <span class="mpscore">${m.marks} marks</span>`:''}</div>
+        <div class="scm">${m.sub||''}${m.pages?` · ${m.pages} page${m.pages===1?'':'s'}`:''}</div></button>`).join('');
+    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
+      <div class="page-h"><h1>Model answers</h1><div class="lead">See what full marks looks like. Read a model, then cover it and write your own answer to the same question.</div></div>
+      ${modelPapersHtml()}
+      ${ea.length?`<div class="section"><div class="section-h"><h2>Examiner model answers</h2><span class="tag">By question</span></div><div class="intro">Model answers with the examiner's comments on why they score.</div><div class="mpgrid">${eaRows}</div></div>`:''}
+      ${ex.length?`<div class="section"><div class="section-h"><h2>Marked answers by question type</h2><span class="tag">Examiner verdicts</span></div><div class="intro">One real question for each command word, with sample answers, their marks, and what won or lost them.</div><div class="mpgrid">${exRows}</div></div>`:''}
+      ${D.cwExemplar?`<div class="section"><div class="section-h"><h2>Pearson exemplar responses</h2><span class="tag">Official</span></div><div class="reslist"><a class="reslink" href="${D.cwExemplar}" target="_blank" rel="noopener noreferrer"><div class="reslink-b"><div class="reslink-t">Exemplar answers with examiner commentary <span class="reslink-arrow">↗</span></div><div class="reslink-s">Pearson's own booklet of marked student answers. Opens in a new tab.</div></div></a></div></div>`:''}`;
+    app.querySelectorAll('.mpbtn[data-mp]').forEach(b=>b.onclick=()=>openModelPaper(b.dataset.mp));
+    app.querySelectorAll('.cwgo').forEach(b=>b.onclick=()=>{cwBack='models';location.hash='exams/cw/'+b.dataset.cw;});
+    app.querySelectorAll('.eago').forEach(b=>b.onclick=()=>{const m=ea.find(x=>x.id===b.dataset.ea);if(m)openModelPaper(m.id,m);});
+  }
   function modelPapersHtml(){
     const mps=(D.modelPapers||[]);
     if(!mps.length) return '';
@@ -1089,10 +1112,10 @@
       <div class="mpgrid">${cards}</div>
     </div>`;
   }
-  function openModelPaper(id){
-    const m=(D.modelPapers||[]).find(x=>x.id===id);if(!m)return;
-    document.getElementById('ovPill').textContent='Model paper';
-    document.getElementById('ovTitle').textContent=`${m.title} · ${m.score}/${m.out}`;
+  function openModelPaper(id,obj){
+    const m=obj||(D.modelPapers||[]).find(x=>x.id===id);if(!m)return;
+    document.getElementById('ovPill').textContent=m.score!=null?'Model paper':'Model answer';
+    document.getElementById('ovTitle').textContent=m.score!=null?`${m.title} · ${m.score}/${m.out}`:m.title;
     let imgs='';for(let i=0;i<m.pages;i++)imgs+=`<img src="${m.base}/p${String(i+1).padStart(2,'0')}.jpg" alt="Page ${i+1}" loading="lazy">`;
     document.getElementById('ovBody').innerHTML=`<div class="note"><span>📄</span><div><b>${m.pages} pages.</b> ${m.sub}</div></div><div class="wspages">${imgs}</div>`;
     ovKey=null;showOv();
