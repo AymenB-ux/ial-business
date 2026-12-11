@@ -40,18 +40,28 @@ window.HUB_DATA = {
     },
     {
       id: "t13", code: "1.3.3", title: "Marketing mix & strategy",
-      blurb: "Product, pricing, promotion, place & strategy", icon: "mix",
+      blurb: "Objectives, strategy & product design", icon: "mix",
       points: [
+        { code: "1.3.3", heading: "Marketing objectives & strategy", slug: "1_3_3_1_objectives", icon:"flag",
+          keydef: "Marketing objectives are measurable goals (e.g. grow market share); strategy is the plan to reach them across the market." },
         { code: "1.3.3", heading: "Product & service design", slug: "1_3_3_2_design", icon:"design",
           keydef: "The design mix balances function, aesthetics and cost — and increasingly, social and environmental trends." },
-        { code: "1.3.3", heading: "Pricing strategies", slug: "1_3_3_3_pricing", icon:"wallet",
-          keydef: "A pricing strategy (cost plus, skimming, penetration and others) sets the price to fit the product, the market and the firm's goal." },
-        { code: "1.3.3", heading: "Promotion & branding", slug: "1_3_3_4_promotion", icon:"flag",
-          keydef: "Promotion communicates with customers (above and below the line); branding gives a product an identity that adds value and lowers PED." },
-        { code: "1.3.3", heading: "Distribution (place)", slug: "1_3_3_5_distribution", icon:"shop",
-          keydef: "Distribution is the route a product takes to the customer — direct or through intermediaries, in shops or online." },
-        { code: "1.3.3", heading: "Marketing strategy", slug: "1_3_3_1_objectives", icon:"mix",
-          keydef: "A marketing strategy manages products over time (product life cycle, Boston matrix) and chooses mass or niche to meet objectives." },
+      ]
+    },
+    {
+      id: "t14", code: "1.3.4", title: "Managing people",
+      blurb: "Staffing, recruitment, structure, motivation & leadership", icon: "people",
+      points: [
+        { code: "1.3.4", heading: "Approaches to staffing", slug: "1_3_4_1_staffing", icon:"people",
+          keydef: "Staff can be treated as an asset to invest in, or as a cost to keep down; a flexible workforce lets a firm change its labour to match demand." },
+        { code: "1.3.4", heading: "Recruitment, selection & training", slug: "1_3_4_2_recruitment", icon:"search",
+          keydef: "Recruitment attracts applicants, selection picks the best one, and training (induction, on-the-job, off-the-job) builds their skills." },
+        { code: "1.3.4", heading: "Organisational design", slug: "1_3_4_3_design", icon:"chart",
+          keydef: "Organisational design is how a business is structured: its hierarchy, chain of command, span of control and where decisions are made." },
+        { code: "1.3.4", heading: "Motivation in theory & practice", slug: "1_3_4_4_motivation", icon:"up",
+          keydef: "Motivation is what drives staff to work hard; firms use financial incentives and non-financial methods, shaped by Taylor, Mayo, Maslow and Herzberg." },
+        { code: "1.3.4", heading: "Leadership", slug: "1_3_4_5_leadership", icon:"flag",
+          keydef: "Leadership is setting direction and inspiring people; the style (autocratic, paternalistic, democratic, laissez-faire) should suit the task and team." },
       ]
     },
   ],
@@ -67,7 +77,7 @@ window.HUB_DATA = {
         { code:"1.3.1", title:"Meeting customer needs", id:"t11" },
         { code:"1.3.2", title:"The market", id:"t12" },
         { code:"1.3.3", title:"Marketing mix & strategy", id:"t13" },
-        { code:"1.3.4", title:"Managing people" },
+        { code:"1.3.4", title:"Managing people", id:"t14" },
         { code:"1.3.5", title:"Entrepreneurs and leaders" },
       ] },
     { id:"u2", code:"Unit 2", qual:"WBS12", title:"Managing Business Activities", icon:"chart",
@@ -585,7 +595,8 @@ window.HUB_DATA.tracker = [
        "Staff as an asset vs staff as a cost; flexible workforce (multi-skilling, part-time/temporary, flexible hours, home/remote working).",
        "Distinction between dismissal and redundancy.",
        "Employer/employee relationships and individual vs collective bargaining."
-      ]
+      ],
+      "lesson": "1_3_4_1_staffing"
      },
      {
       "id": "1.3.4.2",
@@ -595,7 +606,8 @@ window.HUB_DATA.tracker = [
        "Recruitment process; internal vs external recruitment (costs and benefits).",
        "Types of training: induction, on-the-job and off-the-job training.",
        "How training links to motivation, retention and productivity."
-      ]
+      ],
+      "lesson": "1_3_4_2_recruitment"
      },
      {
       "id": "1.3.4.3",
@@ -605,7 +617,8 @@ window.HUB_DATA.tracker = [
        "Structure terms: hierarchy, chain of command, span of control, delayering, centralised vs decentralised.",
        "Types of structure: tall vs flat, and matrix structures.",
        "The impact of different structures on communication, motivation and decision-making."
-      ]
+      ],
+      "lesson": "1_3_4_3_design"
      },
      {
       "id": "1.3.4.4",
@@ -615,7 +628,8 @@ window.HUB_DATA.tracker = [
        "Theories: Taylor (scientific management), Mayo (human relations), Maslow (hierarchy of needs), Herzberg (two-factor theory).",
        "Financial incentives: piecework, commission, bonus, profit share, performance-related pay.",
        "Non-financial techniques: delegation, consultation, empowerment, team working, job enrichment/enlargement/rotation."
-      ]
+      ],
+      "lesson": "1_3_4_4_motivation"
      },
      {
       "id": "1.3.4.5",
@@ -625,7 +639,8 @@ window.HUB_DATA.tracker = [
        "Distinction between management and leadership.",
        "Leadership styles: autocratic, paternalistic, democratic and laissez-faire.",
        "How the appropriate style depends on the situation, task and team."
-      ]
+      ],
+      "lesson": "1_3_4_5_leadership"
      }
     ]
    },

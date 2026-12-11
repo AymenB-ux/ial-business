@@ -59,5 +59,30 @@ window.ASSETS={
   "slides": 28,
   "ws_pages": 7,
   "pdf": "deck.pdf"
+ },
+ "1_3_4_1_staffing": {
+  "base": "assets/1_3_4_1_staffing",
+  "slides": 45,
+  "ws_pages": 7
+ },
+ "1_3_4_2_recruitment": {
+  "base": "assets/1_3_4_2_recruitment",
+  "slides": 37,
+  "ws_pages": 7
+ },
+ "1_3_4_3_design": {
+  "base": "assets/1_3_4_3_design",
+  "slides": 37,
+  "ws_pages": 7
+ },
+ "1_3_4_4_motivation": {
+  "base": "assets/1_3_4_4_motivation",
+  "slides": 35,
+  "ws_pages": 7
+ },
+ "1_3_4_5_leadership": {
+  "base": "assets/1_3_4_5_leadership",
+  "slides": 31,
+  "ws_pages": 7
  }
 };
