@@ -219,6 +219,135 @@ window.HUB_DATA = {
      "keydef": "Businesses fail mainly because of cash-flow problems or lack of finance, lack of competitiveness, or failing to adapt to change."
     }
    ]
+  },
+  {
+   "id": "t21",
+   "code": "2.1",
+   "title": "Internal and external communication",
+   "blurb": "Methods of communication and barriers",
+   "icon": "people",
+   "points": [
+    {
+     "code": "2.1.1",
+     "heading": "Importance of good communication",
+     "slug": "ig_2_1_1",
+     "icon": "people",
+     "keydef": "Communication is the passing of information between people. Good communication can be internal (within the business) or external (with customers, suppliers and others), and it improves efficiency, motivation and customer service."
+    },
+    {
+     "code": "2.1.2",
+     "heading": "Barriers to communication",
+     "slug": "ig_2_1_2",
+     "icon": "search",
+     "keydef": "A barrier to communication is anything that stops a message being received or understood, such as jargon, language, a long chain of command or the wrong method."
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "code": "2.2",
+   "title": "Recruitment and selection",
+   "blurb": "Employment types, documents, recruitment and the law",
+   "icon": "search",
+   "points": [
+    {
+     "code": "2.2.1",
+     "heading": "Types of employment",
+     "slug": "ig_2_2_1",
+     "icon": "people",
+     "keydef": "Employees can be full-time, part-time, on a job share, or casual, seasonal or temporary. Each suits different business needs."
+    },
+    {
+     "code": "2.2.2",
+     "heading": "Recruitment documents",
+     "slug": "ig_2_2_2",
+     "icon": "paper",
+     "keydef": "A job description sets out the duties of a job; a person specification sets out the skills and qualities needed. Applicants respond with an application form or a CV."
+    },
+    {
+     "code": "2.2.3",
+     "heading": "Internal and external recruitment",
+     "slug": "ig_2_2_3",
+     "icon": "search",
+     "keydef": "Internal recruitment fills a job with someone already in the business; external recruitment brings in someone from outside."
+    },
+    {
+     "code": "2.2.4",
+     "heading": "Legal controls over employment",
+     "slug": "ig_2_2_4",
+     "icon": "scale",
+     "keydef": "Employment laws cover equal opportunities, so staff cannot be treated unfairly because of things like gender, race, disability, religion or age, and minimum wage rules."
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "code": "2.3",
+   "title": "Training",
+   "blurb": "Induction, on-the-job and off-the-job training",
+   "icon": "up",
+   "points": [
+    {
+     "code": "2.3.1",
+     "heading": "Training",
+     "slug": "ig_2_3_1",
+     "icon": "up",
+     "keydef": "Training improves employees' skills. Induction introduces new staff to the business; on-the-job training happens at work and off-the-job training happens away from it."
+    }
+   ]
+  },
+  {
+   "id": "t24",
+   "code": "2.4",
+   "title": "Motivation and rewards",
+   "blurb": "Theories and methods of motivation",
+   "icon": "target",
+   "points": [
+    {
+     "code": "2.4.1",
+     "heading": "Motivation",
+     "slug": "ig_2_4_1",
+     "icon": "target",
+     "keydef": "Motivation is the desire to work hard and do a job well. Motivated staff are more productive and more likely to stay. Key theories: Taylor, Maslow and Herzberg."
+    },
+    {
+     "code": "2.4.2",
+     "heading": "How businesses motivate employees",
+     "slug": "ig_2_4_2",
+     "icon": "wallet",
+     "keydef": "Financial methods include pay, bonus, commission, promotion and fringe benefits. Non-financial methods include job rotation, job enrichment and autonomy."
+    }
+   ]
+  },
+  {
+   "id": "t25",
+   "code": "2.5",
+   "title": "Organisation structure and employees",
+   "blurb": "Charts, roles and functional areas",
+   "icon": "chart",
+   "points": [
+    {
+     "code": "2.5.1",
+     "heading": "Organisational charts",
+     "slug": "ig_2_5_1",
+     "icon": "chart",
+     "keydef": "An organisational chart shows the structure of a business. Structures can be tall (hierarchical) or flat, and centralised or decentralised."
+    },
+    {
+     "code": "2.5.2",
+     "heading": "Roles and responsibilities",
+     "slug": "ig_2_5_2",
+     "icon": "people",
+     "keydef": "Span of control is the number of people a manager is directly responsible for. The chain of command is the line of authority from top to bottom. Delegation is passing authority down to others."
+    },
+    {
+     "code": "2.5.3",
+     "heading": "Functional areas",
+     "slug": "ig_2_5_3",
+     "icon": "design",
+     "keydef": "A business is organised into functional areas: human resources, finance, marketing and production, each with its own role."
+    }
+   ]
   }
  ],
  "units": [
@@ -282,23 +411,28 @@ window.HUB_DATA = {
    "topics": [
     {
      "code": "2.1",
-     "title": "Internal and external communication"
+     "title": "Internal and external communication",
+     "id": "t21"
     },
     {
      "code": "2.2",
-     "title": "Recruitment and selection process"
+     "title": "Recruitment and selection process",
+     "id": "t22"
     },
     {
      "code": "2.3",
-     "title": "Training"
+     "title": "Training",
+     "id": "t23"
     },
     {
      "code": "2.4",
-     "title": "Motivation and rewards"
+     "title": "Motivation and rewards",
+     "id": "t24"
     },
     {
      "code": "2.5",
-     "title": "Organisation structure and employees"
+     "title": "Organisation structure and employees",
+     "id": "t25"
     }
    ]
   },
