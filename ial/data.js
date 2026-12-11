@@ -4,6 +4,7 @@
    Each lesson's assets live at `${HUB}/<slug>/s01.jpg … / ws01.jpg … / deck.pdf`
    ============================================================ */
 window.HUB_DATA = {
+  ui: { unitGroups: [ { label:"Year 12 · Units 1 and 2", ids:["u1","u2"] }, { label:"Year 13 · Units 3 and 4", ids:["u3","u4"] } ] },
   course: "International A Level Business (WBS11)",
   year: "Year 12 / 13",
   teacher: "Mr Aymen",
@@ -71,7 +72,7 @@ window.HUB_DATA = {
      `topics` above (built lessons); a topic without `id` is a placeholder shown as
      "coming soon". Units 2–4 are placeholders until their lessons are built. */
   units: [
-    { id:"u1", code:"Unit 1", qual:"WBS11", title:"Marketing and People", icon:"target",
+    { id:"u1", year:"Year 12", code:"Unit 1", qual:"WBS11", title:"Marketing and People", icon:"target",
       blurb:"Meeting customer needs, the market, marketing mix, people & entrepreneurs",
       topics:[
         { code:"1.3.1", title:"Meeting customer needs", id:"t11" },
@@ -80,7 +81,7 @@ window.HUB_DATA = {
         { code:"1.3.4", title:"Managing people", id:"t14" },
         { code:"1.3.5", title:"Entrepreneurs and leaders" },
       ] },
-    { id:"u2", code:"Unit 2", qual:"WBS12", title:"Managing Business Activities", icon:"chart",
+    { id:"u2", year:"Year 12", code:"Unit 2", qual:"WBS12", title:"Managing Business Activities", icon:"chart",
       blurb:"Raising finance, financial planning, managing finance & resources",
       topics:[
         { code:"2.3.1", title:"Planning a business and raising finance" },
@@ -89,7 +90,7 @@ window.HUB_DATA = {
         { code:"2.3.4", title:"Resource management" },
         { code:"2.3.5", title:"External influences" },
       ] },
-    { id:"u3", code:"Unit 3", qual:"WBS13", title:"Business Decisions and Strategy", icon:"scale",
+    { id:"u3", year:"Year 13", code:"Unit 3", qual:"WBS13", title:"Business Decisions and Strategy", icon:"scale",
       blurb:"Objectives & strategy, growth, decision-making, change — synoptic",
       topics:[
         { code:"3.3.1", title:"Business objectives and strategy" },
@@ -99,7 +100,7 @@ window.HUB_DATA = {
         { code:"3.3.5", title:"Assessing competitiveness" },
         { code:"3.3.6", title:"Managing change" },
       ] },
-    { id:"u4", code:"Unit 4", qual:"WBS14", title:"Global Business", icon:"map",
+    { id:"u4", year:"Year 13", code:"Unit 4", qual:"WBS14", title:"Global Business", icon:"map",
       blurb:"Globalisation, global markets, global marketing & multinationals — synoptic",
       topics:[
         { code:"4.3.1", title:"Globalisation" },
