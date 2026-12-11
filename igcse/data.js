@@ -2809,144 +2809,443 @@ window.HUB_DATA.revision = {
  ],
  "guides": [
   {
-   "id": "rg1",
+   "id": "rb1",
    "unit": 1,
    "title": "Business activity and influences on business",
-   "pages": 22,
-   "parts": [
+   "pages": 39,
+   "intro": {
+    "from": 3,
+    "to": 4
+   },
+   "topics": [
     {
-     "label": "Start here: score tracker",
-     "from": 1,
-     "to": 1
+     "code": "1.1.1",
+     "title": "Business objectives",
+     "from": 5,
+     "to": 6
     },
     {
-     "label": "Rounds 1 to 10",
-     "from": 2,
-     "to": 9
+     "code": "1.1.2",
+     "title": "Why objectives change",
+     "from": 7,
+     "to": 8
     },
     {
-     "label": "Exam technique",
-     "from": 10,
-     "to": 17
+     "code": "1.2.1",
+     "title": "Types of business ownership",
+     "from": 9,
+     "to": 10
     },
     {
-     "label": "Answers",
-     "from": 18,
+     "code": "1.2.2",
+     "title": "Ownership, risk and liability",
+     "from": 11,
+     "to": 12
+    },
+    {
+     "code": "1.2.3",
+     "title": "Forms of business organisation",
+     "from": 13,
+     "to": 14
+    },
+    {
+     "code": "1.3.1",
+     "title": "Business sectors",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "code": "1.4.1",
+     "title": "Location decisions",
+     "from": 17,
+     "to": 18
+    },
+    {
+     "code": "1.5.1",
+     "title": "Globalisation",
+     "from": 19,
+     "to": 20
+    },
+    {
+     "code": "1.5.2",
+     "title": "Multinational companies",
+     "from": 21,
      "to": 22
+    },
+    {
+     "code": "1.5.3",
+     "title": "Exchange rate calculation",
+     "from": 23,
+     "to": 24
+    },
+    {
+     "code": "1.5.4",
+     "title": "Exchange rate changes",
+     "from": 25,
+     "to": 26
+    },
+    {
+     "code": "1.6.1",
+     "title": "Government spending",
+     "from": 27,
+     "to": 28
+    },
+    {
+     "code": "1.6.2",
+     "title": "Government and business activity",
+     "from": 29,
+     "to": 30
+    },
+    {
+     "code": "1.6.3",
+     "title": "Interest rates",
+     "from": 31,
+     "to": 32
+    },
+    {
+     "code": "1.7.1",
+     "title": "External factors",
+     "from": 33,
+     "to": 34
+    },
+    {
+     "code": "1.8.1",
+     "title": "Measuring success",
+     "from": 35,
+     "to": 36
+    },
+    {
+     "code": "1.8.2",
+     "title": "Business failure",
+     "from": 37,
+     "to": 38
     }
-   ]
+   ],
+   "tail": {
+    "label": "Formula and diagram bank",
+    "from": 39,
+    "to": 39
+   }
   },
   {
-   "id": "rg2",
+   "id": "rb2",
    "unit": 2,
    "title": "People in business",
-   "pages": 21,
-   "parts": [
+   "pages": 31,
+   "intro": {
+    "from": 3,
+    "to": 4
+   },
+   "topics": [
     {
-     "label": "Start here: score tracker",
-     "from": 1,
-     "to": 1
+     "code": "2.1.1",
+     "title": "Communication methods",
+     "from": 5,
+     "to": 6
     },
     {
-     "label": "Rounds 1 to 10",
-     "from": 2,
-     "to": 9
+     "code": "2.1.2",
+     "title": "Barriers to communication",
+     "from": 7,
+     "to": 8
     },
     {
-     "label": "Exam technique",
-     "from": 10,
-     "to": 17
+     "code": "2.2.1",
+     "title": "Types of employment",
+     "from": 9,
+     "to": 10
     },
     {
-     "label": "Answers",
-     "from": 18,
+     "code": "2.2.2",
+     "title": "Recruitment documents",
+     "from": 11,
+     "to": 12
+    },
+    {
+     "code": "2.2.3",
+     "title": "Internal and external recruitment",
+     "from": 13,
+     "to": 14
+    },
+    {
+     "code": "2.2.4",
+     "title": "Legal controls over employment",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "code": "2.3.1",
+     "title": "Training",
+     "from": 17,
+     "to": 18
+    },
+    {
+     "code": "2.4.1",
+     "title": "Importance of motivation",
+     "from": 19,
      "to": 21
+    },
+    {
+     "code": "2.4.2",
+     "title": "Methods of motivation",
+     "from": 22,
+     "to": 23
+    },
+    {
+     "code": "2.5.1",
+     "title": "Organisational structures",
+     "from": 24,
+     "to": 26
+    },
+    {
+     "code": "2.5.2",
+     "title": "Roles and responsibilities",
+     "from": 27,
+     "to": 28
+    },
+    {
+     "code": "2.5.3",
+     "title": "Functional areas",
+     "from": 29,
+     "to": 30
     }
-   ]
+   ],
+   "tail": {
+    "label": "Diagram bank",
+    "from": 31,
+    "to": 31
+   }
   },
   {
-   "id": "rg3",
+   "id": "rb3",
    "unit": 3,
    "title": "Business finance",
-   "pages": 22,
-   "parts": [
+   "pages": 35,
+   "intro": {
+    "from": 3,
+    "to": 4
+   },
+   "topics": [
     {
-     "label": "Start here: score tracker",
-     "from": 1,
-     "to": 1
+     "code": "3.1.1",
+     "title": "The need for finance",
+     "from": 5,
+     "to": 6
     },
     {
-     "label": "Rounds 1 to 10",
-     "from": 2,
-     "to": 9
+     "code": "3.1.2",
+     "title": "Internal sources of finance",
+     "from": 7,
+     "to": 8
     },
     {
-     "label": "Exam technique",
-     "from": 10,
+     "code": "3.1.3",
+     "title": "External sources of finance",
+     "from": 9,
+     "to": 11
+    },
+    {
+     "code": "3.2.1",
+     "title": "The importance of cash",
+     "from": 12,
+     "to": 13
+    },
+    {
+     "code": "3.2.2",
+     "title": "Cash-flow forecasts",
+     "from": 14,
+     "to": 15
+    },
+    {
+     "code": "3.3.1",
+     "title": "Revenue, costs and profit",
+     "from": 16,
      "to": 17
     },
     {
-     "label": "Answers",
+     "code": "3.3.2",
+     "title": "Break-even",
      "from": 18,
+     "to": 19
+    },
+    {
+     "code": "3.3.3",
+     "title": "Break-even charts",
+     "from": 20,
      "to": 22
+    },
+    {
+     "code": "3.4.1",
+     "title": "Statement of comprehensive income",
+     "from": 23,
+     "to": 24
+    },
+    {
+     "code": "3.4.2",
+     "title": "Statement of financial position",
+     "from": 25,
+     "to": 26
+    },
+    {
+     "code": "3.5.1",
+     "title": "Accounting ratios",
+     "from": 27,
+     "to": 29
+    },
+    {
+     "code": "3.5.2",
+     "title": "Liquidity",
+     "from": 30,
+     "to": 31
+    },
+    {
+     "code": "3.5.3",
+     "title": "Using financial documents",
+     "from": 32,
+     "to": 33
     }
-   ]
+   ],
+   "tail": {
+    "label": "Formula and diagram bank",
+    "from": 34,
+    "to": 35
+   }
   },
   {
-   "id": "rg4",
+   "id": "rb4",
    "unit": 4,
    "title": "Marketing",
-   "pages": 23,
-   "parts": [
+   "pages": 28,
+   "intro": {
+    "from": 3,
+    "to": 4
+   },
+   "topics": [
     {
-     "label": "Start here: score tracker",
-     "from": 1,
-     "to": 1
+     "code": "4.1.1",
+     "title": "Purpose of market research",
+     "from": 5,
+     "to": 6
     },
     {
-     "label": "Rounds 1 to 10",
-     "from": 2,
+     "code": "4.1.2",
+     "title": "Methods of market research",
+     "from": 7,
+     "to": 8
+    },
+    {
+     "code": "4.1.3",
+     "title": "Using market research data",
+     "from": 9,
      "to": 10
     },
     {
-     "label": "Exam technique",
+     "code": "4.2.1",
+     "title": "Importance of marketing",
      "from": 11,
-     "to": 18
+     "to": 12
     },
     {
-     "label": "Answers",
-     "from": 19,
+     "code": "4.2.2",
+     "title": "Responding to market changes",
+     "from": 13,
+     "to": 14
+    },
+    {
+     "code": "4.2.3",
+     "title": "Market segmentation",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "code": "4.3.1",
+     "title": "Product",
+     "from": 17,
+     "to": 21
+    },
+    {
+     "code": "4.3.2",
+     "title": "Price",
+     "from": 22,
      "to": 23
+    },
+    {
+     "code": "4.3.3",
+     "title": "Place",
+     "from": 24,
+     "to": 25
+    },
+    {
+     "code": "4.3.4",
+     "title": "Promotion",
+     "from": 26,
+     "to": 27
     }
-   ]
+   ],
+   "tail": {
+    "label": "Formula and diagram bank",
+    "from": 28,
+    "to": 28
+   }
   },
   {
-   "id": "rg5",
+   "id": "rb5",
    "unit": 5,
    "title": "Business operations",
-   "pages": 23,
-   "parts": [
+   "pages": 20,
+   "intro": {
+    "from": 3,
+    "to": 4
+   },
+   "topics": [
     {
-     "label": "Start here: score tracker",
-     "from": 1,
-     "to": 1
+     "code": "5.1.1",
+     "title": "Economies of scale",
+     "from": 5,
+     "to": 7
     },
     {
-     "label": "Rounds 1 to 10",
-     "from": 2,
-     "to": 10
+     "code": "5.1.2",
+     "title": "Diseconomies of scale",
+     "from": 8,
+     "to": 9
     },
     {
-     "label": "Exam technique",
-     "from": 11,
-     "to": 18
+     "code": "5.2.1",
+     "title": "Production processes",
+     "from": 10,
+     "to": 11
     },
     {
-     "label": "Answers",
-     "from": 19,
-     "to": 23
+     "code": "5.2.2",
+     "title": "Lean production",
+     "from": 12,
+     "to": 13
+    },
+    {
+     "code": "5.2.3",
+     "title": "Technology in production",
+     "from": 14,
+     "to": 15
+    },
+    {
+     "code": "5.3.1",
+     "title": "Factors of production",
+     "from": 16,
+     "to": 17
+    },
+    {
+     "code": "5.4.1",
+     "title": "Quality",
+     "from": 18,
+     "to": 19
     }
-   ]
+   ],
+   "tail": {
+    "label": "Formula and diagram bank",
+    "from": 20,
+    "to": 20
+   }
   }
  ]
 };
