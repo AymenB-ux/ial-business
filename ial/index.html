@@ -474,9 +474,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1796971427"></script>
-<script src="data.js?v=1796971427"></script>
-<script src="icons.js?v=1796971427"></script>
+<script src="assets.js?v=1796971593"></script>
+<script src="data.js?v=1796971593"></script>
+<script src="icons.js?v=1796971593"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -516,7 +516,7 @@
     if(parts[0]==='lesson'&&parts[1]){const found=findPoint(parts[1]);if(found){renderLesson(found.topic,found.point);return;}}
     if(parts[0]==='exams'&&parts[1]==='cw'&&parts[2]){renderCwExample(parts[2]);return;}
     if(parts[0]==='progress'){renderProgress();return;}
-    if(parts[0]==='revision'&&D.revision){renderRevision();return;}
+    if(['revision','revguide','practice'].includes(parts[0])&&D.revision){renderRevision(parts[0]);return;}
     if(/^view-/.test(parts[0])&&D.revision){renderPageView(parts[0]);return;}
     if(parts[0]==='calendar'&&D.sow){renderCalendar();return;}
     if(['spec','exams','assess','calendar'].includes(parts[0])){renderUtil(parts[0]);return;}
@@ -530,7 +530,7 @@
     const util=[
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
-      ...(D.revision?[{id:'revision',ic:'book',tt:'Revision guide and practice questions',sub:'Question banks and revision challenges'}]:[]),
+      ...(D.revision?[{id:'revguide',ic:'book',tt:'Revision guides',sub:'One booklet per unit'},{id:'practice',ic:'target',tt:'Practice questions',sub:'Past questions by mark type'}]:[]),
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
       {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of work, week by week'},
       {id:'progress',ic:'rag',tt:'My progress',sub:'Red, amber, green tracker'},
@@ -1195,8 +1195,10 @@
   function revDoc(id){const R=D.revision;return R.banks.find(b=>b.id===id)||R.guides.find(g=>g.id===id);}
   function revTitle(d){return d.label?`${d.label} · ${d.cw}`:`Unit ${d.unit} revision ${d.topics?'guide':'challenge'} · ${d.title}`;}
   function pg(a,b){return a===b?`p. ${a}`:`pp. ${a}–${b}`;}
-  function renderRevision(){
-    setCrumb('Revision guide and practice questions');
+  function renderRevision(mode){
+    mode=mode||'revision';
+    const PT={revguide:'Revision guides',practice:'Practice questions',revision:'Revision guide and practice questions'}[mode];
+    setCrumb(PT);
     const R=D.revision;
     const onGH=/github\.io$/.test(location.hostname);
     const banks=R.banks.map(b=>`<details class="rvbank">
@@ -1215,25 +1217,26 @@
           :g.parts.map(p=>`<a class="rvl ${p.label==='Answers'?'all':''}" href="#view-${g.id}-${p.from}-${p.to}"><b>${p.label}</b><span class="rr">${pg(p.from,p.to)} →</span></a>`).join('')}
           <a class="rvl all" href="#view-${g.id}-1-${g.pages}"><b>${g.topics?'The whole guide':'The whole challenge'}</b><span class="rr">${g.pages} pages →</span></a>
         </div></details>`).join('');
-    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
-      <div class="page-h"><h1>Revision guide and practice questions</h1><div class="lead">Everything for revision in one place: a revision guide for each unit, and banks of past exam questions sorted by mark type and unit, each with a THINK box and a writing frame.</div></div>
-      <div class="section"><div class="section-h"><h2>Practice question banks</h2><span class="tag">Past exam questions</span></div>
+    const leads={revguide:'One revision guide per unit, with key words, formulas, diagrams and exam technique for every topic. Tap a unit to open its topics.',practice:'Past exam questions sorted by mark type and unit, each with a THINK box and a writing frame.',revision:'Everything for revision in one place.'};
+    const QS=`<div class="section"><div class="section-h"><h2>Practice question banks</h2><span class="tag">Past exam questions</span></div>
         <div class="intro">Tap a mark type to open it. Read its recipe page first, then choose a unit. Write your answer in the frame, then self-assess in purple pen.</div>
-        ${banks}</div>
-      <div class="section"><div class="section-h"><h2>Revision guide</h2><span class="tag">${D.revision.guides[0].topics?'One booklet per unit':'Revision challenges'}</span></div>
+        ${banks}</div>`, GS=`<div class="section"><div class="section-h"><h2>Revision guide</h2><span class="tag">${D.revision.guides[0].topics?'One booklet per unit':'Revision challenges'}</span></div>
         <div class="intro">${D.revision.guides[0].topics?'One booklet per unit with key words, formulas, diagrams and exam technique for every topic. Pick your unit, then go straight to the topic you need.':'One challenge per unit: ten timed rounds, then exam technique. No notes, mark yourself with the answers at the back, and redo any round under 70% in three days.'}</div>
         ${guides}</div>`;
+    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
+      <div class="page-h"><h1>${PT}</h1><div class="lead">${leads[mode]}</div></div>
+      ${mode==='practice'?QS:mode==='revguide'?GS:QS+GS}`;
   }
   function renderPageView(key){
     const m=key.match(/^view-([a-z0-9]+)-(\d+)-(\d+)$/);const d=m&&revDoc(m[1]);
-    if(!d){location.hash='revision';return;}
+    if(!d){location.hash='home';return;}
     const a=+m[2],b=+m[3];
     if(!renderPageView.st||renderPageView.st.key!==key) renderPageView.st={key,p:a};
     const st=renderPageView.st;
-    setCrumb('Revision guide and practice questions');
+    setCrumb(d.label?'Practice questions':'Revision guides');
     const draw=()=>{
       const n=st.p-a+1,tot=b-a+1;
-      app.innerHTML=`<button class="backlink" onclick="location.hash='revision'">← Back</button>
+      app.innerHTML=`<button class="backlink" onclick="location.hash='${d.label?'practice':'revguide'}'">← Back</button>
         <div class="page-h"><h1>${d.label||('Unit '+d.unit+' revision '+(d.topics?'guide':'challenge'))}</h1><div class="lead">${revTitle(d)}</div></div>
         <div class="pv-wrap"><img src="assets/rev/${d.id}/p${String(st.p).padStart(2,'0')}.jpg" alt="Page ${st.p}"></div>
         <div class="pv-bar"><button id="pvPrev" ${st.p<=a?'disabled':''}>← Previous</button>
