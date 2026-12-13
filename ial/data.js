@@ -4142,3 +4142,1286 @@ window.HUB_DATA.sow = [
   "after": "May: revision and study leave. Units 3 and 4 are sat in the May/June 2029 series. Any Unit 1 or 2 resits can be taken in January or June."
  }
 ];
+
+window.HUB_DATA.revision = {
+ "banks": [],
+ "guides": [],
+ "unitTitles": {
+  "1": "Marketing and people",
+  "2": "Managing business activities",
+  "3": "Business decisions and strategy",
+  "4": "Global business"
+ },
+ "booklets": [
+  {
+   "id": "u3obj",
+   "code": "3.3.1",
+   "title": "Business objectives and strategy",
+   "pages": 141,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "answers": {
+    "from": 141,
+    "to": 141
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Bosch",
+     "topic": "SWOT analysis",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2024",
+     "from": 4,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Burberry",
+     "topic": "Technological environment",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2020",
+     "from": 8,
+     "to": 14
+    },
+    {
+     "q": 3,
+     "biz": "Kellogg's",
+     "topic": "Government policy and corporate strategy",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 15,
+     "to": 21
+    },
+    {
+     "q": 4,
+     "biz": "British Airways",
+     "topic": "Environmental strategy",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 22,
+     "to": 26
+    },
+    {
+     "q": 5,
+     "biz": "Five Guys",
+     "topic": "Ansoff's Matrix: product development",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 27,
+     "to": 31
+    },
+    {
+     "q": 6,
+     "biz": "Tesla",
+     "topic": "Strategic decisions: workforce reduction",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2025",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "q": 7,
+     "biz": "Bramwell Brown",
+     "topic": "Porter's five forces",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 36,
+     "to": 40
+    },
+    {
+     "q": 8,
+     "biz": "Mars",
+     "topic": "PESTLE: economic factors",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 41,
+     "to": 44
+    },
+    {
+     "q": 9,
+     "biz": "Samsung",
+     "topic": "Mission statements and stakeholders",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 45,
+     "to": 48
+    },
+    {
+     "q": 10,
+     "biz": "Spotify",
+     "topic": "Competitive environment",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 49,
+     "to": 52
+    },
+    {
+     "q": 11,
+     "biz": "Gyms (Peloton case)",
+     "topic": "Supply and demand diagram",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "June 2022",
+     "from": 53,
+     "to": 57
+    },
+    {
+     "q": 12,
+     "biz": "E-bikes (Brompton case)",
+     "topic": "Supply and demand diagram",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Jan 2023",
+     "from": 58,
+     "to": 61
+    },
+    {
+     "q": 13,
+     "biz": "Lush",
+     "topic": "Financial resources and strategy",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2023",
+     "from": 62,
+     "to": 63
+    },
+    {
+     "q": 14,
+     "biz": "McDonald's",
+     "topic": "Physical resources",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2021",
+     "from": 64,
+     "to": 69
+    },
+    {
+     "q": 15,
+     "biz": "Five Guys",
+     "topic": "Human resources",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2023",
+     "from": 70,
+     "to": 74
+    },
+    {
+     "q": 16,
+     "biz": "Peloton",
+     "topic": "Mission statements",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2022",
+     "from": 75,
+     "to": 79
+    },
+    {
+     "q": 17,
+     "biz": "Patagonia",
+     "topic": "Porter's five forces: new entrants",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2024",
+     "from": 80,
+     "to": 84
+    },
+    {
+     "q": 18,
+     "biz": "Pandora",
+     "topic": "Assessing performance and strategy",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 85,
+     "to": 89
+    },
+    {
+     "q": 19,
+     "biz": "Jamie's Italian",
+     "topic": "Cash-flow forecasting",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2021",
+     "from": 90,
+     "to": 92
+    },
+    {
+     "q": 20,
+     "biz": "Emirates",
+     "topic": "Competitive environment",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2024",
+     "from": 93,
+     "to": 95
+    },
+    {
+     "q": 21,
+     "biz": "Dr Martens",
+     "topic": "External economic influences",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2023",
+     "from": 96,
+     "to": 98
+    },
+    {
+     "q": 22,
+     "biz": "Coca-Cola",
+     "topic": "Strategic decisions: new product",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2025",
+     "from": 99,
+     "to": 101
+    },
+    {
+     "q": 23,
+     "biz": "Under Armour",
+     "topic": "Porter's Strategic Matrix",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 102,
+     "to": 105
+    },
+    {
+     "q": 24,
+     "biz": "Dyson",
+     "topic": "PESTLE: legal factors",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2025",
+     "from": 106,
+     "to": 108
+    },
+    {
+     "q": 25,
+     "biz": "Superdry",
+     "topic": "Porter's Strategic Matrix",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2025",
+     "from": 109,
+     "to": 112
+    },
+    {
+     "q": 26,
+     "biz": "Unilever / Graze",
+     "topic": "Ansoff's Matrix and takeovers",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2021",
+     "from": 113,
+     "to": 115
+    },
+    {
+     "q": 27,
+     "biz": "Apple",
+     "topic": "Porter's five forces: substitutes",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2023",
+     "from": 116,
+     "to": 118
+    },
+    {
+     "q": 28,
+     "biz": "Kellogg's",
+     "topic": "Portfolio analysis",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2020",
+     "from": 119,
+     "to": 125
+    },
+    {
+     "q": 29,
+     "biz": "Patagonia",
+     "topic": "Mission statements",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2024",
+     "from": 126,
+     "to": 130
+    },
+    {
+     "q": 30,
+     "biz": "Brompton Bikes",
+     "topic": "Ansoff's Matrix: market development",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 131,
+     "to": 134
+    },
+    {
+     "q": 31,
+     "biz": "McDonald's",
+     "topic": "Opportunities and threats",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 135,
+     "to": 140
+    }
+   ],
+   "unit": 3,
+   "label": "3.3.1 Business objectives and strategy"
+  },
+  {
+   "id": "u3grow",
+   "code": "3.3.2",
+   "title": "Business growth",
+   "pages": 57,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "answers": {
+    "from": 57,
+    "to": 57
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Mars",
+     "topic": "Conglomerate integration",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 3,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "LVMH",
+     "topic": "Takeovers and financial risk",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 7,
+     "to": 12
+    },
+    {
+     "q": 3,
+     "biz": "Kellogg's",
+     "topic": "Share of revenue",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2020",
+     "from": 13,
+     "to": 19
+    },
+    {
+     "q": 4,
+     "biz": "Bosch",
+     "topic": "Internal economies of scale",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2024",
+     "from": 20,
+     "to": 23
+    },
+    {
+     "q": 5,
+     "biz": "Samsung",
+     "topic": "Market share",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2024",
+     "from": 24,
+     "to": 27
+    },
+    {
+     "q": 6,
+     "biz": "IAG / Air Europa",
+     "topic": "Problems of a takeover",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2021",
+     "from": 28,
+     "to": 32
+    },
+    {
+     "q": 7,
+     "biz": "Brompton Bikes",
+     "topic": "Internal economies of scale",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2023",
+     "from": 33,
+     "to": 36
+    },
+    {
+     "q": 8,
+     "biz": "Air India / Vistara",
+     "topic": "Mergers (horizontal)",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2023",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 9,
+     "biz": "Sosyo (Hajoori)",
+     "topic": "Franchising",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2023",
+     "from": 40,
+     "to": 41
+    },
+    {
+     "q": 10,
+     "biz": "Netflix",
+     "topic": "Financing growth: long-term loans",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 42,
+     "to": 45
+    },
+    {
+     "q": 11,
+     "biz": "Spotify",
+     "topic": "Organic vs inorganic growth",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2022",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "q": 12,
+     "biz": "Unilever / Graze",
+     "topic": "Ansoff's Matrix and takeovers",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2021",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "q": 13,
+     "biz": "Peloton",
+     "topic": "Inorganic growth",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 52,
+     "to": 56
+    }
+   ],
+   "unit": 3,
+   "label": "3.3.2 Business growth"
+  },
+  {
+   "id": "u3dmt",
+   "code": "3.3.3",
+   "title": "Decision-making techniques",
+   "pages": 73,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "answers": {
+    "from": 73,
+    "to": 73
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Pets at Home",
+     "topic": "Portfolio analysis (Boston Matrix)",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 3,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Brompton Bikes",
+     "topic": "Investment appraisal: payback",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "Bramwell Brown",
+     "topic": "ARR",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2022",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "q": 4,
+     "biz": "Mars",
+     "topic": "Simple payback",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2026",
+     "from": 17,
+     "to": 20
+    },
+    {
+     "q": 5,
+     "biz": "Pets at Home",
+     "topic": "Moving average",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2022",
+     "from": 21,
+     "to": 25
+    },
+    {
+     "q": 6,
+     "biz": "Lush",
+     "topic": "Contribution",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "June 2023",
+     "from": 26,
+     "to": 27
+    },
+    {
+     "q": 7,
+     "biz": "Patagonia",
+     "topic": "Moving average",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2024",
+     "from": 28,
+     "to": 32
+    },
+    {
+     "q": 8,
+     "biz": "Five Guys",
+     "topic": "Net present value",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2023",
+     "from": 33,
+     "to": 37
+    },
+    {
+     "q": 9,
+     "biz": "Pets at Home",
+     "topic": "Quantitative sales forecasting",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2022",
+     "from": 38,
+     "to": 42
+    },
+    {
+     "q": 10,
+     "biz": "Spotify",
+     "topic": "Quantitative sales forecasting",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2025",
+     "from": 43,
+     "to": 46
+    },
+    {
+     "q": 11,
+     "biz": "Coca-Cola",
+     "topic": "Critical path analysis",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2022",
+     "from": 47,
+     "to": 50
+    },
+    {
+     "q": 12,
+     "biz": "Burger King",
+     "topic": "Critical path analysis",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2024",
+     "from": 51,
+     "to": 54
+    },
+    {
+     "q": 13,
+     "biz": "Center Parcs",
+     "topic": "Decision trees",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2024",
+     "from": 55,
+     "to": 58
+    },
+    {
+     "q": 14,
+     "biz": "Tata Motors",
+     "topic": "Decision trees",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2020",
+     "from": 59,
+     "to": 61
+    },
+    {
+     "q": 15,
+     "biz": "British Airways",
+     "topic": "Simple payback",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2021",
+     "from": 62,
+     "to": 66
+    },
+    {
+     "q": 16,
+     "biz": "McDonald's",
+     "topic": "Critical path analysis",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 67,
+     "to": 72
+    }
+   ],
+   "unit": 3,
+   "label": "3.3.3 Decision-making techniques"
+  },
+  {
+   "id": "u3inf",
+   "code": "3.3.4",
+   "title": "Influences on business decisions",
+   "pages": 74,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Samsung",
+     "topic": "Changing corporate culture",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 3,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Dunelm",
+     "topic": "Corporate culture",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 7,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "Lush",
+     "topic": "Stakeholders and decision-making",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2023",
+     "from": 11,
+     "to": 12
+    },
+    {
+     "q": 4,
+     "biz": "Patagonia",
+     "topic": "Shareholder vs stakeholder view",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 13,
+     "to": 17
+    },
+    {
+     "q": 5,
+     "biz": "British Airways",
+     "topic": "Environmental strategy",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 18,
+     "to": 22
+    },
+    {
+     "q": 6,
+     "biz": "Peloton",
+     "topic": "Internal stakeholders",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 23,
+     "to": 27
+    },
+    {
+     "q": 7,
+     "biz": "Burberry",
+     "topic": "Trade-off: profit vs ethics",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2020",
+     "from": 28,
+     "to": 34
+    },
+    {
+     "q": 8,
+     "biz": "Bramwell Brown",
+     "topic": "Job production",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2022",
+     "from": 35,
+     "to": 39
+    },
+    {
+     "q": 9,
+     "biz": "Heinz · Lidl · TOMS",
+     "topic": "Corporate social responsibility",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2025",
+     "from": 40,
+     "to": 42
+    },
+    {
+     "q": 10,
+     "biz": "Zappos.com",
+     "topic": "Task culture (Handy)",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2022",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "q": 11,
+     "biz": "Volvo Cars",
+     "topic": "Business ethics",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2022",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "q": 12,
+     "biz": "Wells Fargo",
+     "topic": "CSR and business success",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2024",
+     "from": 49,
+     "to": 52
+    },
+    {
+     "q": 13,
+     "biz": "Starbucks",
+     "topic": "Stakeholder impact of a strategic decision",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2022",
+     "from": 53,
+     "to": 55
+    },
+    {
+     "q": 14,
+     "biz": "Stellantis",
+     "topic": "Shareholder influence and executive pay",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2023",
+     "from": 56,
+     "to": 58
+    },
+    {
+     "q": 15,
+     "biz": "Burberry",
+     "topic": "Changing culture and brand identity",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2020",
+     "from": 59,
+     "to": 65
+    },
+    {
+     "q": 16,
+     "biz": "IAG",
+     "topic": "Shareholders",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2021",
+     "from": 66,
+     "to": 70
+    },
+    {
+     "q": 17,
+     "biz": "Spotify",
+     "topic": "External stakeholders",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 71,
+     "to": 74
+    }
+   ],
+   "unit": 3,
+   "label": "3.3.4 Influences on business decisions"
+  },
+  {
+   "id": "u3comp",
+   "code": "3.3.5",
+   "title": "Assessing competitiveness",
+   "pages": 127,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "answers": {
+    "from": 127,
+    "to": 127
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Dunelm",
+     "topic": "Financial and non-financial rewards",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 3,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Five Guys",
+     "topic": "Financial rewards and labour turnover",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 7,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "Bramwell Brown",
+     "topic": "Protecting intellectual property",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "q": 4,
+     "biz": "Lush",
+     "topic": "Employee share ownership",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2023",
+     "from": 17,
+     "to": 18
+    },
+    {
+     "q": 5,
+     "biz": "Bramwell Brown",
+     "topic": "Current ratio",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2022",
+     "from": 19,
+     "to": 23
+    },
+    {
+     "q": 6,
+     "biz": "Samsung",
+     "topic": "Current ratio",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2024",
+     "from": 24,
+     "to": 27
+    },
+    {
+     "q": 7,
+     "biz": "Pets at Home",
+     "topic": "Gearing",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2022",
+     "from": 28,
+     "to": 32
+    },
+    {
+     "q": 8,
+     "biz": "Burberry",
+     "topic": "Gross profit margin",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2020",
+     "from": 33,
+     "to": 39
+    },
+    {
+     "q": 9,
+     "biz": "Tesla",
+     "topic": "Labour productivity",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2025",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "q": 10,
+     "biz": "Mars",
+     "topic": "Labour turnover",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2026",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "q": 11,
+     "biz": "Peloton",
+     "topic": "Operating profit margin",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "June 2022",
+     "from": 48,
+     "to": 52
+    },
+    {
+     "q": 12,
+     "biz": "Brompton Bikes",
+     "topic": "Current ratio",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2023",
+     "from": 53,
+     "to": 56
+    },
+    {
+     "q": 13,
+     "biz": "Bosch",
+     "topic": "ROCE",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "June 2024",
+     "from": 57,
+     "to": 60
+    },
+    {
+     "q": 14,
+     "biz": "Dunelm",
+     "topic": "ROCE",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "June 2021",
+     "from": 61,
+     "to": 64
+    },
+    {
+     "q": 15,
+     "biz": "Five Guys",
+     "topic": "ROCE",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2023",
+     "from": 65,
+     "to": 69
+    },
+    {
+     "q": 16,
+     "biz": "Spotify",
+     "topic": "Gearing",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2025",
+     "from": 70,
+     "to": 73
+    },
+    {
+     "q": 17,
+     "biz": "Mars",
+     "topic": "Labour turnover",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2026",
+     "from": 74,
+     "to": 77
+    },
+    {
+     "q": 18,
+     "biz": "Kellogg's",
+     "topic": "Non-financial rewards: flexible working",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2020",
+     "from": 78,
+     "to": 84
+    },
+    {
+     "q": 19,
+     "biz": "Pandora",
+     "topic": "Assessing performance and strategy",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 85,
+     "to": 89
+    },
+    {
+     "q": 20,
+     "biz": "ASOS",
+     "topic": "Ratio analysis and financial position",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2024",
+     "from": 90,
+     "to": 92
+    },
+    {
+     "q": 21,
+     "biz": "Richer Sounds",
+     "topic": "Employee share ownership",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2021",
+     "from": 93,
+     "to": 96
+    },
+    {
+     "q": 22,
+     "biz": "John Lewis Partnership",
+     "topic": "Financial rewards and retention",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2025",
+     "from": 97,
+     "to": 99
+    },
+    {
+     "q": 23,
+     "biz": "Mears Group",
+     "topic": "Employee consultation",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2025",
+     "from": 100,
+     "to": 103
+    },
+    {
+     "q": 24,
+     "biz": "Levi's",
+     "topic": "Financial rewards: recruitment and retention",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2022",
+     "from": 104,
+     "to": 106
+    },
+    {
+     "q": 25,
+     "biz": "Microsoft Japan",
+     "topic": "Labour productivity and working time",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 107,
+     "to": 110
+    },
+    {
+     "q": 26,
+     "biz": "Netflix",
+     "topic": "Financing growth: long-term loans",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 111,
+     "to": 114
+    },
+    {
+     "q": 27,
+     "biz": "Ralph Lauren",
+     "topic": "Liquidity ratios and expansion",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2026",
+     "from": 115,
+     "to": 117
+    },
+    {
+     "q": 28,
+     "biz": "Lush",
+     "topic": "Shareholders and financial statements",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "June 2023",
+     "from": 118,
+     "to": 119
+    },
+    {
+     "q": 29,
+     "biz": "Kellogg's",
+     "topic": "Assessing financial performance",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 120,
+     "to": 126
+    }
+   ],
+   "unit": 3,
+   "label": "3.3.5 Assessing competitiveness"
+  },
+  {
+   "id": "u3chg",
+   "code": "3.3.6",
+   "title": "Managing change",
+   "pages": 51,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "British Airways",
+     "topic": "Contingency planning",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 3,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Tesla",
+     "topic": "Risk assessment",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2025",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "Pets at Home",
+     "topic": "Succession planning",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "q": 4,
+     "biz": "Patagonia",
+     "topic": "Transformational leadership",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 17,
+     "to": 21
+    },
+    {
+     "q": 5,
+     "biz": "Burberry",
+     "topic": "Change in senior leadership",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2020",
+     "from": 22,
+     "to": 28
+    },
+    {
+     "q": 6,
+     "biz": "Tesco",
+     "topic": "Transformational leadership and performance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2021",
+     "from": 29,
+     "to": 33
+    },
+    {
+     "q": 7,
+     "biz": "Alibaba",
+     "topic": "Succession planning and risk",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2020",
+     "from": 34,
+     "to": 36
+    },
+    {
+     "q": 8,
+     "biz": "Disney",
+     "topic": "Resistance to change",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2023",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 9,
+     "biz": "IKEA",
+     "topic": "Contingency planning",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2024",
+     "from": 40,
+     "to": 42
+    },
+    {
+     "q": 10,
+     "biz": "Asda",
+     "topic": "Contingency planning",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2026",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "q": 11,
+     "biz": "LVMH",
+     "topic": "Succession planning",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 46,
+     "to": 51
+    }
+   ],
+   "unit": 3,
+   "label": "3.3.6 Managing change"
+  }
+ ]
+};
