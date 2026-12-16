@@ -47,6 +47,12 @@ window.HUB_DATA = {
           keydef: "Marketing objectives are measurable goals (e.g. grow market share); strategy is the plan to reach them across the market." },
         { code: "1.3.3", heading: "Product & service design", slug: "1_3_3_2_design", icon:"design",
           keydef: "The design mix balances function, aesthetics and cost — and increasingly, social and environmental trends." },
+        { code: "1.3.3", heading: "Promotion & branding", slug: "1_3_3_3_promotion", icon:"medal",
+          keydef: "Promotion tells customers about a product; a strong brand adds value, lets a firm charge a premium and makes demand less price elastic." },
+        { code: "1.3.3", heading: "Pricing strategies", slug: "1_3_3_4_pricing", icon:"wallet",
+          keydef: "A pricing strategy is the method a firm uses to set its price, such as cost plus, skimming, penetration, predatory, competitive or psychological pricing." },
+        { code: "1.3.3", heading: "Distribution", slug: "1_3_3_5_distribution", icon:"shop",
+          keydef: "Distribution is how a product gets from the producer to the consumer, through a four, three or two stage channel, or online." },
       ]
     },
     {
@@ -2716,7 +2722,8 @@ window.HUB_DATA.tracker = [
        "c) The benefits of strong branding: added value; ability to charge premium prices; reduced price elasticity of demand.",
        "d) Ways to build a brand: unique selling points (USPs)/differentiation; advertising; sponsorship; the use of social media.",
        "e) Changes in branding and promotion to reflect social trends: viral marketing; social media; emotional branding."
-      ]
+      ],
+   "lesson": "1_3_3_3_promotion"
      },
      {
       "id": "1.3.3.4",
@@ -2726,7 +2733,8 @@ window.HUB_DATA.tracker = [
        "a) Types of pricing strategy: cost plus (mark-up on unit cost); price skimming; penetration; predatory; competitive; psychological.",
        "b) Factors that determine the most appropriate pricing strategy for a particular situation: number of USPs/amount of differentiation; price elasticity of demand; level of competition in the business environment; strength of brand; stage in the product life cycle; costs and the need to make a profit.",
        "c) Changes in pricing to reflect social trends: online sales; price comparison sites."
-      ]
+      ],
+   "lesson": "1_3_3_4_pricing"
      },
      {
       "id": "1.3.3.5",
@@ -2735,7 +2743,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Distribution channels: four stage: producer to wholesaler to retailer to consumer; three stage: producer to retailer to consumer; two stage: producer to consumer.",
        "b) Changes in distribution methods."
-      ]
+      ],
+   "lesson": "1_3_3_5_distribution"
      }
     ]
    },

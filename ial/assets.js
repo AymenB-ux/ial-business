@@ -47,10 +47,9 @@ window.ASSETS={
   "pdf": "deck.pdf"
  },
  "1_3_3_2_design": {
-  "base": "assets/1_3_3_2_design",
-  "slides": 28,
-  "ws_pages": 7,
-  "pdf": "deck.pdf"
+  "base": "assets/1_3_3_2_design_v2",
+  "slides": 57,
+  "ws_pages": 7
  },
  "1_3_4_1_staffing": {
   "base": "assets/1_3_4_1_staffing",
@@ -58,7 +57,7 @@ window.ASSETS={
   "ws_pages": 7
  },
  "1_3_4_2_recruitment": {
-  "base": "assets/1_3_4_2_recruitment",
+  "base": "assets/1_3_4_2_recruitment_v2",
   "slides": 37,
   "ws_pages": 7
  },
@@ -68,13 +67,28 @@ window.ASSETS={
   "ws_pages": 7
  },
  "1_3_4_4_motivation": {
-  "base": "assets/1_3_4_4_motivation",
+  "base": "assets/1_3_4_4_motivation_v2",
   "slides": 35,
   "ws_pages": 7
  },
  "1_3_4_5_leadership": {
-  "base": "assets/1_3_4_5_leadership",
+  "base": "assets/1_3_4_5_leadership_v2",
   "slides": 31,
+  "ws_pages": 7
+ },
+ "1_3_3_3_promotion": {
+  "base": "assets/1_3_3_3_promotion",
+  "slides": 54,
+  "ws_pages": 8
+ },
+ "1_3_3_4_pricing": {
+  "base": "assets/1_3_3_4_pricing",
+  "slides": 54,
+  "ws_pages": 7
+ },
+ "1_3_3_5_distribution": {
+  "base": "assets/1_3_3_5_distribution",
+  "slides": 53,
   "ws_pages": 7
  }
 };
