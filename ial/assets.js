@@ -205,5 +205,60 @@ window.ASSETS={
   "base": "assets/2_3_5_3_competition",
   "slides": 43,
   "ws_pages": 10
+ },
+ "3_3_1_1_objectives": {
+  "base": "assets/3_3_1_1_objectives",
+  "slides": 49,
+  "ws_pages": 10
+ },
+ "3_3_1_2_strategy": {
+  "base": "assets/3_3_1_2_strategy",
+  "slides": 60,
+  "ws_pages": 12
+ },
+ "3_3_1_3_swot": {
+  "base": "assets/3_3_1_3_swot",
+  "slides": 45,
+  "ws_pages": 10
+ },
+ "3_3_1_4_external": {
+  "base": "assets/3_3_1_4_external",
+  "slides": 53,
+  "ws_pages": 8
+ },
+ "3_3_2_1_growth": {
+  "base": "assets/3_3_2_1_growth",
+  "slides": 61,
+  "ws_pages": 8
+ },
+ "3_3_2_2_organic": {
+  "base": "assets/3_3_2_2_organic",
+  "slides": 48,
+  "ws_pages": 7
+ },
+ "3_3_2_3_inorganic": {
+  "base": "assets/3_3_2_3_inorganic",
+  "slides": 50,
+  "ws_pages": 8
+ },
+ "3_3_2_4_problems": {
+  "base": "assets/3_3_2_4_problems",
+  "slides": 44,
+  "ws_pages": 7
+ },
+ "3_3_3_1_forecasting": {
+  "base": "assets/3_3_3_1_forecasting",
+  "slides": 51,
+  "ws_pages": 7
+ },
+ "3_3_3_3_trees": {
+  "base": "assets/3_3_3_3_trees",
+  "slides": 34,
+  "ws_pages": 6
+ },
+ "3_3_3_5_contribution": {
+  "base": "assets/3_3_3_5_contribution",
+  "slides": 36,
+  "ws_pages": 5
  }
 };

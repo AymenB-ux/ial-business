@@ -155,6 +155,50 @@ window.HUB_DATA = {
           keydef: "The number, size and behaviour of competitors shape what a business can charge and how it must compete." },
       ]
     },
+    {
+      id: "t31", code: "3.3.1", title: "Business objectives and strategy",
+      blurb: "Corporate objectives, strategy, SWOT and external influences", icon: "target",
+      points: [
+        { code: "3.3.1", heading: "Corporate objectives", slug: "3_3_1_1_objectives", icon:"target",
+          keydef: "Corporate objectives are measurable targets for the whole business, developed from its mission statement and corporate aims." },
+        { code: "3.3.1", heading: "Theories of corporate strategy", slug: "3_3_1_2_strategy", icon:"map",
+          keydef: "Corporate strategy is the long-term plan to meet objectives; Ansoff's Matrix and Porter's Strategic Matrix help firms choose how to grow and compete." },
+        { code: "3.3.1", heading: "SWOT analysis", slug: "3_3_1_3_swot", icon:"search",
+          keydef: "SWOT analysis looks at internal strengths and weaknesses and external opportunities and threats to inform strategic decisions." },
+        { code: "3.3.1", heading: "Impact of external influences", slug: "3_3_1_4_external", icon:"chart",
+          keydef: "PESTLE factors, a changing competitive environment and Porter's five forces shape what strategy a business can follow." },
+      ]
+    },
+    {
+      id: "t32", code: "3.3.2", title: "Business growth",
+      blurb: "Why firms grow, organic and inorganic growth, and what goes wrong", icon: "up",
+      points: [
+        { code: "3.3.2", heading: "Growth", slug: "3_3_2_1_growth", icon:"up",
+          keydef: "Firms grow to gain economies of scale, market power, market share and higher profits; growth can be organic or inorganic." },
+        { code: "3.3.2", heading: "Organic growth", slug: "3_3_2_2_organic", icon:"chart",
+          keydef: "Organic growth means expanding from within, using the firm's own resources, such as new stores, products or markets." },
+        { code: "3.3.2", heading: "Inorganic growth", slug: "3_3_2_3_inorganic", icon:"people",
+          keydef: "Inorganic growth means growing by merging with or taking over another business, through horizontal, vertical or conglomerate integration." },
+        { code: "3.3.2", heading: "Problems arising from growth", slug: "3_3_2_4_problems", icon:"down",
+          keydef: "Growth can bring diseconomies of scale, poorer internal communication and overtrading, where a firm expands faster than its cash allows." },
+      ]
+    },
+    {
+      id: "t33", code: "3.3.3", title: "Decision-making techniques",
+      blurb: "Forecasting, investment appraisal, decision trees, CPA and contribution", icon: "scale",
+      points: [
+        { code: "3.3.3", heading: "Quantitative sales forecasting", slug: "3_3_3_1_forecasting", icon:"chart",
+          keydef: "Quantitative sales forecasting uses past data, such as moving averages and lines of best fit, to predict future sales." },
+        { code: "3.3.3", heading: "Investment appraisal", slug: "3_3_3_2_appraisal", icon:"wallet",
+          keydef: "Investment appraisal judges whether an investment is worthwhile using payback, average rate of return and net present value." },
+        { code: "3.3.3", heading: "Decision trees", slug: "3_3_3_3_trees", icon:"map",
+          keydef: "A decision tree maps out choices and chance outcomes with probabilities, so expected values can be compared." },
+        { code: "3.3.3", heading: "Critical path analysis", slug: "3_3_3_4_cpa", icon:"calendar",
+          keydef: "Critical path analysis plans a project's tasks to find the shortest completion time and the tasks that cannot be delayed." },
+        { code: "3.3.3", heading: "Contribution", slug: "3_3_3_5_contribution", icon:"scale",
+          keydef: "Contribution is selling price minus variable cost per unit; it shows how much each product adds towards fixed costs and profit." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -183,9 +227,9 @@ window.HUB_DATA = {
     { id:"u3", year:"Year 13", code:"Unit 3", qual:"WBS13", title:"Business Decisions and Strategy", icon:"scale",
       blurb:"Objectives & strategy, growth, decision-making, change — synoptic",
       topics:[
-        { code:"3.3.1", title:"Business objectives and strategy" },
-        { code:"3.3.2", title:"Business growth" },
-        { code:"3.3.3", title:"Decision-making techniques" },
+        { code:"3.3.1", title:"Business objectives and strategy", id: "t31" },
+        { code:"3.3.2", title:"Business growth", id: "t32" },
+        { code:"3.3.3", title:"Decision-making techniques", id: "t33" },
         { code:"3.3.4", title:"Influences on business decisions" },
         { code:"3.3.5", title:"Assessing competitiveness" },
         { code:"3.3.6", title:"Managing change" },
@@ -3221,7 +3265,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Development of corporate objectives from mission statement/corporate aims.",
        "b) Critical appraisal of mission statements."
-      ]
+      ],
+   "lesson": "3_3_1_1_objectives"
      },
      {
       "id": "3.3.1.2",
@@ -3231,7 +3276,8 @@ window.HUB_DATA.tracker = [
        "a) Development of corporate strategy: Ansoff’s Matrix; Porter’s Strategic Matrix.",
        "b) Aim of portfolio analysis.",
        "c) Effect of strategic and tactical decisions on human, physical, and financial resources."
-      ]
+      ],
+   "lesson": "3_3_1_2_strategy"
      },
      {
       "id": "3.3.1.3",
@@ -3239,7 +3285,8 @@ window.HUB_DATA.tracker = [
       "title": "SWOT analysis",
       "know": [
        "a) SWOT analysis: internal considerations: strengths and weaknesses; external considerations: opportunities and threats."
-      ]
+      ],
+   "lesson": "3_3_1_3_swot"
      },
      {
       "id": "3.3.1.4",
@@ -3249,7 +3296,8 @@ window.HUB_DATA.tracker = [
        "a) PESTLE (political, economic, social, technological, legal and environmental).",
        "b) The changing competitive environment.",
        "c) Porter’s five forces."
-      ]
+      ],
+   "lesson": "3_3_1_4_external"
      }
     ]
    },
@@ -3264,7 +3312,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Objectives of growth: economies of scale (internal and external); increased market power over customers and suppliers; increased market share and brand recognition; increased profitability.",
        "b) The distinction between inorganic and organic growth."
-      ]
+      ],
+   "lesson": "3_3_2_1_growth"
      },
      {
       "id": "3.3.2.2",
@@ -3273,7 +3322,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Methods of growing organically.",
        "b) Advantages and disadvantages of organic growth."
-      ]
+      ],
+   "lesson": "3_3_2_2_organic"
      },
      {
       "id": "3.3.2.3",
@@ -3282,7 +3332,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Mergers and takeovers: reasons for mergers and takeovers; distinction between mergers and takeovers; horizontal and vertical integration; conglomerates; financial risks and rewards.",
        "b) Advantages and disadvantages of inorganic growth."
-      ]
+      ],
+   "lesson": "3_3_2_3_inorganic"
      },
      {
       "id": "3.3.2.4",
@@ -3292,7 +3343,8 @@ window.HUB_DATA.tracker = [
        "a) Diseconomies of scale.",
        "b) Internal communication.",
        "c) Overtrading."
-      ]
+      ],
+   "lesson": "3_3_2_4_problems"
      }
     ]
    },
@@ -3308,7 +3360,8 @@ window.HUB_DATA.tracker = [
        "a) Calculation of time-series analysis: moving averages (three period/four quarter).",
        "b) Interpretation of scatter graphs and line of best fit: extrapolation of past data to future.",
        "c) Limitations of quantitative sales forecasting techniques."
-      ]
+      ],
+   "lesson": "3_3_3_1_forecasting"
      },
      {
       "id": "3.3.3.2",
@@ -3330,7 +3383,8 @@ window.HUB_DATA.tracker = [
        "a) Construct and interpret simple decision-tree diagrams.",
        "b) Calculations and interpretations of figures generated by these techniques.",
        "c) Limitations of using decision trees."
-      ]
+      ],
+   "lesson": "3_3_3_3_trees"
      },
      {
       "id": "3.3.3.4",
@@ -3351,7 +3405,8 @@ window.HUB_DATA.tracker = [
        "a) Nature and purpose of contribution.",
        "b) Calculation and interpretation of contribution.",
        "c) Use of contribution as a decision-making technique."
-      ]
+      ],
+   "lesson": "3_3_3_5_contribution"
      }
     ]
    },
