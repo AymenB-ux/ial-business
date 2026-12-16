@@ -90,5 +90,25 @@ window.ASSETS={
   "base": "assets/1_3_3_5_distribution",
   "slides": 53,
   "ws_pages": 7
+ },
+ "1_3_5_1_entrepreneur": {
+  "base": "assets/1_3_5_1_entrepreneur",
+  "slides": 37,
+  "ws_pages": 7
+ },
+ "1_3_5_2_motives": {
+  "base": "assets/1_3_5_2_motives",
+  "slides": 32,
+  "ws_pages": 7
+ },
+ "1_3_5_3_objectives": {
+  "base": "assets/1_3_5_3_objectives",
+  "slides": 32,
+  "ws_pages": 6
+ },
+ "1_3_5_4_choices": {
+  "base": "assets/1_3_5_4_choices",
+  "slides": 30,
+  "ws_pages": 6
  }
 };

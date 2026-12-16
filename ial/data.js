@@ -71,6 +71,20 @@ window.HUB_DATA = {
           keydef: "Leadership is setting direction and inspiring people; the style (autocratic, paternalistic, democratic, laissez-faire) should suit the task and team." },
       ]
     },
+    {
+      id: "t15", code: "1.3.5", title: "Entrepreneurs and leaders",
+      blurb: "What entrepreneurs do, why they start up, objectives & choices", icon: "flag",
+      points: [
+        { code: "1.3.5", heading: "Role of an entrepreneur", slug: "1_3_5_1_entrepreneur", icon:"flag",
+          keydef: "An entrepreneur spots an opportunity, sets up and grows a business, and takes on the risk and uncertainty that come with it." },
+        { code: "1.3.5", heading: "Entrepreneurial motives & characteristics", slug: "1_3_5_2_motives", icon:"people",
+          keydef: "People start businesses for financial motives (profit maximising or satisficing) and non-financial ones (ethics, social aims, independence)." },
+        { code: "1.3.5", heading: "Business objectives", slug: "1_3_5_3_objectives", icon:"target",
+          keydef: "Business objectives are the goals a firm works towards, from survival and profit maximisation to market share, cost efficiency and social aims." },
+        { code: "1.3.5", heading: "Business choices", slug: "1_3_5_4_choices", icon:"scale",
+          keydef: "Opportunity cost is the next best alternative given up when a choice is made; every business decision involves a trade-off." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -85,7 +99,7 @@ window.HUB_DATA = {
         { code:"1.3.2", title:"The market", id:"t12" },
         { code:"1.3.3", title:"Marketing mix & strategy", id:"t13" },
         { code:"1.3.4", title:"Managing people", id:"t14" },
-        { code:"1.3.5", title:"Entrepreneurs and leaders" },
+        { code:"1.3.5", title:"Entrepreneurs and leaders", id: 't15' },
       ] },
     { id:"u2", year:"Year 12", code:"Unit 2", qual:"WBS12", title:"Managing Business Activities", icon:"chart",
       blurb:"Raising finance, financial planning, managing finance & resources",
@@ -2825,7 +2839,8 @@ window.HUB_DATA.tracker = [
        "c) Innovation within a business (intrapreneurship).",
        "d) Barriers to entrepreneurship.",
        "e) Anticipating risk and uncertainty in the business environment."
-      ]
+      ],
+   "lesson": "1_3_5_1_entrepreneur"
      },
      {
       "id": "1.3.5.2",
@@ -2834,7 +2849,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Characteristics and skills required.",
        "b) Reasons why people set up businesses: financial motives: profit maximisation and profit satisficing; non-financial motives: ethical stance, social entrepreneurship, independence and home working."
-      ]
+      ],
+   "lesson": "1_3_5_2_motives"
      },
      {
       "id": "1.3.5.3",
@@ -2844,7 +2860,8 @@ window.HUB_DATA.tracker = [
        "a) Survival.",
        "b) Profit maximisation.",
        "c) Other objectives: sales maximisation; market share; cost efficiency; employee welfare; customer satisfaction; social objectives."
-      ]
+      ],
+   "lesson": "1_3_5_3_objectives"
      },
      {
       "id": "1.3.5.4",
@@ -2853,7 +2870,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Opportunity cost.",
        "b) Trade-offs."
-      ]
+      ],
+   "lesson": "1_3_5_4_choices"
      }
     ]
    }
