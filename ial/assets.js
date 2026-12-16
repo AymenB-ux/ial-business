@@ -310,5 +310,10 @@ window.ASSETS={
   "base": "assets/3_3_6_2_contingency",
   "slides": 32,
   "ws_pages": 5
+ },
+ "4_3_1_1_economies": {
+  "base": "assets/4_3_1_1_economies",
+  "slides": 50,
+  "ws_pages": 7
  }
 };

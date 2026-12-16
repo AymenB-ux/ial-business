@@ -233,6 +233,22 @@ window.HUB_DATA = {
           keydef: "Contingency planning means identifying key risks, such as IT failure or losing key staff, and planning how the business will keep running if they happen." },
       ]
     },
+    {
+      id: "t41", code: "4.3.1", title: "Globalisation",
+      blurb: "Growing economies, trade, globalisation, protectionism and trading blocs", icon: "map",
+      points: [
+        { code: "4.3.1", heading: "Growing economies", slug: "4_3_1_1_economies", icon:"up",
+          keydef: "Emerging economies are countries with fast economic growth and rising incomes; growth is measured by GDP, GDP per capita and the human development index." },
+        { code: "4.3.1", heading: "International trade & business growth", slug: "4_3_1_2_trade", icon:"shop",
+          keydef: "International trade is the buying and selling of goods and services across borders; foreign direct investment lets firms grow by setting up or buying operations abroad." },
+        { code: "4.3.1", heading: "Factors contributing to increased globalisation", slug: "4_3_1_3_globalisation", icon:"map",
+          keydef: "Globalisation is the growing integration of the world's economies, driven by trade liberalisation, cheaper transport and communication, and the growth of multinationals." },
+        { code: "4.3.1", heading: "Protectionism", slug: "4_3_1_4_protectionism", icon:"scale",
+          keydef: "Protectionism means restricting imports to protect domestic firms, using tariffs, quotas, legislation and subsidies." },
+        { code: "4.3.1", heading: "Trading blocs", slug: "4_3_1_5_blocs", icon:"people",
+          keydef: "A trading bloc is a group of countries that remove trade barriers between members, such as the EU, ASEAN and NAFTA." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -271,7 +287,7 @@ window.HUB_DATA = {
     { id:"u4", year:"Year 13", code:"Unit 4", qual:"WBS14", title:"Global Business", icon:"map",
       blurb:"Globalisation, global markets, global marketing & multinationals — synoptic",
       topics:[
-        { code:"4.3.1", title:"Globalisation" },
+        { code:"4.3.1", title:"Globalisation", id: "t41" },
         { code:"4.3.2", title:"Global markets and business expansion" },
         { code:"4.3.3", title:"Global marketing" },
         { code:"4.3.4", title:"Global industries & companies (MNCs)" },
@@ -3575,7 +3591,8 @@ window.HUB_DATA.tracker = [
        "b) Growing economic power of countries within Asia, Africa and other parts of the world.",
        "c) Implications of economic growth for individuals and businesses: trade opportunities for businesses; employment patterns.",
        "d) Indicators of growth: gross domestic product (GDP) and GDP per capita; human development index (HDI)."
-      ]
+      ],
+   "lesson": "4_3_1_1_economies"
      },
      {
       "id": "4.3.1.2",
