@@ -249,6 +249,22 @@ window.HUB_DATA = {
           keydef: "A trading bloc is a group of countries that remove trade barriers between members, such as the EU, ASEAN and NAFTA." },
       ]
     },
+    {
+      id: "t42", code: "4.3.2", title: "Global markets and business expansion",
+      blurb: "Why firms trade, choosing markets and locations, global deals and risk", icon: "map",
+      points: [
+        { code: "4.3.2", heading: "Conditions that prompt trade", slug: "4_3_2_1_conditions", icon:"up",
+          keydef: "Push factors, such as saturated home markets, drive firms abroad; pull factors, such as higher sales and spreading risk, draw them to new markets." },
+        { code: "4.3.2", heading: "Assessment of a country as a market", slug: "4_3_2_2_market", icon:"search",
+          keydef: "Before selling in a country, a firm weighs disposable income, ease of doing business, infrastructure, political stability and exchange rates." },
+        { code: "4.3.2", heading: "Assessment of a country as a production location", slug: "4_3_2_3_location", icon:"mix",
+          keydef: "Choosing where to produce means weighing costs, labour skills, infrastructure, trade bloc membership, government incentives and likely return on investment." },
+        { code: "4.3.2", heading: "Reasons for global mergers, takeovers or joint ventures", slug: "4_3_2_4_mergers", icon:"people",
+          keydef: "Firms join with foreign businesses to enter new markets, gain brands and resources, share costs and risks, and use local knowledge." },
+        { code: "4.3.2", heading: "Global expansion and uncertainty", slug: "4_3_2_5_uncertainty", icon:"scale",
+          keydef: "Expanding abroad exposes firms to uncertainty, such as exchange rate movements and skill shortages that hit international competitiveness." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -288,7 +304,7 @@ window.HUB_DATA = {
       blurb:"Globalisation, global markets, global marketing & multinationals — synoptic",
       topics:[
         { code:"4.3.1", title:"Globalisation", id: "t41" },
-        { code:"4.3.2", title:"Global markets and business expansion" },
+        { code:"4.3.2", title:"Global markets and business expansion", id: "t42" },
         { code:"4.3.3", title:"Global marketing" },
         { code:"4.3.4", title:"Global industries & companies (MNCs)" },
       ] },
@@ -3656,7 +3672,8 @@ window.HUB_DATA.tracker = [
        "b) Pull factors: increased sales and profitability; risk spreading and economies of scale.",
        "c) Cost competitiveness by off-shoring and outsourcing.",
        "d) Extending the product life cycle."
-      ]
+      ],
+   "lesson": "4_3_2_1_conditions"
      },
      {
       "id": "4.3.2.2",
@@ -3665,7 +3682,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Factors to consider: levels and growth of disposable income; ease of doing business; infrastructure; political stability; exchange rates.",
        "b) Application of Porter’s five forces in assessing potential markets."
-      ]
+      ],
+   "lesson": "4_3_2_2_market"
      },
      {
       "id": "4.3.2.3",

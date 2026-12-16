@@ -315,5 +315,15 @@ window.ASSETS={
   "base": "assets/4_3_1_1_economies",
   "slides": 50,
   "ws_pages": 7
+ },
+ "4_3_2_1_conditions": {
+  "base": "assets/4_3_2_1_conditions",
+  "slides": 41,
+  "ws_pages": 7
+ },
+ "4_3_2_2_market": {
+  "base": "assets/4_3_2_2_market",
+  "slides": 43,
+  "ws_pages": 7
  }
 };
