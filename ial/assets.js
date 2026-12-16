@@ -260,5 +260,30 @@ window.ASSETS={
   "base": "assets/3_3_3_5_contribution",
   "slides": 36,
   "ws_pages": 5
+ },
+ "3_3_3_2_appraisal": {
+  "base": "assets/3_3_3_2_appraisal",
+  "slides": 54,
+  "ws_pages": 7
+ },
+ "3_3_3_4_cpa": {
+  "base": "assets/3_3_3_4_cpa",
+  "slides": 47,
+  "ws_pages": 6
+ },
+ "3_3_4_1_culture": {
+  "base": "assets/3_3_4_1_culture",
+  "slides": 39,
+  "ws_pages": 5
+ },
+ "3_3_4_2_stakeholders": {
+  "base": "assets/3_3_4_2_stakeholders",
+  "slides": 32,
+  "ws_pages": 5
+ },
+ "3_3_4_3_ethics": {
+  "base": "assets/3_3_4_3_ethics",
+  "slides": 31,
+  "ws_pages": 5
  }
 };
