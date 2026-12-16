@@ -261,7 +261,7 @@ window.HUB_DATA = {
           keydef: "Choosing where to produce means weighing costs, labour skills, infrastructure, trade bloc membership, government incentives and likely return on investment." },
         { code: "4.3.2", heading: "Reasons for global mergers, takeovers or joint ventures", slug: "4_3_2_4_mergers", icon:"people",
           keydef: "Firms join with foreign businesses to enter new markets, gain brands and resources, share costs and risks, and use local knowledge." },
-        { code: "4.3.2", heading: "Global expansion and uncertainty", slug: "4_3_2_5_uncertainty", icon:"scale",
+        { code: "4.3.2", heading: "Global expansion and uncertainty (global competitiveness)", slug: "4_3_2_5_uncertainty", icon:"scale",
           keydef: "Expanding abroad exposes firms to uncertainty, such as exchange rate movements and skill shortages that hit international competitiveness." },
       ]
     },
@@ -3691,7 +3691,8 @@ window.HUB_DATA.tracker = [
       "title": "Assessment of a country as a production location",
       "know": [
        "a) Factors to consider: costs of production; skills and availability of labour force; infrastructure; location in trade bloc; government incentives; ease of doing business; political stability; natural resources; likely return on investment."
-      ]
+      ],
+   "lesson": "4_3_2_3_location"
      },
      {
       "id": "4.3.2.4",
@@ -3708,7 +3709,8 @@ window.HUB_DATA.tracker = [
        "h) Government or legal requirement.",
        "i) Accessing supply chains/distribution networks.",
        "j) Sharing costs/risks."
-      ]
+      ],
+   "lesson": "4_3_2_4_mergers"
      },
      {
       "id": "4.3.2.5",
@@ -3717,7 +3719,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) The impact on businesses of movements in exchange rates.",
        "b) Skill shortages and their impact on international competitiveness."
-      ]
+      ],
+   "lesson": "4_3_2_5_uncertainty"
      }
     ]
    },

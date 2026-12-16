@@ -325,5 +325,20 @@ window.ASSETS={
   "base": "assets/4_3_2_2_market",
   "slides": 43,
   "ws_pages": 7
+ },
+ "4_3_2_3_location": {
+  "base": "assets/4_3_2_3_location",
+  "slides": 37,
+  "ws_pages": 7
+ },
+ "4_3_2_4_mergers": {
+  "base": "assets/4_3_2_4_mergers",
+  "slides": 42,
+  "ws_pages": 7
+ },
+ "4_3_2_5_uncertainty": {
+  "base": "assets/4_3_2_5_uncertainty",
+  "slides": 41,
+  "ws_pages": 7
  }
 };
