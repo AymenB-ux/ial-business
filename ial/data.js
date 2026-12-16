@@ -265,6 +265,18 @@ window.HUB_DATA = {
           keydef: "Expanding abroad exposes firms to uncertainty, such as exchange rate movements and skill shortages that hit international competitiveness." },
       ]
     },
+    {
+      id: "t43", code: "4.3.3", title: "Global marketing",
+      blurb: "Global marketing strategy, global niches and cultural factors", icon: "medal",
+      points: [
+        { code: "4.3.3", heading: "Marketing", slug: "4_3_3_1_marketing", icon:"medal",
+          keydef: "Global marketing means choosing how far to standardise or adapt the marketing mix for each country; glocalisation keeps one global brand but adapts it to local tastes." },
+        { code: "4.3.3", heading: "Niche markets", slug: "4_3_3_2_niche", icon:"target",
+          keydef: "A global niche market is a small, specialised group of customers with shared interests spread across many countries, which together can be big enough to be profitable." },
+        { code: "4.3.3", heading: "Cultural/social factors", slug: "4_3_3_3_cultural", icon:"people",
+          keydef: "Firms selling abroad must allow for cultural differences, local tastes, language and the risk of branding or promotion that offends or misleads." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -305,7 +317,7 @@ window.HUB_DATA = {
       topics:[
         { code:"4.3.1", title:"Globalisation", id: "t41" },
         { code:"4.3.2", title:"Global markets and business expansion", id: "t42" },
-        { code:"4.3.3", title:"Global marketing" },
+        { code:"4.3.3", title:"Global marketing", id: "t43" },
         { code:"4.3.4", title:"Global industries & companies (MNCs)" },
       ] },
   ],
@@ -3737,7 +3749,8 @@ window.HUB_DATA.tracker = [
        "b) Different marketing approaches: domestic/ethnocentric; mixed/geocentric; international/polycentric.",
        "c) Application and adaptation of the marketing mix (4Ps) to global markets.",
        "d) Application of Ansoff’s matrix and Porter’s matrix to global marketing decisions."
-      ]
+      ],
+   "lesson": "4_3_3_1_marketing"
      },
      {
       "id": "4.3.3.2",
@@ -3747,7 +3760,8 @@ window.HUB_DATA.tracker = [
        "a) Cultural diversity: recognition that groups of people across the globe have different interests and values.",
        "b) Features of global niche markets.",
        "c) Application and adaptation of the marketing mix (4Ps) to suit global niches."
-      ]
+      ],
+   "lesson": "4_3_3_2_niche"
      },
      {
       "id": "4.3.3.3",
@@ -3755,7 +3769,8 @@ window.HUB_DATA.tracker = [
       "title": "Cultural/social factors",
       "know": [
        "a) Considerations for businesses: cultural differences; different tastes and preferences; language and unintended meanings; inappropriate branding and promotion."
-      ]
+      ],
+   "lesson": "4_3_3_3_cultural"
      }
     ]
    },

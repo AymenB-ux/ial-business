@@ -340,5 +340,20 @@ window.ASSETS={
   "base": "assets/4_3_2_5_uncertainty",
   "slides": 41,
   "ws_pages": 7
+ },
+ "4_3_3_1_marketing": {
+  "base": "assets/4_3_3_1_marketing",
+  "slides": 57,
+  "ws_pages": 8
+ },
+ "4_3_3_2_niche": {
+  "base": "assets/4_3_3_2_niche",
+  "slides": 49,
+  "ws_pages": 8
+ },
+ "4_3_3_3_cultural": {
+  "base": "assets/4_3_3_3_cultural",
+  "slides": 46,
+  "ws_pages": 8
  }
 };
