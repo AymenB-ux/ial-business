@@ -111,7 +111,7 @@ window.HUB_DATA = {
           keydef: "A sales forecast predicts future sales using past data and expected changes in consumer trends, the economy and competitors." },
         { code: "2.3.2", heading: "Break-even", slug: "2_3_2_3_breakeven", icon:"scale",
           keydef: "Break-even output is where total revenue equals total costs: fixed costs ÷ contribution per unit." },
-        { code: "2.3.2", heading: "Cash flow", slug: "2_3_2_4_cashflow", icon:"wallet",
+        { code: "2.3.2", heading: "Cash flow forecasts", slug: "2_3_2_4_cashflow", icon:"wallet",
           keydef: "A cash-flow forecast predicts the money coming into and going out of a business each month, showing when it may run short of cash." },
         { code: "2.3.2", heading: "Budgets", slug: "2_3_2_5_budgets", icon:"spec",
           keydef: "A budget is a financial plan for revenue or spending over a set period; variance analysis compares actual results with the budget." },
@@ -3180,7 +3180,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Construction and interpretation of simple cash-flow forecasts.",
        "b) Use and limitations of cash-flow forecasts."
-      ]
+      ],
+   "lesson": "2_3_2_4_cashflow"
      },
      {
       "id": "2.3.2.5",

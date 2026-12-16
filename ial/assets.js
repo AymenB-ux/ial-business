@@ -112,9 +112,9 @@ window.ASSETS={
   "ws_pages": 6
  },
  "2_3_1_1_planning": {
-  "base": "assets/2_3_1_1_planning",
-  "slides": 39,
-  "ws_pages": 8
+  "base": "assets/2_3_1_1_planning_v2",
+  "slides": 43,
+  "ws_pages": 7
  },
  "2_3_1_2_internal": {
   "base": "assets/2_3_1_2_internal",
@@ -355,5 +355,10 @@ window.ASSETS={
   "base": "assets/4_3_3_3_cultural",
   "slides": 46,
   "ws_pages": 8
+ },
+ "2_3_2_4_cashflow": {
+  "base": "assets/2_3_2_4_cashflow",
+  "slides": 51,
+  "ws_pages": 7
  }
 };
