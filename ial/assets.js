@@ -285,5 +285,20 @@ window.ASSETS={
   "base": "assets/3_3_4_3_ethics",
   "slides": 31,
   "ws_pages": 5
+ },
+ "3_3_5_1_statements": {
+  "base": "assets/3_3_5_1_statements",
+  "slides": 40,
+  "ws_pages": 6
+ },
+ "3_3_5_2_ratios": {
+  "base": "assets/3_3_5_2_ratios",
+  "slides": 42,
+  "ws_pages": 6
+ },
+ "3_3_5_3_hr": {
+  "base": "assets/3_3_5_3_hr",
+  "slides": 39,
+  "ws_pages": 7
  }
 };

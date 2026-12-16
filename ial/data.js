@@ -211,6 +211,18 @@ window.HUB_DATA = {
           keydef: "Business ethics are the moral principles behind decisions; firms often face a trade-off between doing what is right and maximising profit." },
       ]
     },
+    {
+      id: "t35", code: "3.3.5", title: "Assessing competitiveness",
+      blurb: "Financial statements, ratio analysis and human resource measures", icon: "chart",
+      points: [
+        { code: "3.3.5", heading: "Interpretation of financial statements", slug: "3_3_5_1_statements", icon:"spec",
+          keydef: "The statement of comprehensive income shows performance over a period; the statement of financial position shows what a business owns and owes on one date." },
+        { code: "3.3.5", heading: "Ratio analysis", slug: "3_3_5_2_ratios", icon:"chart",
+          keydef: "Ratio analysis compares figures from the accounts, such as profit margins, the current ratio, gearing and ROCE, to judge performance." },
+        { code: "3.3.5", heading: "Human resources", slug: "3_3_5_3_hr", icon:"people",
+          keydef: "Labour productivity, labour turnover, retention and absenteeism measure how well a workforce is performing and help firms choose HR strategies." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -243,7 +255,7 @@ window.HUB_DATA = {
         { code:"3.3.2", title:"Business growth", id: "t32" },
         { code:"3.3.3", title:"Decision-making techniques", id: "t33" },
         { code:"3.3.4", title:"Influences on business decisions", id: "t34" },
-        { code:"3.3.5", title:"Assessing competitiveness" },
+        { code:"3.3.5", title:"Assessing competitiveness", id: "t35" },
         { code:"3.3.6", title:"Managing change" },
       ] },
     { id:"u4", year:"Year 13", code:"Unit 4", qual:"WBS14", title:"Global Business", icon:"map",
@@ -3476,7 +3488,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Statement of comprehensive income (profit and loss account): key information; stakeholder interest.",
        "b) Statement of financial position (balance sheet): key information; stakeholder interest."
-      ]
+      ],
+   "lesson": "3_3_5_1_statements"
      },
      {
       "id": "3.3.5.2",
@@ -3486,7 +3499,8 @@ window.HUB_DATA.tracker = [
        "a) Calculate: profitability (gross profit margin and profit for the year margin); liquidity (current and acid test ratios); gearing ratio; return on capital employed (ROCE).",
        "b) Interpret ratios to make business decisions.",
        "c) The limitations of ratio analysis."
-      ]
+      ],
+   "lesson": "3_3_5_2_ratios"
      },
      {
       "id": "3.3.5.3",
@@ -3496,7 +3510,8 @@ window.HUB_DATA.tracker = [
        "a) Calculate and interpret the following to help make business decisions: labour productivity; labour turnover and retention; absenteeism.",
        "b) Limitations of these calculations.",
        "c) Human resource strategies to increase productivity and retention and to reduce turnover and absenteeism: financial rewards; employee share ownership; consultation strategies; empowerment strategies."
-      ]
+      ],
+   "lesson": "3_3_5_3_hr"
      }
     ]
    },
