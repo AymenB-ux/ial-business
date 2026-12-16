@@ -511,9 +511,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1797160526"></script>
-<script src="data.js?v=1797160526"></script>
-<script src="icons.js?v=1797160526"></script>
+<script src="assets.js?v=1797414204"></script>
+<script src="data.js?v=1797414204"></script>
+<script src="icons.js?v=1797414204"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -649,7 +649,7 @@
       return `<button class="pcard" onclick="location.hash='lesson/${p.slug}'">
         ${ic(p.icon,'pic')}
         <div class="pbody"><div class="pcode">${p.code}</div><div class="pt">${p.heading}</div>
-        <span class="pill">${n} resource${n===1?'':'s'}</span></div></button>`;
+        <span class="pill"${n?'':' style="background:var(--mute)"'}>${n?`${n} resource${n===1?'':'s'}`:'Coming soon'}</span></div></button>`;
     }).join('');
     app.innerHTML=`
       <button class="backlink" onclick="${back}">← ${backlbl}</button>

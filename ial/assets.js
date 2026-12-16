@@ -110,5 +110,55 @@ window.ASSETS={
   "base": "assets/1_3_5_4_choices",
   "slides": 30,
   "ws_pages": 6
+ },
+ "2_3_1_1_planning": {
+  "base": "assets/2_3_1_1_planning",
+  "slides": 39,
+  "ws_pages": 8
+ },
+ "2_3_1_2_internal": {
+  "base": "assets/2_3_1_2_internal",
+  "slides": 38,
+  "ws_pages": 8
+ },
+ "2_3_1_3_external": {
+  "base": "assets/2_3_1_3_external",
+  "slides": 64,
+  "ws_pages": 10
+ },
+ "2_3_1_4_forms": {
+  "base": "assets/2_3_1_4_forms",
+  "slides": 47,
+  "ws_pages": 9
+ },
+ "2_3_1_5_liability": {
+  "base": "assets/2_3_1_5_liability",
+  "slides": 43,
+  "ws_pages": 9
+ },
+ "2_3_2_1_revenue": {
+  "base": "assets/2_3_2_1_revenue",
+  "slides": 34,
+  "ws_pages": 8
+ },
+ "2_3_2_2_forecasting": {
+  "base": "assets/2_3_2_2_forecasting",
+  "slides": 49,
+  "ws_pages": 9
+ },
+ "2_3_2_3_breakeven": {
+  "base": "assets/2_3_2_3_breakeven",
+  "slides": 39,
+  "ws_pages": 9
+ },
+ "2_3_2_5_budgets": {
+  "base": "assets/2_3_2_5_budgets",
+  "slides": 41,
+  "ws_pages": 9
+ },
+ "2_3_3_1_profit": {
+  "base": "assets/2_3_3_1_profit",
+  "slides": 46,
+  "ws_pages": 9
  }
 };

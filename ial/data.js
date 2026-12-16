@@ -85,6 +85,50 @@ window.HUB_DATA = {
           keydef: "Opportunity cost is the next best alternative given up when a choice is made; every business decision involves a trade-off." },
       ]
     },
+    {
+      id: "t21", code: "2.3.1", title: "Planning a business and raising finance",
+      blurb: "Business plans, internal and external finance, forms of business, liability", icon: "wallet",
+      points: [
+        { code: "2.3.1", heading: "Planning", slug: "2_3_1_1_planning", icon:"spec",
+          keydef: "A business plan sets out what the business will do, how it will make money and how it will be financed, so owners and lenders can judge it." },
+        { code: "2.3.1", heading: "Internal finance", slug: "2_3_1_2_internal", icon:"wallet",
+          keydef: "Internal finance comes from inside the business: the owner's capital, retained profit and the sale of assets." },
+        { code: "2.3.1", heading: "External finance", slug: "2_3_1_3_external", icon:"search",
+          keydef: "External finance comes from outside the business, through sources such as banks, business angels and crowd funding, and methods such as loans, share capital and overdrafts." },
+        { code: "2.3.1", heading: "Forms of business", slug: "2_3_1_4_forms", icon:"people",
+          keydef: "The legal form of a business (sole trader, partnership, Ltd, plc and others) decides who owns it, who controls it and how it can raise money." },
+        { code: "2.3.1", heading: "Liability", slug: "2_3_1_5_liability", icon:"scale",
+          keydef: "Unlimited liability means owners can lose personal assets to pay business debts; limited liability caps their loss at what they invested." },
+      ]
+    },
+    {
+      id: "t22", code: "2.3.2", title: "Financial planning",
+      blurb: "Revenue and costs, sales forecasts, break-even, cash flow and budgets", icon: "chart",
+      points: [
+        { code: "2.3.2", heading: "Sales, revenue & costs", slug: "2_3_2_1_revenue", icon:"chart",
+          keydef: "Sales revenue is price × quantity sold; total costs are fixed costs plus variable costs, and profit is what is left of revenue after costs." },
+        { code: "2.3.2", heading: "Sales forecasting", slug: "2_3_2_2_forecasting", icon:"up",
+          keydef: "A sales forecast predicts future sales using past data and expected changes in consumer trends, the economy and competitors." },
+        { code: "2.3.2", heading: "Break-even", slug: "2_3_2_3_breakeven", icon:"scale",
+          keydef: "Break-even output is where total revenue equals total costs: fixed costs ÷ contribution per unit." },
+        { code: "2.3.2", heading: "Cash flow", slug: "2_3_2_4_cashflow", icon:"wallet",
+          keydef: "A cash-flow forecast predicts the money coming into and going out of a business each month, showing when it may run short of cash." },
+        { code: "2.3.2", heading: "Budgets", slug: "2_3_2_5_budgets", icon:"spec",
+          keydef: "A budget is a financial plan for revenue or spending over a set period; variance analysis compares actual results with the budget." },
+      ]
+    },
+    {
+      id: "t23", code: "2.3.3", title: "Managing finance",
+      blurb: "Profit and profitability, liquidity and why businesses fail", icon: "target",
+      points: [
+        { code: "2.3.3", heading: "Profit", slug: "2_3_3_1_profit", icon:"chart",
+          keydef: "Gross profit is revenue minus cost of sales; operating profit also takes off expenses; profit for the year is what is left after interest and tax." },
+        { code: "2.3.3", heading: "Liquidity", slug: "2_3_3_2_liquidity", icon:"wallet",
+          keydef: "Liquidity is a firm's ability to pay its short-term debts, measured by the current ratio and acid test ratio." },
+        { code: "2.3.3", heading: "Business failure", slug: "2_3_3_3_failure", icon:"down",
+          keydef: "Businesses fail for internal reasons, such as poor cash-flow management or overtrading, and external ones, such as competition or economic change." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -104,9 +148,9 @@ window.HUB_DATA = {
     { id:"u2", year:"Year 12", code:"Unit 2", qual:"WBS12", title:"Managing Business Activities", icon:"chart",
       blurb:"Raising finance, financial planning, managing finance & resources",
       topics:[
-        { code:"2.3.1", title:"Planning a business and raising finance" },
-        { code:"2.3.2", title:"Financial planning" },
-        { code:"2.3.3", title:"Managing finance" },
+        { code:"2.3.1", title:"Planning a business and raising finance", id: "t21" },
+        { code:"2.3.2", title:"Financial planning", id: "t22" },
+        { code:"2.3.3", title:"Managing finance", id: "t23" },
         { code:"2.3.4", title:"Resource management" },
         { code:"2.3.5", title:"External influences" },
       ] },
@@ -2894,7 +2938,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Content of a business plan.",
        "b) Relevance and uses of a business plan."
-      ]
+      ],
+   "lesson": "2_3_1_1_planning"
      },
      {
       "id": "2.3.1.2",
@@ -2904,7 +2949,8 @@ window.HUB_DATA.tracker = [
        "a) Owner’s capital: personal savings.",
        "b) Retained profit.",
        "c) Sale of assets."
-      ]
+      ],
+   "lesson": "2_3_1_2_internal"
      },
      {
       "id": "2.3.1.3",
@@ -2913,7 +2959,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Sources of finance and their suitability for different circumstances: family and friends; banks; peer-to-peer funding; business angels; crowd funding; other businesses.",
        "b) Methods of finance and their suitability for different circumstances: loans; share capital; venture capital; overdrafts; leasing; trade credit; grants."
-      ]
+      ],
+   "lesson": "2_3_1_3_external"
      },
      {
       "id": "2.3.1.4",
@@ -2923,7 +2970,8 @@ window.HUB_DATA.tracker = [
        "a) Sole trader, partnership and private limited company (Ltd).",
        "b) Franchising, social enterprise, lifestyle businesses, online businesses.",
        "c) Growth to public limited companies (plc) and stock market flotation."
-      ]
+      ],
+   "lesson": "2_3_1_4_forms"
      },
      {
       "id": "2.3.1.5",
@@ -2932,7 +2980,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Implications of limited and unlimited liability, including advantages and disadvantages.",
        "b) Finance appropriate for limited and unlimited liability businesses."
-      ]
+      ],
+   "lesson": "2_3_1_5_liability"
      }
     ]
    },
@@ -2948,7 +2997,8 @@ window.HUB_DATA.tracker = [
        "a) Calculation of sales volume and sales revenue.",
        "b) Calculation of fixed, variable costs, total costs and average costs.",
        "c) Ways of improving sales volumes and sales revenues."
-      ]
+      ],
+   "lesson": "2_3_2_1_revenue"
      },
      {
       "id": "2.3.2.2",
@@ -2958,7 +3008,8 @@ window.HUB_DATA.tracker = [
        "a) Purpose of sales forecasts.",
        "b) Factors affecting sales forecasts: consumer trends; economic variables; actions of competitors.",
        "c) Difficulties of sales forecasting."
-      ]
+      ],
+   "lesson": "2_3_2_2_forecasting"
      },
      {
       "id": "2.3.2.3",
@@ -2971,7 +3022,8 @@ window.HUB_DATA.tracker = [
        "d) Margin of safety.",
        "e) Interpretation of break-even charts.",
        "f) Limitations of break-even analysis."
-      ]
+      ],
+   "lesson": "2_3_2_3_breakeven"
      },
      {
       "id": "2.3.2.4",
@@ -2991,7 +3043,8 @@ window.HUB_DATA.tracker = [
        "b) Types of budget: based on historical figures; zero based.",
        "c) Variance analysis.",
        "d) Difficulties of budgeting."
-      ]
+      ],
+   "lesson": "2_3_2_5_budgets"
      }
     ]
    },
@@ -3007,7 +3060,8 @@ window.HUB_DATA.tracker = [
        "a) Calculation of: gross profit; operating profit; profit for the year (net profit).",
        "b) Ways to increase profits.",
        "c) Statement of comprehensive income (profit and loss account): measuring profitability: calculation of gross profit margin, operating profit margin, and profit for the year (net profit) margin; ways to improve profitability."
-      ]
+      ],
+   "lesson": "2_3_3_1_profit"
      },
      {
       "id": "2.3.3.2",
