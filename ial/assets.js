@@ -300,5 +300,15 @@ window.ASSETS={
   "base": "assets/3_3_5_3_hr",
   "slides": 39,
   "ws_pages": 7
+ },
+ "3_3_6_1_change": {
+  "base": "assets/3_3_6_1_change",
+  "slides": 36,
+  "ws_pages": 6
+ },
+ "3_3_6_2_contingency": {
+  "base": "assets/3_3_6_2_contingency",
+  "slides": 32,
+  "ws_pages": 5
  }
 };

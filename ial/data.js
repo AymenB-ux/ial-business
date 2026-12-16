@@ -223,6 +223,16 @@ window.HUB_DATA = {
           keydef: "Labour productivity, labour turnover, retention and absenteeism measure how well a workforce is performing and help firms choose HR strategies." },
       ]
     },
+    {
+      id: "t36", code: "3.3.6", title: "Managing change",
+      blurb: "What makes change succeed or fail, and planning for risk", icon: "mix",
+      points: [
+        { code: "3.3.6", heading: "Key factors in change", slug: "3_3_6_1_change", icon:"mix",
+          keydef: "How well change goes depends on the organisation's culture and size, how fast the change happens, how resistance is managed and the quality of leadership." },
+        { code: "3.3.6", heading: "Contingency planning (scenario planning)", slug: "3_3_6_2_contingency", icon:"map",
+          keydef: "Contingency planning means identifying key risks, such as IT failure or losing key staff, and planning how the business will keep running if they happen." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -256,7 +266,7 @@ window.HUB_DATA = {
         { code:"3.3.3", title:"Decision-making techniques", id: "t33" },
         { code:"3.3.4", title:"Influences on business decisions", id: "t34" },
         { code:"3.3.5", title:"Assessing competitiveness", id: "t35" },
-        { code:"3.3.6", title:"Managing change" },
+        { code:"3.3.6", title:"Managing change", id: "t36" },
       ] },
     { id:"u4", year:"Year 13", code:"Unit 4", qual:"WBS14", title:"Global Business", icon:"map",
       blurb:"Globalisation, global markets, global marketing & multinationals — synoptic",
@@ -3529,7 +3539,8 @@ window.HUB_DATA.tracker = [
        "c) Time/speed of change.",
        "d) Managing resistance to change.",
        "e) Transformative leadership."
-      ]
+      ],
+   "lesson": "3_3_6_1_change"
      },
      {
       "id": "3.3.6.2",
@@ -3538,7 +3549,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Identifying key risks through risk assessment: natural disasters; IT systems failure; loss of key staff.",
        "b) Planning for risk mitigation: business continuity; succession planning."
-      ]
+      ],
+   "lesson": "3_3_6_2_contingency"
      }
     ]
    }
