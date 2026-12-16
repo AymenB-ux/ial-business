@@ -129,6 +129,32 @@ window.HUB_DATA = {
           keydef: "Businesses fail for internal reasons, such as poor cash-flow management or overtrading, and external ones, such as competition or economic change." },
       ]
     },
+    {
+      id: "t24", code: "2.3.4", title: "Resource management",
+      blurb: "Production methods, productivity, capacity, inventory and quality", icon: "mix",
+      points: [
+        { code: "2.3.4", heading: "Production, productivity & efficiency", slug: "2_3_4_1_production", icon:"mix",
+          keydef: "Productivity is output per unit of input per time period; efficiency means producing at the lowest possible average cost." },
+        { code: "2.3.4", heading: "Capacity utilisation", slug: "2_3_4_2_capacity", icon:"scale",
+          keydef: "Capacity utilisation is current output as a percentage of the maximum possible output: current output ÷ maximum output × 100." },
+        { code: "2.3.4", heading: "Inventory control", slug: "2_3_4_3_inventory", icon:"shop",
+          keydef: "Inventory control means holding enough stock to meet demand without tying up cash; buffer stock, JIT and lean production help firms get the balance right." },
+        { code: "2.3.4", heading: "Quality management", slug: "2_3_4_4_quality", icon:"check",
+          keydef: "Quality control inspects products after they are made; quality assurance builds quality into every stage, as in TQM and Kaizen." },
+      ]
+    },
+    {
+      id: "t25", code: "2.3.5", title: "External influences",
+      blurb: "The economy, the law and the competitive environment", icon: "map",
+      points: [
+        { code: "2.3.5", heading: "Economic influences", slug: "2_3_5_1_economic", icon:"chart",
+          keydef: "Changes in inflation, exchange rates, interest rates, tax, government spending and the business cycle affect a firm's costs and demand." },
+        { code: "2.3.5", heading: "Legislation", slug: "2_3_5_2_legislation", icon:"spec",
+          keydef: "Laws protect consumers, employees, the environment and competition; complying adds costs but can also protect a firm's ideas and reputation." },
+        { code: "2.3.5", heading: "The competitive environment", slug: "2_3_5_3_competition", icon:"target",
+          keydef: "The number, size and behaviour of competitors shape what a business can charge and how it must compete." },
+      ]
+    },
   ],
 
   /* ---- UNITS (top-level tabs on home) ----
@@ -151,8 +177,8 @@ window.HUB_DATA = {
         { code:"2.3.1", title:"Planning a business and raising finance", id: "t21" },
         { code:"2.3.2", title:"Financial planning", id: "t22" },
         { code:"2.3.3", title:"Managing finance", id: "t23" },
-        { code:"2.3.4", title:"Resource management" },
-        { code:"2.3.5", title:"External influences" },
+        { code:"2.3.4", title:"Resource management", id: "t24" },
+        { code:"2.3.5", title:"External influences", id: "t25" },
       ] },
     { id:"u3", year:"Year 13", code:"Unit 3", qual:"WBS13", title:"Business Decisions and Strategy", icon:"scale",
       blurb:"Objectives & strategy, growth, decision-making, change — synoptic",
@@ -3071,7 +3097,8 @@ window.HUB_DATA.tracker = [
        "a) Distinction between profit and cash.",
        "b) Statement of financial position (balance sheet): measuring liquidity: calculating current ratio and acid test ratio; ways to improve liquidity, including assets, supplier credit terms, factoring, inventory JIT.",
        "c) Working capital and its management: the importance of cash."
-      ]
+      ],
+   "lesson": "2_3_3_2_liquidity"
      },
      {
       "id": "2.3.3.3",
@@ -3080,7 +3107,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) Internal causes of business failure: poor management of cash flow; overestimation of sales; overtrading; poor inventory control; poor marketing; poor quality.",
        "b) External causes of business failure: market conditions; competition; economic; exchange rates; interest rates; government regulations; supplier problems; natural phenomena."
-      ]
+      ],
+   "lesson": "2_3_3_3_failure"
      }
     ]
    },
@@ -3098,7 +3126,8 @@ window.HUB_DATA.tracker = [
        "c) Efficiency: production at minimum average cost; factors influencing efficiency; ways to improve efficiency.",
        "d) The distinction between labour- and capital-intensive production.",
        "e) Competitive advantage from short product lead-in times."
-      ]
+      ],
+   "lesson": "2_3_4_1_production"
      },
      {
       "id": "2.3.4.2",
@@ -3108,7 +3137,8 @@ window.HUB_DATA.tracker = [
        "a) Capacity utilisation: current output (divided by) maximum possible output (× 100).",
        "b) Implications of under- and over-utilisation of capacity.",
        "c) Ways of improving capacity utilisation (under and over utilisation)."
-      ]
+      ],
+   "lesson": "2_3_4_2_capacity"
      },
      {
       "id": "2.3.4.3",
@@ -3121,7 +3151,8 @@ window.HUB_DATA.tracker = [
        "d) Just in time (JIT).",
        "e) Waste minimisation.",
        "f) Competitive advantage from lean production."
-      ]
+      ],
+   "lesson": "2_3_4_3_inventory"
      },
      {
       "id": "2.3.4.4",
@@ -3132,7 +3163,8 @@ window.HUB_DATA.tracker = [
        "b) Total Quality Management (TQM).",
        "c) Continuous improvement (Kaizen).",
        "d) Competitive advantage from quality management."
-      ]
+      ],
+   "lesson": "2_3_4_4_quality"
      }
     ]
    },
@@ -3146,7 +3178,8 @@ window.HUB_DATA.tracker = [
       "title": "Economic influences",
       "know": [
        "a) The effect on businesses of, and how they can best respond to, changes in: the rate of inflation; exchange rates (appreciation, depreciation); interest rates; taxation and government spending; the business cycle."
-      ]
+      ],
+   "lesson": "2_3_5_1_economic"
      },
      {
       "id": "2.3.5.2",
@@ -3154,7 +3187,8 @@ window.HUB_DATA.tracker = [
       "title": "Legislation",
       "know": [
        "a) The effects on businesses of: consumer protection; employee protection; environmental protection; competition policy; health and safety; intellectual property rights (copyright, patents and trademarks)."
-      ]
+      ],
+   "lesson": "2_3_5_2_legislation"
      },
      {
       "id": "2.3.5.3",
@@ -3163,7 +3197,8 @@ window.HUB_DATA.tracker = [
       "know": [
        "a) The effects on businesses of competition in terms of competitor: numbers; size; behaviour.",
        "b) Ways for a small business to compete in a competitive market."
-      ]
+      ],
+   "lesson": "2_3_5_3_competition"
      }
     ]
    }
@@ -4227,6 +4262,7 @@ window.HUB_DATA.sow = [
 window.HUB_DATA.revision = {
  "banks": [],
  "guides": [],
+ "guidesSoon": true,
  "unitTitles": {
   "1": "Marketing and people",
   "2": "Managing business activities",

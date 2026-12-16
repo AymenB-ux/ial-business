@@ -511,9 +511,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1797414204"></script>
-<script src="data.js?v=1797414204"></script>
-<script src="icons.js?v=1797414204"></script>
+<script src="assets.js?v=1797414979"></script>
+<script src="data.js?v=1797414979"></script>
+<script src="icons.js?v=1797414979"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -570,7 +570,7 @@
       {id:'spec',ic:'spec',tt:'Specification',sub:'What you must know'},
       {id:'exams',ic:'paper',tt:'Exam structures',sub:'Papers, marks & timing'},
       ...(hasModels()?[{id:'models',ic:'medal',tt:'Model answers',sub:'Marked papers & examiner answers'}]:[]),
-      ...(D.revision&&(D.revision.guides||[]).length?[{id:'revguide',ic:'book',tt:'Revision guides',sub:'One booklet per unit'}]:[]),
+      ...(D.revision&&((D.revision.guides||[]).length||D.revision.guidesSoon)?[{id:'revguide',ic:'book',tt:'Revision guides',sub:(D.revision.guides||[]).length?'One booklet per unit':'Coming soon'}]:[]),
       ...(D.revision&&((D.revision.banks||[]).length||(D.revision.booklets||[]).length)?[{id:'practice',ic:'target',tt:'Practice questions',sub:(D.revision.booklets||[]).length?'Past exam questions by topic':'Past questions by mark type'}]:[]),
       {id:'assess',ic:'check',tt:'Assessments',sub:'Mocks & deadlines'},
       {id:'calendar',ic:'calendar',tt:'Calendar',sub:'Scheme of work, week by week'},
@@ -1395,10 +1395,11 @@
         ${banks}</div>`, GS=`<div class="section"><div class="section-h"><h2>Revision guide</h2><span class="tag">${(D.revision.guides[0]||{}).topics?'One booklet per unit':'Revision challenges'}</span></div>
         <div class="intro">${(D.revision.guides[0]||{}).topics?'One booklet per unit with key words, formulas, diagrams and exam technique for every topic. Pick your unit, then go straight to the topic you need.':'One challenge per unit: ten timed rounds, then exam technique. No notes, mark yourself with the answers at the back, and redo any round under 70% in three days.'}</div>
         ${guides}</div>`;
+    if(!(R.guides||[]).length)leads.revguide='One revision guide per unit, with key words, formulas, diagrams and exam technique for every topic.';
     if((R.booklets||[]).length)leads.practice='Real past exam questions, sorted by topic. Tap a topic to see its questions, then open one.';
     app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
       <div class="page-h"><h1>${PT}</h1><div class="lead">${leads[mode]}</div></div>
-      ${mode==='practice'?BK+((R.banks||[]).length?QS:''):mode==='revguide'?GS:QS+GS}`;
+      ${mode==='practice'?BK+((R.banks||[]).length?QS:''):mode==='revguide'?((R.guides||[]).length?GS:`<div class="section"><div class="empty"><h3>Coming soon</h3><p>Revision guides for each unit are being added. Check back soon.</p></div></div>`):QS+GS}`;
   }
   function renderPageView(key){
     const m=key.match(/^view-([a-z0-9]+)-(\d+)-(\d+)$/);const d=m&&revDoc(m[1]);

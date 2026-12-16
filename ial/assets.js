@@ -160,5 +160,50 @@ window.ASSETS={
   "base": "assets/2_3_3_1_profit",
   "slides": 46,
   "ws_pages": 9
+ },
+ "2_3_3_2_liquidity": {
+  "base": "assets/2_3_3_2_liquidity",
+  "slides": 44,
+  "ws_pages": 9
+ },
+ "2_3_3_3_failure": {
+  "base": "assets/2_3_3_3_failure",
+  "slides": 38,
+  "ws_pages": 9
+ },
+ "2_3_4_1_production": {
+  "base": "assets/2_3_4_1_production",
+  "slides": 59,
+  "ws_pages": 11
+ },
+ "2_3_4_2_capacity": {
+  "base": "assets/2_3_4_2_capacity",
+  "slides": 42,
+  "ws_pages": 9
+ },
+ "2_3_4_3_inventory": {
+  "base": "assets/2_3_4_3_inventory",
+  "slides": 47,
+  "ws_pages": 10
+ },
+ "2_3_4_4_quality": {
+  "base": "assets/2_3_4_4_quality",
+  "slides": 44,
+  "ws_pages": 10
+ },
+ "2_3_5_1_economic": {
+  "base": "assets/2_3_5_1_economic",
+  "slides": 65,
+  "ws_pages": 10
+ },
+ "2_3_5_2_legislation": {
+  "base": "assets/2_3_5_2_legislation",
+  "slides": 56,
+  "ws_pages": 9
+ },
+ "2_3_5_3_competition": {
+  "base": "assets/2_3_5_3_competition",
+  "slides": 43,
+  "ws_pages": 10
  }
 };
