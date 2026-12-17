@@ -4984,7 +4984,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2020",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two advantages of using focus groups for a business such as Skechers."
     },
     {
      "q": 2,
@@ -4994,7 +5003,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 7,
-     "to": 10
+     "to": 10,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      9
+     ],
+     "qt": "Analyse two methods of secondary research The Coffee House could use to help grow its business."
     },
     {
      "q": 3,
@@ -5004,7 +5022,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 11,
-     "to": 13
+     "to": 13,
+     "ex": [
+      11,
+      11
+     ],
+     "th": [
+      12,
+      12
+     ],
+     "qt": "Analyse two possible problems for JLP of using primary research to gather market data for its Partnership Plan."
     },
     {
      "q": 4,
@@ -5014,7 +5041,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 14,
-     "to": 16
+     "to": 16,
+     "ex": [
+      14,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "Assess the advantages for a business, such as Sony, of using a product orientation approach when developing its products."
     },
     {
      "q": 5,
@@ -5024,7 +5060,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 17,
-     "to": 20
+     "to": 20,
+     "ex": [
+      17,
+      17
+     ],
+     "th": [
+      18,
+      19
+     ],
+     "qt": "Assess the advantages of market segmentation to a business in the chocolate market."
     },
     {
      "q": 6,
@@ -5034,7 +5079,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2019",
      "from": 21,
-     "to": 23
+     "to": 23,
+     "ex": [
+      21,
+      21
+     ],
+     "th": [
+      22,
+      22
+     ],
+     "qt": "Assess the advantages for a company, such as Coca-Cola, of using face-to-face surveys when collecting market data."
     },
     {
      "q": 7,
@@ -5044,7 +5098,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 24,
-     "to": 26
+     "to": 26,
+     "ex": [
+      24,
+      24
+     ],
+     "th": [
+      25,
+      25
+     ],
+     "qt": "During its market research, Oppo used two primary research methods, interviews and product trials. Assess the advantages to Oppo of using these methods when developing its brand."
     },
     {
      "q": 8,
@@ -5054,7 +5117,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 27,
-     "to": 29
+     "to": 29,
+     "ex": [
+      27,
+      27
+     ],
+     "th": [
+      28,
+      28
+     ],
+     "qt": "Assess the benefits of operating in a niche market for a business such as Lehman's."
     },
     {
      "q": 9,
@@ -5064,7 +5136,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 30,
-     "to": 32
+     "to": 32,
+     "ex": [
+      30,
+      30
+     ],
+     "th": [
+      31,
+      31
+     ],
+     "qt": "Assess the benefits of using a product orientation approach for a business such as GoPro."
     },
     {
      "q": 10,
@@ -5074,7 +5155,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 33,
-     "to": 35
+     "to": 35,
+     "ex": [
+      33,
+      33
+     ],
+     "th": [
+      34,
+      34
+     ],
+     "qt": "Assess the decision by Mr Cory's Cookies to use only online retailing to sell its cookies."
     },
     {
      "q": 11,
@@ -5084,7 +5174,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 36,
-     "to": 38
+     "to": 38,
+     "ex": [
+      36,
+      36
+     ],
+     "th": [
+      37,
+      37
+     ],
+     "qt": "Just Naples aims to increase its market share of pizza sales in Australia. Assess the extent to which secondary research may help Just Naples to achieve this aim."
     },
     {
      "q": 12,
@@ -5094,7 +5193,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2024",
      "from": 39,
-     "to": 41
+     "to": 41,
+     "ex": [
+      39,
+      39
+     ],
+     "th": [
+      40,
+      40
+     ],
+     "qt": "Assess the likely benefits of market mapping to Market Kurly when Sophie Kim started her business."
     },
     {
      "q": 13,
@@ -5104,7 +5212,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 42,
-     "to": 45
+     "to": 45,
+     "ex": [
+      42,
+      42
+     ],
+     "th": [
+      43,
+      44
+     ],
+     "qt": "Nando's collected market research data in China using random sampling. Assess the likely disadvantages to Nando's of using random sampling."
     },
     {
      "q": 14,
@@ -5114,7 +5231,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 46,
-     "to": 49
+     "to": 49,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      48
+     ],
+     "qt": "Vietjet Air has 80 planes. Each plane: has 240 seats flies 3 flights a day is 88% full. Using this data, calculate the total demand for Vietjet Air seats each day. You are advised to show your working."
     },
     {
      "q": 15,
@@ -5124,7 +5250,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 50,
-     "to": 53
+     "to": 53,
+     "ex": [
+      50,
+      50
+     ],
+     "th": [
+      51,
+      52
+     ],
+     "qt": "The total revenue in 2018 for global chocolate sales was $130bn. Using this data and Extract B, calculate, to two decimal places, the total percentage market share of the top three chocolate manufacturers. You are advised to show your working."
     },
     {
      "q": 16,
@@ -5134,7 +5269,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2023",
      "from": 54,
-     "to": 57
+     "to": 57,
+     "ex": [
+      54,
+      54
+     ],
+     "th": [
+      55,
+      56
+     ],
+     "qt": "Define the term 'competitive advantage'. (Extract A, line 5)"
     },
     {
      "q": 17,
@@ -5144,7 +5288,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2021",
      "from": 58,
-     "to": 60
+     "to": 60,
+     "ex": [
+      58,
+      58
+     ],
+     "th": [
+      59,
+      59
+     ],
+     "qt": "Define the term 'brand'. (Extract A, line 9)"
     },
     {
      "q": 18,
@@ -5154,7 +5307,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2026",
      "from": 61,
-     "to": 63
+     "to": 63,
+     "ex": [
+      61,
+      61
+     ],
+     "th": [
+      62,
+      62
+     ],
+     "qt": "Define the term ‘competition’. (Extract A, line 8)"
     },
     {
      "q": 19,
@@ -5164,7 +5326,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2024",
      "from": 64,
-     "to": 66
+     "to": 66,
+     "ex": [
+      64,
+      64
+     ],
+     "th": [
+      65,
+      65
+     ],
+     "qt": "Define the term 'dynamic market'. (Extract A, line 3)"
     },
     {
      "q": 20,
@@ -5174,7 +5345,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2022",
      "from": 67,
-     "to": 69
+     "to": 69,
+     "ex": [
+      67,
+      67
+     ],
+     "th": [
+      68,
+      68
+     ],
+     "qt": "Define the term 'market share'. (Extract A, line 10)"
     },
     {
      "q": 21,
@@ -5184,7 +5364,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2025",
      "from": 70,
-     "to": 73
+     "to": 73,
+     "ex": [
+      70,
+      70
+     ],
+     "th": [
+      71,
+      72
+     ],
+     "qt": "Define the term 'mass market'. (Extract A, line 4)"
     },
     {
      "q": 22,
@@ -5194,7 +5383,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2021",
      "from": 74,
-     "to": 76
+     "to": 76,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Define the term 'niche market'. (Extract A, line 8)"
     },
     {
      "q": 23,
@@ -5204,7 +5402,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2020",
      "from": 77,
-     "to": 79
+     "to": 79,
+     "ex": [
+      77,
+      77
+     ],
+     "th": [
+      78,
+      78
+     ],
+     "qt": "Define the term 'product differentiation'. (Extract B, line 6)"
     },
     {
      "q": 24,
@@ -5214,7 +5421,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2021",
      "from": 80,
-     "to": 82
+     "to": 82,
+     "ex": [
+      80,
+      80
+     ],
+     "th": [
+      81,
+      81
+     ],
+     "qt": "Define the term 'product innovation'. (Extract D, line 5)"
     },
     {
      "q": 25,
@@ -5224,7 +5440,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2023",
      "from": 83,
-     "to": 86
+     "to": 86,
+     "ex": [
+      83,
+      83
+     ],
+     "th": [
+      84,
+      85
+     ],
+     "qt": "(a) Define the term 'risk'. (Extract A, line 4)"
     },
     {
      "q": 26,
@@ -5234,7 +5459,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2020",
      "from": 87,
-     "to": 89
+     "to": 89,
+     "ex": [
+      87,
+      87
+     ],
+     "th": [
+      88,
+      88
+     ],
+     "qt": "Define the term 'secondary market research'. (Extract C, line 6)"
     },
     {
      "q": 27,
@@ -5244,7 +5478,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2024",
      "from": 90,
-     "to": 92
+     "to": 92,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Define the term 'test marketing'. (Extract C, line 12)"
     },
     {
      "q": 28,
@@ -5254,7 +5497,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2020",
      "from": 93,
-     "to": 96
+     "to": 96,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      95
+     ],
+     "qt": "Define the term 'uncertainty'. (Extract B, line 8)"
     },
     {
      "q": 29,
@@ -5264,7 +5516,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2022",
      "from": 97,
-     "to": 99
+     "to": 99,
+     "ex": [
+      97,
+      97
+     ],
+     "th": [
+      98,
+      98
+     ],
+     "qt": "Define the term 'quantitative data'. (Extract A, line 12)"
     },
     {
      "q": 30,
@@ -5274,7 +5535,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2023",
      "from": 100,
-     "to": 102
+     "to": 102,
+     "ex": [
+      100,
+      100
+     ],
+     "th": [
+      101,
+      101
+     ],
+     "qt": "Discuss the advantages for Mr Cory's Cookies of using test marketing as a method of market research."
     },
     {
      "q": 31,
@@ -5284,7 +5554,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2022",
      "from": 103,
-     "to": 105
+     "to": 105,
+     "ex": [
+      103,
+      103
+     ],
+     "th": [
+      104,
+      104
+     ],
+     "qt": "Discuss the advantages for Birkenstock of using focus groups when designing new shoes."
     },
     {
      "q": 32,
@@ -5294,7 +5573,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2022",
      "from": 106,
-     "to": 109
+     "to": 109,
+     "ex": [
+      106,
+      106
+     ],
+     "th": [
+      107,
+      108
+     ],
+     "qt": "Vietjet Air faces increased competition from new airline businesses in Vietnam. Discuss how increased competition may affect airline passengers in Vietnam."
     },
     {
      "q": 33,
@@ -5304,7 +5592,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2020",
      "from": 110,
-     "to": 113
+     "to": 113,
+     "ex": [
+      110,
+      110
+     ],
+     "th": [
+      111,
+      112
+     ],
+     "qt": "Discuss the advantages for small businesses, such as the farms in Bulgaria, of using an online retailing service to sell their products."
     },
     {
      "q": 34,
@@ -5314,7 +5611,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2025",
      "from": 114,
-     "to": 116
+     "to": 116,
+     "ex": [
+      114,
+      114
+     ],
+     "th": [
+      115,
+      115
+     ],
+     "qt": "Discuss the advantages to Mumzworld of using online retailing to sell its baby products."
     },
     {
      "q": 35,
@@ -5324,7 +5630,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2022",
      "from": 117,
-     "to": 119
+     "to": 119,
+     "ex": [
+      117,
+      117
+     ],
+     "th": [
+      118,
+      118
+     ],
+     "qt": "Discuss the benefits for Vaibhav Anant of using secondary market research when starting his business."
     },
     {
      "q": 36,
@@ -5334,7 +5649,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2020",
      "from": 120,
-     "to": 122
+     "to": 122,
+     "ex": [
+      120,
+      120
+     ],
+     "th": [
+      121,
+      121
+     ],
+     "qt": "Discuss the benefits, for a business such as Samsung, of using secondary research when developing new products."
     },
     {
      "q": 37,
@@ -5344,7 +5668,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2023",
      "from": 123,
-     "to": 126
+     "to": 126,
+     "ex": [
+      123,
+      123
+     ],
+     "th": [
+      124,
+      125
+     ],
+     "qt": "The folding smartphone is a niche product. Discuss the likely benefits to a business of selling a niche product, such as the folding smartphone."
     },
     {
      "q": 38,
@@ -5354,7 +5687,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2021",
      "from": 127,
-     "to": 129
+     "to": 129,
+     "ex": [
+      127,
+      127
+     ],
+     "th": [
+      128,
+      128
+     ],
+     "qt": "Discuss the importance of product differentiation to the success of Oppo."
     },
     {
      "q": 39,
@@ -5364,7 +5706,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2023",
      "from": 130,
-     "to": 133
+     "to": 133,
+     "ex": [
+      130,
+      130
+     ],
+     "th": [
+      131,
+      132
+     ],
+     "qt": "Explain one possible benefit to Fernando and Robert of using market mapping when starting their business."
     },
     {
      "q": 40,
@@ -5374,9 +5725,19 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2019",
      "from": 134,
-     "to": 136
+     "to": 136,
+     "ex": [
+      134,
+      134
+     ],
+     "th": [
+      135,
+      135
+     ],
+     "qt": "Assess the extent to which market mapping may have been useful to Emirates in growing its business."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u1mkt",
@@ -5397,7 +5758,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two factors that may have increased demand for the Alibaba Group."
     },
     {
      "q": 2,
@@ -5407,7 +5777,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 7,
-     "to": 10
+     "to": 10,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      9
+     ],
+     "qt": "Analyse two factors, other than price, that may lead to a change in demand for chocolate confectionery."
     },
     {
      "q": 3,
@@ -5417,7 +5796,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 11,
-     "to": 14
+     "to": 14,
+     "ex": [
+      11,
+      11
+     ],
+     "th": [
+      12,
+      13
+     ],
+     "qt": "Analyse two factors that may lead to a change in supply in the fast-food market."
     },
     {
      "q": 4,
@@ -5427,7 +5815,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 15,
-     "to": 17
+     "to": 17,
+     "ex": [
+      15,
+      15
+     ],
+     "th": [
+      16,
+      16
+     ],
+     "qt": "Analyse two factors that may lead to a change in the supply of delivery services in Turkey."
     },
     {
      "q": 5,
@@ -5437,7 +5834,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 18,
-     "to": 20
+     "to": 20,
+     "ex": [
+      18,
+      18
+     ],
+     "th": [
+      19,
+      19
+     ],
+     "qt": "Analyse two factors that might influence the price elasticity of demand (PED) for ice cream."
     },
     {
      "q": 6,
@@ -5447,7 +5853,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2019",
      "from": 21,
-     "to": 24
+     "to": 24,
+     "ex": [
+      21,
+      21
+     ],
+     "th": [
+      22,
+      23
+     ],
+     "qt": "In 2018, incomes in Turkey increased by 6% and BiSU sales increased from 100,000 deliveries to 112,000 deliveries a month."
     },
     {
      "q": 7,
@@ -5457,7 +5872,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 25,
-     "to": 27
+     "to": 27,
+     "ex": [
+      25,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "In 2018, incomes in Turkey increased by 6% and BiSU sales increased from 100,000 deliveries to 112,000 deliveries a month."
     },
     {
      "q": 8,
@@ -5467,7 +5891,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 28,
-     "to": 30
+     "to": 30,
+     "ex": [
+      28,
+      28
+     ],
+     "th": [
+      29,
+      29
+     ],
+     "qt": "In 2022, average incomes in Europe increased by 4% and Meqnes' sales in Europe increased from 1,000 travel bags to 1,120 travel bags a week. Using this data, calculate the income elasticity of demand (YED) for Meqnes travel bags."
     },
     {
      "q": 9,
@@ -5477,7 +5910,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 31,
-     "to": 33
+     "to": 33,
+     "ex": [
+      31,
+      31
+     ],
+     "th": [
+      32,
+      32
+     ],
+     "qt": "In 2023, average incomes in Japan increased by 3.5%. That year, the number of Sony games consoles sold in Japan increased from 3.0 million to 3.21 million. Using this data, calculate the income elasticity of demand (YED) for Sony's games console."
     },
     {
      "q": 10,
@@ -5487,7 +5929,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 34,
-     "to": 36
+     "to": 36,
+     "ex": [
+      34,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "In 2023, in Mumbai, the income elasticity of demand (YED) for parcel delivery was 1.8. The average income had increased by 5%. Using this data calculate the percentage change in demand for parcel delivery in 2023. You are advised to show your working."
     },
     {
      "q": 11,
@@ -5497,7 +5948,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2019",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "The income elasticity of demand (YED) in a country for Coca-Cola is 0.5. The average income in the country increases by 5%. Calculate the percentage change in quantity demanded of Coca-Cola. You are advised to show your working."
     },
     {
      "q": 12,
@@ -5507,7 +5967,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 40,
-     "to": 42
+     "to": 42,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "In a country where GoPro sells its products the income elasticity of demand for cameras is 0.6. Average incomes increased by 5%. Using this data, calculate the percentage change in sales of GoPro cameras. You are advised to show your working."
     },
     {
      "q": 13,
@@ -5517,7 +5986,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2020",
      "from": 43,
-     "to": 45
+     "to": 45,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "A retailer decreases the price of a Samsung television from $800 to $780. Sales of that television increase from 9,000 to 9,450. Calculate the price elasticity of demand (PED) for the television. You are advised to show your working."
     },
     {
      "q": 14,
@@ -5527,7 +6005,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2026",
      "from": 46,
-     "to": 48
+     "to": 48,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "Nurus increased the price of an office table from $480 to $504. Sales of these office tables decreased by 2%. Calculate the price elasticity of demand (PED) for this office table. You are advised to show your working."
     },
     {
      "q": 15,
@@ -5537,7 +6024,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2023",
      "from": 49,
-     "to": 51
+     "to": 51,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "A retailer selling Pukka tea decreased the price of a packet of tea from $10 to $8. Sales increased from 2,500 packets to 3,500 packets per week. Calculate the price elasticity of demand (PED) for the packets of tea. You are advised to show your working."
     },
     {
      "q": 16,
@@ -5547,7 +6043,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Oct 2021",
      "from": 52,
-     "to": 54
+     "to": 54,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      53
+     ],
+     "qt": "Milk and cream are used to produce ice cream. Construct a supply and demand diagram to show the impact of a decrease in the price of milk and cream on the ice cream market."
     },
     {
      "q": 17,
@@ -5557,7 +6062,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 55,
-     "to": 57
+     "to": 57,
+     "ex": [
+      55,
+      55
+     ],
+     "th": [
+      56,
+      56
+     ],
+     "qt": "Market Kurly sells both pasta and rice, which can be regarded as substitute goods."
     },
     {
      "q": 18,
@@ -5567,7 +6081,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Jan 2022",
      "from": 58,
-     "to": 60
+     "to": 60,
+     "ex": [
+      58,
+      58
+     ],
+     "th": [
+      59,
+      59
+     ],
+     "qt": "There is increasing publicity about animals suffering from waste plastic and other non-biodegradable waste in the oceans of the world. Construct a supply and demand diagram to show the impact of increasing publicity on the biodegradable packaging market."
     },
     {
      "q": 19,
@@ -5577,7 +6100,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Oct 2022",
      "from": 61,
-     "to": 63
+     "to": 63,
+     "ex": [
+      61,
+      61
+     ],
+     "th": [
+      62,
+      62
+     ],
+     "qt": "Construct a supply and demand diagram to show the impact on the shoe market of a decrease in the cost of materials used in making shoes."
     },
     {
      "q": 20,
@@ -5587,7 +6119,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Jan 2025",
      "from": 64,
-     "to": 66
+     "to": 66,
+     "ex": [
+      64,
+      64
+     ],
+     "th": [
+      65,
+      65
+     ],
+     "qt": "The main material used to manufacture baby toys is plastic. Construct a supply and demand diagram to show the effect on the market for baby toys of an increase in the cost of plastic."
     },
     {
      "q": 21,
@@ -5597,7 +6138,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Oct 2020",
      "from": 67,
-     "to": 69
+     "to": 69,
+     "ex": [
+      67,
+      67
+     ],
+     "th": [
+      68,
+      68
+     ],
+     "qt": "Construct a supply and demand diagram to show the impact of increased advertising by Lehman's on the handmade tools market."
     },
     {
      "q": 22,
@@ -5607,7 +6157,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Jan 2020",
      "from": 70,
-     "to": 73
+     "to": 73,
+     "ex": [
+      70,
+      70
+     ],
+     "th": [
+      71,
+      72
+     ],
+     "qt": "Construct a supply and demand diagram to show the impact of increasing farming costs on the Bulgarian food market."
     },
     {
      "q": 23,
@@ -5617,7 +6176,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2022",
      "from": 74,
-     "to": 77
+     "to": 77,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      76
+     ],
+     "qt": "Define the term 'consumer income'. (Extract A, line 3)"
     },
     {
      "q": 24,
@@ -5627,7 +6195,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2021",
      "from": 78,
-     "to": 81
+     "to": 81,
+     "ex": [
+      78,
+      78
+     ],
+     "th": [
+      79,
+      80
+     ],
+     "qt": "Define the term 'demand'. (Extract A, line 4)"
     },
     {
      "q": 25,
@@ -5637,7 +6214,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2024",
      "from": 82,
-     "to": 84
+     "to": 84,
+     "ex": [
+      82,
+      82
+     ],
+     "th": [
+      83,
+      83
+     ],
+     "qt": "Define the term 'demand'. (Extract A, line 7)"
     },
     {
      "q": 26,
@@ -5647,7 +6233,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2023",
      "from": 85,
-     "to": 88
+     "to": 88,
+     "ex": [
+      85,
+      85
+     ],
+     "th": [
+      86,
+      87
+     ],
+     "qt": "A retailer increased the price of the Apple smartphone by 8%. It has a price elasticity of demand (PED) of –0.5. Explain how the data above is likely to affect the revenue of the retailer."
     },
     {
      "q": 27,
@@ -5657,7 +6252,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2022",
      "from": 89,
-     "to": 91
+     "to": 91,
+     "ex": [
+      89,
+      89
+     ],
+     "th": [
+      90,
+      90
+     ],
+     "qt": "Explain one factor influencing the demand for the rental of electric scooters."
     },
     {
      "q": 28,
@@ -5667,7 +6271,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 92,
-     "to": 94
+     "to": 94,
+     "ex": [
+      92,
+      92
+     ],
+     "th": [
+      93,
+      93
+     ],
+     "qt": "The price elasticity of demand (PED) is estimated to be –1.5 for games consoles. If Nintendo reduces its console prices by 8%, calculate the estimated percentage change in demand. You are advised to show your working."
     },
     {
      "q": 29,
@@ -5677,7 +6290,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2019",
      "from": 95,
-     "to": 97
+     "to": 97,
+     "ex": [
+      95,
+      95
+     ],
+     "th": [
+      96,
+      96
+     ],
+     "qt": "Analyse two factors, other than price, that may have caused an increase in the demand for Pukka tea."
     },
     {
      "q": 30,
@@ -5687,9 +6309,19 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 98,
-     "to": 100
+     "to": 100,
+     "ex": [
+      98,
+      98
+     ],
+     "th": [
+      99,
+      99
+     ],
+     "qt": "Analyse two factors, other than price, that may have caused an increase in the demand for Pukka tea."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u1mix",
@@ -5710,7 +6342,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 4,
-     "to": 7
+     "to": 7,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      6
+     ],
+     "qt": "Analyse two factors that are likely to determine the pricing strategy used by chocolate manufacturers."
     },
     {
      "q": 2,
@@ -5720,7 +6361,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2019",
      "from": 8,
-     "to": 10
+     "to": 10,
+     "ex": [
+      8,
+      8
+     ],
+     "th": [
+      9,
+      9
+     ],
+     "qt": "Many businesses now recognise the importance of social media as a way of building a brand. Analyse two benefits for a company, such as Emirates, of using social media."
     },
     {
      "q": 3,
@@ -5730,7 +6380,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2019",
      "from": 11,
-     "to": 13
+     "to": 13,
+     "ex": [
+      11,
+      11
+     ],
+     "th": [
+      12,
+      12
+     ],
+     "qt": "Analyse two benefits of strong branding for Coca-Cola."
     },
     {
      "q": 4,
@@ -5740,7 +6399,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 14,
-     "to": 16
+     "to": 16,
+     "ex": [
+      14,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "Analyse two benefits that a business, such as GoPro, may gain from the use of social media."
     },
     {
      "q": 5,
@@ -5750,7 +6418,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 17,
-     "to": 19
+     "to": 19,
+     "ex": [
+      17,
+      17
+     ],
+     "th": [
+      18,
+      18
+     ],
+     "qt": "Analyse two benefits to Meqnes of having strong branding."
     },
     {
      "q": 6,
@@ -5760,7 +6437,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2022",
      "from": 20,
-     "to": 22
+     "to": 22,
+     "ex": [
+      20,
+      20
+     ],
+     "th": [
+      21,
+      21
+     ],
+     "qt": "Analyse two elements of the design mix, which may be important to the success of electric scooters."
     },
     {
      "q": 7,
@@ -5770,7 +6456,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 23,
-     "to": 26
+     "to": 26,
+     "ex": [
+      23,
+      23
+     ],
+     "th": [
+      24,
+      25
+     ],
+     "qt": "Analyse two elements of the marketing mix that are important for the sale of smartphones."
     },
     {
      "q": 8,
@@ -5780,7 +6475,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2023",
      "from": 27,
-     "to": 29
+     "to": 29,
+     "ex": [
+      27,
+      27
+     ],
+     "th": [
+      28,
+      28
+     ],
+     "qt": "Analyse two methods that Samsung might have used to build its brand."
     },
     {
      "q": 9,
@@ -5790,7 +6494,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2020",
      "from": 30,
-     "to": 32
+     "to": 32,
+     "ex": [
+      30,
+      30
+     ],
+     "th": [
+      31,
+      31
+     ],
+     "qt": "Analyse two methods that Samsung might have used to build its brand."
     },
     {
      "q": 10,
@@ -5800,7 +6513,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 33,
-     "to": 35
+     "to": 35,
+     "ex": [
+      33,
+      33
+     ],
+     "th": [
+      34,
+      34
+     ],
+     "qt": "Analyse two possible advantages to Nurus of operating in a niche market."
     },
     {
      "q": 11,
@@ -5810,7 +6532,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 36,
-     "to": 38
+     "to": 38,
+     "ex": [
+      36,
+      36
+     ],
+     "th": [
+      37,
+      37
+     ],
+     "qt": "Analyse two pricing strategies Sony could use to compete in the electronics market."
     },
     {
      "q": 12,
@@ -5820,7 +6551,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 39,
-     "to": 41
+     "to": 41,
+     "ex": [
+      39,
+      39
+     ],
+     "th": [
+      40,
+      40
+     ],
+     "qt": "Assess the benefits to a business, such as Meqnes, of using the Boston Matrix to make decisions on its product portfolio."
     },
     {
      "q": 13,
@@ -5830,7 +6570,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 42,
-     "to": 44
+     "to": 44,
+     "ex": [
+      42,
+      42
+     ],
+     "th": [
+      43,
+      43
+     ],
+     "qt": "Assess the challenges that a business, such as Pukka, may have faced when moving from a niche to a mass marketing strategy."
     },
     {
      "q": 14,
@@ -5840,7 +6589,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 45,
-     "to": 47
+     "to": 47,
+     "ex": [
+      45,
+      45
+     ],
+     "th": [
+      46,
+      46
+     ],
+     "qt": "Assess the advantages for a business, such as Samsung, of using a price skimming strategy for its new products."
     },
     {
      "q": 15,
@@ -5850,7 +6608,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 48,
-     "to": 51
+     "to": 51,
+     "ex": [
+      48,
+      48
+     ],
+     "th": [
+      49,
+      50
+     ],
+     "qt": "Assess the benefits for Aldi of sponsoring the UK Olympic team."
     },
     {
      "q": 16,
@@ -5860,7 +6627,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 52,
-     "to": 55
+     "to": 55,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      54
+     ],
+     "qt": "Assess the extent to which Tony's Chocolonely's ethical sourcing may affect the success of its business."
     },
     {
      "q": 17,
@@ -5870,7 +6646,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 56,
-     "to": 58
+     "to": 58,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      57
+     ],
+     "qt": "Assess the extent to which product is the most important element of the marketing mix for on-demand delivery businesses in Turkey."
     },
     {
      "q": 18,
@@ -5880,7 +6665,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 59,
-     "to": 62
+     "to": 62,
+     "ex": [
+      59,
+      59
+     ],
+     "th": [
+      60,
+      61
+     ],
+     "qt": "Assess the likely impact of price comparison websites on supermarkets in the UK."
     },
     {
      "q": 19,
@@ -5890,7 +6684,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 63,
-     "to": 66
+     "to": 66,
+     "ex": [
+      63,
+      64
+     ],
+     "th": [
+      65,
+      65
+     ],
+     "qt": "Assess the likely success of using competitive pricing for a new business entering the fast-food market. Assess the likely success of using competitive pricing for a new business entering the fast-food market."
     },
     {
      "q": 20,
@@ -5900,7 +6703,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 67,
-     "to": 69
+     "to": 69,
+     "ex": [
+      67,
+      67
+     ],
+     "th": [
+      68,
+      68
+     ],
+     "qt": "Assess the usefulness of the Boston Matrix to Nurus when making decisions on its product portfolio."
     },
     {
      "q": 21,
@@ -5910,7 +6722,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 70,
-     "to": 72
+     "to": 72,
+     "ex": [
+      70,
+      70
+     ],
+     "th": [
+      71,
+      71
+     ],
+     "qt": "Assess the usefulness of the product life cycle to Birkenstock when making decisions about its product portfolio."
     },
     {
      "q": 22,
@@ -5920,7 +6741,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 73,
-     "to": 76
+     "to": 76,
+     "ex": [
+      73,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Using the data in Extract C, calculate to 2 decimal places, the average global revenue for the fast-food market between 2019 and 2022. Using the data in Extract C, calculate to 2 decimal places, the average global revenue for the fast-food market between 2019 and 2022."
     },
     {
      "q": 23,
@@ -5930,7 +6760,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 77,
-     "to": 80
+     "to": 80,
+     "ex": [
+      77,
+      77
+     ],
+     "th": [
+      78,
+      79
+     ],
+     "qt": "In January 2019 Aldi's monthly revenue was £1.19bn. In January 2020 the total monthly revenue for UK supermarkets was £16bn. In January 2020 Aldi had a 9% market share of the total monthly revenue for UK supermarkets. Using the data, calculate the increase in"
     },
     {
      "q": 24,
@@ -5940,7 +6779,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 81,
-     "to": 83
+     "to": 83,
+     "ex": [
+      81,
+      81
+     ],
+     "th": [
+      82,
+      82
+     ],
+     "qt": "Using Extract C, calculate to two decimal places, the percentage change in pizza revenue in Australia between 2020 and 2024."
     },
     {
      "q": 25,
@@ -5950,7 +6798,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2020",
      "from": 84,
-     "to": 86
+     "to": 86,
+     "ex": [
+      84,
+      84
+     ],
+     "th": [
+      85,
+      85
+     ],
+     "qt": "Using Extract C, calculate to 2 decimal places, the percentage change in sales revenue for Skechers between 2016 and 2017. You are advised to show your working."
     },
     {
      "q": 26,
@@ -5960,7 +6817,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 87,
-     "to": 89
+     "to": 89,
+     "ex": [
+      87,
+      87
+     ],
+     "th": [
+      88,
+      88
+     ],
+     "qt": "In 2022 JLP employed 650 delivery drivers. The average salary of a delivery driver was £42 000. Each employee received 3% of their salary as a profit share payment. Using this data, calculate the total amount of profit share JLP paid to all its delivery driver"
     },
     {
      "q": 27,
@@ -5970,7 +6836,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 90,
-     "to": 93
+     "to": 93,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      92
+     ],
+     "qt": "In 2022 there were 18,000 coffee shops in Vietnam. Using this data and Extract B, calculate to two decimal places, the total market share held by the leading three coffee shop brands in Vietnam."
     },
     {
      "q": 28,
@@ -5980,7 +6855,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2025",
      "from": 94,
-     "to": 96
+     "to": 96,
+     "ex": [
+      94,
+      94
+     ],
+     "th": [
+      95,
+      95
+     ],
+     "qt": "Define the term ‘brand’. (Extract A, line 4)"
     },
     {
      "q": 29,
@@ -5990,7 +6874,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2019",
      "from": 97,
-     "to": 99
+     "to": 99,
+     "ex": [
+      97,
+      97
+     ],
+     "th": [
+      98,
+      98
+     ],
+     "qt": "Define the term 'competitive pricing'. (Extract C, line 4)"
     },
     {
      "q": 30,
@@ -6000,7 +6893,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2021",
      "from": 100,
-     "to": 102
+     "to": 102,
+     "ex": [
+      100,
+      100
+     ],
+     "th": [
+      101,
+      101
+     ],
+     "qt": "Define the term 'customer loyalty'. (Extract D, line 8)"
     },
     {
      "q": 31,
@@ -6010,7 +6912,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2019",
      "from": 103,
-     "to": 105
+     "to": 105,
+     "ex": [
+      103,
+      103
+     ],
+     "th": [
+      104,
+      104
+     ],
+     "qt": "Define the term 'distribution channels'. (Extract A, line 8)"
     },
     {
      "q": 32,
@@ -6020,7 +6931,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2025",
      "from": 106,
-     "to": 108
+     "to": 108,
+     "ex": [
+      106,
+      106
+     ],
+     "th": [
+      107,
+      107
+     ],
+     "qt": "Define the term ‘distribution channels.’ (Extract D, line 6)"
     },
     {
      "q": 33,
@@ -6030,7 +6950,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2020",
      "from": 109,
-     "to": 111
+     "to": 111,
+     "ex": [
+      109,
+      109
+     ],
+     "th": [
+      110,
+      110
+     ],
+     "qt": "Define the term 'market share'. (Extract A, line 5)"
     },
     {
      "q": 34,
@@ -6040,7 +6969,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2023",
      "from": 112,
-     "to": 114
+     "to": 114,
+     "ex": [
+      112,
+      112
+     ],
+     "th": [
+      113,
+      113
+     ],
+     "qt": "Define the term 'marketing objective'. (Extract F, line 9)"
     },
     {
      "q": 35,
@@ -6050,7 +6988,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2022",
      "from": 115,
-     "to": 117
+     "to": 117,
+     "ex": [
+      115,
+      115
+     ],
+     "th": [
+      116,
+      116
+     ],
+     "qt": "Define the term 'revenue'. (Extract C, line 14)"
     },
     {
      "q": 36,
@@ -6060,7 +7007,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2021",
      "from": 118,
-     "to": 121
+     "to": 121,
+     "ex": [
+      118,
+      118
+     ],
+     "th": [
+      119,
+      120
+     ],
+     "qt": "Define the term 'social media'. (Extract E, line 5)"
     },
     {
      "q": 37,
@@ -6070,7 +7026,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2022",
      "from": 122,
-     "to": 124
+     "to": 124,
+     "ex": [
+      122,
+      122
+     ],
+     "th": [
+      123,
+      123
+     ],
+     "qt": "Define the term 'unique selling point' (USP). Define the term 'unique selling point' (USP). (Extract E, line 6)"
     },
     {
      "q": 38,
@@ -6080,7 +7045,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2022",
      "from": 125,
-     "to": 128
+     "to": 128,
+     "ex": [
+      125,
+      125
+     ],
+     "th": [
+      126,
+      127
+     ],
+     "qt": "Define the term 'social trends'. (Extract D, line 2)"
     },
     {
      "q": 39,
@@ -6090,7 +7064,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2024",
      "from": 129,
-     "to": 132
+     "to": 132,
+     "ex": [
+      129,
+      130
+     ],
+     "th": [
+      131,
+      131
+     ],
+     "qt": "Discuss the benefits for a fast-food business of using emotional branding to promote its products. Discuss the benefits for a fast-food business of using emotional branding to promote its products."
     },
     {
      "q": 40,
@@ -6100,7 +7083,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2025",
      "from": 133,
-     "to": 135
+     "to": 135,
+     "ex": [
+      133,
+      133
+     ],
+     "th": [
+      134,
+      134
+     ],
+     "qt": "Discuss the benefits for Sony of using the product life cycle when making decisions on its product portfolio."
     },
     {
      "q": 41,
@@ -6110,7 +7102,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2022",
      "from": 136,
-     "to": 138
+     "to": 138,
+     "ex": [
+      136,
+      136
+     ],
+     "th": [
+      137,
+      137
+     ],
+     "qt": "Electric scooter manufacturers sell their products directly to businesses (B2B) and directly to consumers (B2C). Discuss the likely differences in the marketing strategy for B2B and B2C sales of electric scooters."
     },
     {
      "q": 42,
@@ -6120,7 +7121,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2021",
      "from": 139,
-     "to": 141
+     "to": 141,
+     "ex": [
+      139,
+      139
+     ],
+     "th": [
+      140,
+      140
+     ],
+     "qt": "Discuss how the Boston Matrix may help companies such as Nintendo develop their product portfolio."
     },
     {
      "q": 43,
@@ -6130,7 +7140,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2020",
      "from": 142,
-     "to": 144
+     "to": 144,
+     "ex": [
+      142,
+      142
+     ],
+     "th": [
+      143,
+      143
+     ],
+     "qt": "Discuss how the product life cycle may help Skechers develop its product portfolio."
     },
     {
      "q": 44,
@@ -6140,7 +7159,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2021",
      "from": 145,
-     "to": 148
+     "to": 148,
+     "ex": [
+      145,
+      145
+     ],
+     "th": [
+      146,
+      147
+     ],
+     "qt": "Deutsche Bank launched the Positive Impact marketing campaign to promote its business. Discuss the advantages for Deutsche Bank of using television advertising in its marketing campaign."
     },
     {
      "q": 45,
@@ -6150,7 +7178,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2023",
      "from": 149,
-     "to": 152
+     "to": 152,
+     "ex": [
+      149,
+      149
+     ],
+     "th": [
+      150,
+      151
+     ],
+     "qt": "Nando's uses psychological pricing in its Indian restaurants. Discuss the advantages to a business, such as Nando's, of using psychological pricing."
     },
     {
      "q": 46,
@@ -6160,7 +7197,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2026",
      "from": 153,
-     "to": 155
+     "to": 155,
+     "ex": [
+      153,
+      153
+     ],
+     "th": [
+      154,
+      154
+     ],
+     "qt": "Just Naples aims to expand its business to other cities in Australia and is considering its pricing strategy. Discuss the benefits to Just Naples of using penetration pricing when expanding to other cities in Australia."
     },
     {
      "q": 47,
@@ -6170,7 +7216,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2024",
      "from": 156,
-     "to": 158
+     "to": 158,
+     "ex": [
+      156,
+      156
+     ],
+     "th": [
+      157,
+      157
+     ],
+     "qt": "Aesthetics is one element of the design mix. Discuss the importance of aesthetics to Meqnes when designing its products."
     },
     {
      "q": 48,
@@ -6180,7 +7235,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2020",
      "from": 159,
-     "to": 161
+     "to": 161,
+     "ex": [
+      159,
+      159
+     ],
+     "th": [
+      160,
+      160
+     ],
+     "qt": "Discuss the importance of function to Lehman's when considering the design mix for new"
     },
     {
      "q": 49,
@@ -6190,7 +7254,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2022",
      "from": 162,
-     "to": 164
+     "to": 164,
+     "ex": [
+      162,
+      162
+     ],
+     "th": [
+      163,
+      163
+     ],
+     "qt": "Discuss the positive impact of ethical sourcing on a business such as GoPro. Discuss the positive impact of ethical sourcing on a business such as GoPro."
     },
     {
      "q": 50,
@@ -6200,7 +7273,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2022",
      "from": 165,
-     "to": 168
+     "to": 168,
+     "ex": [
+      165,
+      165
+     ],
+     "th": [
+      166,
+      166
+     ],
+     "qt": "Evaluate the extent to which Nike's distribution strategy is likely to contribute to its future success."
     },
     {
      "q": 51,
@@ -6210,7 +7292,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2025",
      "from": 169,
-     "to": 172
+     "to": 172,
+     "ex": [
+      169,
+      169
+     ],
+     "th": [
+      170,
+      170
+     ],
+     "qt": "Evaluate the extent to which 'Product' is the most important element of the marketing mix for Dyson."
     },
     {
      "q": 52,
@@ -6220,7 +7311,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2023",
      "from": 173,
-     "to": 175
+     "to": 175,
+     "ex": [
+      173,
+      173
+     ],
+     "th": [
+      174,
+      174
+     ],
+     "qt": "Explain one pricing strategy that Mr Cory's Cookies may have used when the business started."
     },
     {
      "q": 53,
@@ -6230,7 +7330,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2019",
      "from": 176,
-     "to": 178
+     "to": 178,
+     "ex": [
+      176,
+      176
+     ],
+     "th": [
+      177,
+      177
+     ],
+     "qt": "Explain one reason why product may be considered the most important element of the marketing mix for Emirates."
     },
     {
      "q": 54,
@@ -6240,9 +7349,19 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 179,
-     "to": 181
+     "to": 181,
+     "ex": [
+      179,
+      179
+     ],
+     "th": [
+      180,
+      180
+     ],
+     "qt": "Analyse two different pricing strategies that Nintendo might use to compete in the games console industry."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u1ppl",
@@ -6263,7 +7382,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2020",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two advantages for Lehman's of providing benefits to its employees."
     },
     {
      "q": 2,
@@ -6273,7 +7401,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 7,
-     "to": 10
+     "to": 10,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      9
+     ],
+     "qt": "Analyse two advantages to Nando's of treating its employees as an asset rather than a cost."
     },
     {
      "q": 3,
@@ -6283,7 +7420,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2022",
      "from": 11,
-     "to": 13
+     "to": 13,
+     "ex": [
+      11,
+      11
+     ],
+     "th": [
+      12,
+      12
+     ],
+     "qt": "Analyse two benefits that Birkenstock may gain from consultation with employees before making business decisions."
     },
     {
      "q": 4,
@@ -6293,7 +7439,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 14,
-     "to": 16
+     "to": 16,
+     "ex": [
+      14,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "Assess the advantages of a paternalistic style of leadership for a business such as the Alibaba Group."
     },
     {
      "q": 5,
@@ -6303,7 +7458,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 17,
-     "to": 19
+     "to": 19,
+     "ex": [
+      17,
+      17
+     ],
+     "th": [
+      18,
+      18
+     ],
+     "qt": "Assess the benefits of a matrix organisational structure for a business such as Nintendo."
     },
     {
      "q": 6,
@@ -6313,7 +7477,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 20,
-     "to": 23
+     "to": 23,
+     "ex": [
+      20,
+      20
+     ],
+     "th": [
+      21,
+      22
+     ],
+     "qt": "Assess the benefits to a business, such as Vietjet Air, of offering performance-related pay to its employees."
     },
     {
      "q": 7,
@@ -6323,7 +7496,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2020",
      "from": 24,
-     "to": 26
+     "to": 26,
+     "ex": [
+      24,
+      24
+     ],
+     "th": [
+      25,
+      25
+     ],
+     "qt": "Assess the extent to which a centralised organisational structure may benefit Skechers."
     },
     {
      "q": 8,
@@ -6333,7 +7515,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 27,
-     "to": 30
+     "to": 30,
+     "ex": [
+      27,
+      27
+     ],
+     "th": [
+      28,
+      29
+     ],
+     "qt": "Assess the impact on Deutsche Bank of the changes made to its organisational structure."
     },
     {
      "q": 9,
@@ -6343,7 +7534,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 31,
-     "to": 33
+     "to": 33,
+     "ex": [
+      31,
+      31
+     ],
+     "th": [
+      32,
+      32
+     ],
+     "qt": "PNP is considering paying Dabbawallas on a piecework basis. Assess the likely effects on PNP of changing to a piecework payment method."
     },
     {
      "q": 10,
@@ -6353,7 +7553,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 34,
-     "to": 36
+     "to": 36,
+     "ex": [
+      34,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "Assess whether profit share payment is likely to improve employee performance at JLP."
     },
     {
      "q": 11,
@@ -6363,7 +7572,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Assess whether the use of flexible working by Mumzworld is likely to increase employee performance."
     },
     {
      "q": 12,
@@ -6373,7 +7591,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 40,
-     "to": 43
+     "to": 43,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      42
+     ],
+     "qt": "In 2022 Mars Wrigley made 280 employees redundant. The average yearly salary for each of these employees was $60 000. Using this data, calculate the total cost of all the redundancy payments made by Mars Wrigley to its 280 employees."
     },
     {
      "q": 13,
@@ -6383,7 +7610,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2025",
      "from": 44,
-     "to": 46
+     "to": 46,
+     "ex": [
+      44,
+      44
+     ],
+     "th": [
+      45,
+      45
+     ],
+     "qt": "Define the term 'empowerment'. (Extract E, line 10)"
     },
     {
      "q": 14,
@@ -6393,7 +7629,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2025",
      "from": 47,
-     "to": 49
+     "to": 49,
+     "ex": [
+      47,
+      47
+     ],
+     "th": [
+      48,
+      48
+     ],
+     "qt": "Discuss the advantages for JLP of using collective bargaining when negotiating with its partners (employees)."
     },
     {
      "q": 15,
@@ -6403,7 +7648,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2024",
      "from": 50,
-     "to": 53
+     "to": 53,
+     "ex": [
+      50,
+      50
+     ],
+     "th": [
+      51,
+      52
+     ],
+     "qt": "The Coffee House aims to provide its employees with an enjoyable workplace. Discuss how using job rotation might help The Coffee House to achieve this aim."
     },
     {
      "q": 16,
@@ -6413,7 +7667,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2019",
      "from": 54,
-     "to": 56
+     "to": 56,
+     "ex": [
+      54,
+      54
+     ],
+     "th": [
+      55,
+      55
+     ],
+     "qt": "Discuss the benefits for Coca-Cola of providing its workers with financial incentives."
     },
     {
      "q": 17,
@@ -6423,7 +7686,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2021",
      "from": 57,
-     "to": 59
+     "to": 59,
+     "ex": [
+      57,
+      57
+     ],
+     "th": [
+      58,
+      58
+     ],
+     "qt": "Discuss the benefits, for a business such as Kapgel, of using part-time and temporary employees."
     },
     {
      "q": 18,
@@ -6433,7 +7705,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2021",
      "from": 60,
-     "to": 63
+     "to": 63,
+     "ex": [
+      60,
+      60
+     ],
+     "th": [
+      61,
+      62
+     ],
+     "qt": "Discuss the benefits to a business such as Ferrero of motivating its employees."
     },
     {
      "q": 19,
@@ -6443,7 +7724,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2026",
      "from": 64,
-     "to": 66
+     "to": 66,
+     "ex": [
+      64,
+      64
+     ],
+     "th": [
+      65,
+      65
+     ],
+     "qt": "The senior managers at Nurus use a laissez-faire style of leadership in its offices and design studios. Discuss the benefits to Nurus of using this style of leadership."
     },
     {
      "q": 20,
@@ -6453,7 +7743,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2024",
      "from": 67,
-     "to": 69
+     "to": 69,
+     "ex": [
+      67,
+      67
+     ],
+     "th": [
+      68,
+      68
+     ],
+     "qt": "Market Kurly uses many part-time employees in its business. Discuss the likely impact on a business such as Market Kurly of using part-time employees in its business."
     },
     {
      "q": 21,
@@ -6463,7 +7762,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2023",
      "from": 70,
-     "to": 73
+     "to": 73,
+     "ex": [
+      70,
+      70
+     ],
+     "th": [
+      71,
+      71
+     ],
+     "qt": "Evaluate whether on-the-job training is likely to be the most effective type of training used by Walt Disney."
     },
     {
      "q": 22,
@@ -6473,7 +7781,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2022",
      "from": 74,
-     "to": 77
+     "to": 77,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Evaluate the extent to which a centralised organisational structure may benefit Hilton Hotels when expanding in the Asia Pacific region."
     },
     {
      "q": 23,
@@ -6483,7 +7800,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 78,
-     "to": 80
+     "to": 80,
+     "ex": [
+      78,
+      78
+     ],
+     "th": [
+      79,
+      79
+     ],
+     "qt": "3. Richard Branson is well known for his democratic leadership style."
     },
     {
      "q": 24,
@@ -6493,7 +7819,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2020",
      "from": 81,
-     "to": 85
+     "to": 85,
+     "ex": [
+      81,
+      81
+     ],
+     "th": [
+      82,
+      83
+     ],
+     "qt": "Nestlé provides a flexible working environment. Evaluate the extent to which a flexible workforce may benefit Nestlé."
     },
     {
      "q": 25,
@@ -6503,7 +7838,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2024",
      "from": 86,
-     "to": 89
+     "to": 89,
+     "ex": [
+      86,
+      86
+     ],
+     "th": [
+      87,
+      87
+     ],
+     "qt": "Elon Musk has been described as an autocratic leader. Evaluate the extent to which an autocratic leadership style will benefit the businesses owned or managed by Elon Musk."
     },
     {
      "q": 26,
@@ -6513,7 +7857,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 90,
-     "to": 93
+     "to": 93,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Evaluate the extent to which the recruitment and training methods used by Japanese businesses may help them compete in the global artificial intelligence (AI) industry."
     },
     {
      "q": 27,
@@ -6523,7 +7876,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 94,
-     "to": 98
+     "to": 98,
+     "ex": [
+      94,
+      94
+     ],
+     "th": [
+      95,
+      96
+     ],
+     "qt": "Shangri-La Hotels provide both on-the-job and off-the-job training for employees. Evaluate which type of training may be the most effective for Shangri-La Hotels."
     },
     {
      "q": 28,
@@ -6533,7 +7895,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 99,
-     "to": 102
+     "to": 102,
+     "ex": [
+      99,
+      99
+     ],
+     "th": [
+      100,
+      101
+     ],
+     "qt": "The average yearly salary of the 18,000 Deutsche Bank employees who were made redundant was $80 000. Those made redundant were given three months' pay plus a bonus of $8 000 per employee. Using the above data, calculate the total amount of redundancy payments"
     },
     {
      "q": 29,
@@ -6543,7 +7914,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2019",
      "from": 103,
-     "to": 106
+     "to": 106,
+     "ex": [
+      103,
+      103
+     ],
+     "th": [
+      104,
+      104
+     ],
+     "qt": "Evaluate whether the change in the organisational structure at Tata Motors is likely to lead to an increase in its efficiency."
     },
     {
      "q": 30,
@@ -6553,9 +7933,19 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 107,
-     "to": 110
+     "to": 110,
+     "ex": [
+      107,
+      107
+     ],
+     "th": [
+      108,
+      109
+     ],
+     "qt": "Analyse two possible benefits for Deutsche Bank of using collective bargaining to negotiate redundancy payments with its employees."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u1ent",
@@ -6576,7 +7966,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two entrepreneurial characteristics shown by Sophie Kim that may have helped her business to succeed."
     },
     {
      "q": 2,
@@ -6586,7 +7985,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 7,
-     "to": 10
+     "to": 10,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      9
+     ],
+     "qt": "Analyse two entrepreneurial motives Nguyen Thi Phuong Thao may have had when starting Vietjet Air."
     },
     {
      "q": 3,
@@ -6596,7 +8004,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 11,
-     "to": 13
+     "to": 13,
+     "ex": [
+      11,
+      11
+     ],
+     "th": [
+      12,
+      12
+     ],
+     "qt": "Analyse two possible non-financial entrepreneurial motives that may have encouraged Mona Ataya to start her business."
     },
     {
      "q": 4,
@@ -6606,7 +8023,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 14,
-     "to": 17
+     "to": 17,
+     "ex": [
+      14,
+      14
+     ],
+     "th": [
+      15,
+      16
+     ],
+     "qt": "Analyse twobenefits for Aldi of having employee welfare as one of its main business objectives."
     },
     {
      "q": 5,
@@ -6616,7 +8042,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 18,
-     "to": 20
+     "to": 20,
+     "ex": [
+      18,
+      18
+     ],
+     "th": [
+      19,
+      19
+     ],
+     "qt": "Analyse two entrepreneurial characteristics shown by Vaibhav Anant that may have helped Bambrew to succeed."
     },
     {
      "q": 6,
@@ -6626,7 +8061,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2020",
      "from": 21,
-     "to": 24
+     "to": 24,
+     "ex": [
+      21,
+      21
+     ],
+     "th": [
+      22,
+      23
+     ],
+     "qt": "Analyse two entrepreneurial characteristics that Rossi Mitova has that may have contributed to her success."
     },
     {
      "q": 7,
@@ -6636,7 +8080,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 25,
-     "to": 27
+     "to": 27,
+     "ex": [
+      25,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "Analyse two possible opportunity costs Tilak Mehta may have experienced when starting his business."
     },
     {
      "q": 8,
@@ -6646,7 +8099,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2020",
      "from": 28,
-     "to": 31
+     "to": 31,
+     "ex": [
+      28,
+      28
+     ],
+     "th": [
+      29,
+      30
+     ],
+     "qt": "The farmers using the Farmhopping online service to sell produce must share the same social objectives as Farmhopping. Assess if there is a trade-off between social objectives and profit for these farmers."
     },
     {
      "q": 9,
@@ -6656,7 +8118,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 32,
-     "to": 34
+     "to": 34,
+     "ex": [
+      32,
+      32
+     ],
+     "th": [
+      33,
+      33
+     ],
+     "qt": "Assess if there is likely to be a trade-off between an ethical stance and profit for Bambrew."
     },
     {
      "q": 10,
@@ -6666,7 +8137,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 35,
-     "to": 37
+     "to": 37,
+     "ex": [
+      35,
+      35
+     ],
+     "th": [
+      36,
+      36
+     ],
+     "qt": "Assess the possible risks to an entrepreneur of starting a business to rent out electric scooters in"
     },
     {
      "q": 11,
@@ -6676,7 +8156,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 38,
-     "to": 41
+     "to": 41,
+     "ex": [
+      38,
+      38
+     ],
+     "th": [
+      39,
+      40
+     ],
+     "qt": "Assess the importance for Realme of increasing its market share in the smartphone market."
     },
     {
      "q": 12,
@@ -6686,7 +8175,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2026",
      "from": 42,
-     "to": 44
+     "to": 44,
+     "ex": [
+      42,
+      42
+     ],
+     "th": [
+      43,
+      43
+     ],
+     "qt": "Define the term ‘business objective’. (Extract D, lines 9-10)"
     },
     {
      "q": 13,
@@ -6696,7 +8194,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2024",
      "from": 45,
-     "to": 48
+     "to": 48,
+     "ex": [
+      45,
+      45
+     ],
+     "th": [
+      46,
+      47
+     ],
+     "qt": "Define the term 'customer satisfaction'. (Extract A, line 9)"
     },
     {
      "q": 14,
@@ -6706,7 +8213,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2023",
      "from": 49,
-     "to": 51
+     "to": 51,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Define the term 'entrepreneur'. (Extract E, line 2)"
     },
     {
      "q": 15,
@@ -6716,7 +8232,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2024",
      "from": 52,
-     "to": 55
+     "to": 55,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      54
+     ],
+     "qt": "Define the term 'social objective'. (Extract B, line 5)"
     },
     {
      "q": 16,
@@ -6726,7 +8251,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2019",
      "from": 56,
-     "to": 58
+     "to": 58,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      57
+     ],
+     "qt": "Discuss if profit maximisation is the main business objective of the Alibaba Group."
     },
     {
      "q": 17,
@@ -6736,7 +8270,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2021",
      "from": 59,
-     "to": 61
+     "to": 61,
+     "ex": [
+      59,
+      59
+     ],
+     "th": [
+      60,
+      60
+     ],
+     "qt": "Discuss if profit maximisation is the main business objective of the Alibaba Group."
     },
     {
      "q": 18,
@@ -6746,7 +8289,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2023",
      "from": 62,
-     "to": 64
+     "to": 64,
+     "ex": [
+      62,
+      62
+     ],
+     "th": [
+      63,
+      63
+     ],
+     "qt": "Discuss the barriers to entrepreneurship Sebastian may have faced when thinking of starting a business."
     },
     {
      "q": 19,
@@ -6756,7 +8308,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2025",
      "from": 65,
-     "to": 68
+     "to": 68,
+     "ex": [
+      65,
+      65
+     ],
+     "th": [
+      66,
+      67
+     ],
+     "qt": "Discuss the importance of increasing market share as an objective, to a business such as Mars Wrigley."
     },
     {
      "q": 20,
@@ -6766,7 +8327,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2024",
      "from": 69,
-     "to": 71
+     "to": 71,
+     "ex": [
+      69,
+      69
+     ],
+     "th": [
+      70,
+      70
+     ],
+     "qt": "PNP aims to achieve 20% market share of small parcel deliveries in the Mumbai area. Discuss the possible difficulties for PNP of expanding its business."
     },
     {
      "q": 21,
@@ -6776,7 +8346,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2021",
      "from": 72,
-     "to": 75
+     "to": 75,
+     "ex": [
+      72,
+      72
+     ],
+     "th": [
+      73,
+      73
+     ],
+     "qt": "Evaluate whether TOMS should focus on cost efficiency or social objectives to survive in the markets in which it operates."
     },
     {
      "q": 22,
@@ -6786,9 +8365,19 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2021",
      "from": 76,
-     "to": 78
+     "to": 78,
+     "ex": [
+      76,
+      76
+     ],
+     "th": [
+      77,
+      77
+     ],
+     "qt": "Explain one risk Jack Ma may have taken when setting up the Alibaba Group."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u2plan",
@@ -6809,7 +8398,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two possible advantages for Green Tortoise of having limited liability."
     },
     {
      "q": 2,
@@ -6819,7 +8417,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 7,
-     "to": 9
+     "to": 9,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      8
+     ],
+     "qt": "Analyse two possible advantages for Kajak Kanu Klub of producing a business plan."
     },
     {
      "q": 3,
@@ -6829,7 +8436,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 10,
-     "to": 12
+     "to": 12,
+     "ex": [
+      10,
+      10
+     ],
+     "th": [
+      11,
+      11
+     ],
+     "qt": "Analyse two possible advantages of being a sole trader for a business such as Sew Sew."
     },
     {
      "q": 4,
@@ -6839,7 +8455,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 13,
-     "to": 15
+     "to": 15,
+     "ex": [
+      13,
+      13
+     ],
+     "th": [
+      14,
+      14
+     ],
+     "qt": "Analyse two possible advantages for the Mundin family of using retained profit to open The Rex Cinema."
     },
     {
      "q": 5,
@@ -6849,7 +8474,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 16,
-     "to": 18
+     "to": 18,
+     "ex": [
+      16,
+      16
+     ],
+     "th": [
+      17,
+      17
+     ],
+     "qt": "Analyse two possible reasons why Wilko's suppliers offered trade credit to Wilko."
     },
     {
      "q": 6,
@@ -6859,7 +8493,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2020",
      "from": 19,
-     "to": 21
+     "to": 21,
+     "ex": [
+      19,
+      19
+     ],
+     "th": [
+      20,
+      20
+     ],
+     "qt": "Analyse two reasons why Soul Boul could be described as a lifestyle business."
     },
     {
      "q": 7,
@@ -6869,7 +8512,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 22,
-     "to": 24
+     "to": 24,
+     "ex": [
+      22,
+      22
+     ],
+     "th": [
+      23,
+      23
+     ],
+     "qt": "Analyse two reasons why the MV Pride could be described as a lifestyle business."
     },
     {
      "q": 8,
@@ -6879,7 +8531,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2022",
      "from": 25,
-     "to": 27
+     "to": 27,
+     "ex": [
+      25,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "Analyse two sections that might be included in a business plan prepared by Dapaah Chocolates."
     },
     {
      "q": 9,
@@ -6889,7 +8550,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 28,
-     "to": 30
+     "to": 30,
+     "ex": [
+      28,
+      28
+     ],
+     "th": [
+      29,
+      29
+     ],
+     "qt": "Assess whether financial forecasts are the most important part of a business plan for a business such as Sew Sew."
     },
     {
      "q": 10,
@@ -6899,7 +8569,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 31,
-     "to": 33
+     "to": 33,
+     "ex": [
+      31,
+      31
+     ],
+     "th": [
+      32,
+      32
+     ],
+     "qt": "Assess the benefits for The Range of operating an online business."
     },
     {
      "q": 11,
@@ -6909,7 +8588,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 34,
-     "to": 36
+     "to": 36,
+     "ex": [
+      34,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "Assess the benefits to CoLearn of using venture capital as a source of finance."
     },
     {
      "q": 12,
@@ -6919,7 +8607,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Assess the benefits to Etsyof being an online business."
     },
     {
      "q": 13,
@@ -6929,7 +8626,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2024",
      "from": 40,
-     "to": 42
+     "to": 42,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "In August 2022, the MV Pride needed some repairs to ensure it could continue to run trips between the two islands. Assess the benefits to Mario of using an overdraft as a method of finance for the repairs needed on the MV Pride."
     },
     {
      "q": 14,
@@ -6939,7 +8645,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 43,
-     "to": 45
+     "to": 45,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "Assess the possible benefits to ASV of becoming a private limited company (Ltd)."
     },
     {
      "q": 15,
@@ -6949,7 +8664,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 46,
-     "to": 48
+     "to": 48,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "Assess whether Jennifer's mother is a suitable source of finance for her business."
     },
     {
      "q": 16,
@@ -6959,7 +8683,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 49,
-     "to": 51
+     "to": 51,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Symington's is a private limited company that cannot sell shares on the stock market. Assess the extent to which share capital is likely to be the most appropriate method of finance for growth of a private limited company, such as Symington's."
     },
     {
      "q": 17,
@@ -6969,7 +8702,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2020",
      "from": 52,
-     "to": 54
+     "to": 54,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      53
+     ],
+     "qt": "Tharindu is considering using a loan to buy a car for his business. Assess whether this method of finance is the most suitable for Tharindu."
     },
     {
      "q": 18,
@@ -6979,7 +8721,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 55,
-     "to": 57
+     "to": 57,
+     "ex": [
+      55,
+      55
+     ],
+     "th": [
+      56,
+      56
+     ],
+     "qt": "Using the data in Extract C, calculate the number of students using CoLearn who improved their grades in 2021. You are advised to show your working."
     },
     {
      "q": 19,
@@ -6989,7 +8740,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2021",
      "from": 58,
-     "to": 60
+     "to": 60,
+     "ex": [
+      58,
+      58
+     ],
+     "th": [
+      59,
+      59
+     ],
+     "qt": "Define the term 'bank loan'. (Extract C, line 3)"
     },
     {
      "q": 20,
@@ -6999,7 +8759,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2023",
      "from": 61,
-     "to": 63
+     "to": 63,
+     "ex": [
+      61,
+      61
+     ],
+     "th": [
+      62,
+      62
+     ],
+     "qt": "Define the term 'brand'. (Extract D, line 4)"
     },
     {
      "q": 21,
@@ -7009,7 +8778,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2020",
      "from": 64,
-     "to": 67
+     "to": 67,
+     "ex": [
+      64,
+      64
+     ],
+     "th": [
+      65,
+      66
+     ],
+     "qt": "Define the term 'business plan'. (Extract B, line 19)"
     },
     {
      "q": 22,
@@ -7019,7 +8797,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2021",
      "from": 68,
-     "to": 70
+     "to": 70,
+     "ex": [
+      68,
+      68
+     ],
+     "th": [
+      69,
+      69
+     ],
+     "qt": "Define the term 'partnership'. (Extract A, line 1)"
     },
     {
      "q": 23,
@@ -7029,7 +8816,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2024",
      "from": 71,
-     "to": 73
+     "to": 73,
+     "ex": [
+      71,
+      71
+     ],
+     "th": [
+      72,
+      72
+     ],
+     "qt": "Define the term 'partnership'. (Extract B, line 4)"
     },
     {
      "q": 24,
@@ -7039,7 +8835,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2023",
      "from": 74,
-     "to": 76
+     "to": 76,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Define the term 'personal savings'. (Extract A, line 4)"
     },
     {
      "q": 25,
@@ -7049,7 +8854,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2025",
      "from": 77,
-     "to": 79
+     "to": 79,
+     "ex": [
+      77,
+      77
+     ],
+     "th": [
+      78,
+      78
+     ],
+     "qt": "Define the term ‘private limited company (Ltd)’. (Extract C, line 5)"
     },
     {
      "q": 26,
@@ -7059,7 +8873,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2023",
      "from": 80,
-     "to": 82
+     "to": 82,
+     "ex": [
+      80,
+      80
+     ],
+     "th": [
+      81,
+      81
+     ],
+     "qt": "Define the term 'survey'. (Extract C, line 11)"
     },
     {
      "q": 27,
@@ -7069,7 +8892,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2022",
      "from": 83,
-     "to": 86
+     "to": 86,
+     "ex": [
+      83,
+      83
+     ],
+     "th": [
+      84,
+      85
+     ],
+     "qt": "Define the term 'social enterprise'. (Extract C, line 2)"
     },
     {
      "q": 28,
@@ -7079,7 +8911,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2024",
      "from": 87,
-     "to": 89
+     "to": 89,
+     "ex": [
+      87,
+      87
+     ],
+     "th": [
+      88,
+      88
+     ],
+     "qt": "Instead of purchasing the building in which The Rex Cinema is located, the Mundin family lease it. Discuss the advantages to the Mundin family of leasing the building."
     },
     {
      "q": 29,
@@ -7089,7 +8930,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2023",
      "from": 90,
-     "to": 92
+     "to": 92,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Discuss the benefits for Grupo Tamazula of being a public limited company (plc)."
     },
     {
      "q": 30,
@@ -7099,7 +8949,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2025",
      "from": 93,
-     "to": 95
+     "to": 95,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      94
+     ],
+     "qt": "Discuss the benefits for Jennifer of being an Adventure Babies' franchisee."
     },
     {
      "q": 31,
@@ -7109,7 +8968,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2022",
      "from": 96,
-     "to": 99
+     "to": 99,
+     "ex": [
+      96,
+      96
+     ],
+     "th": [
+      97,
+      98
+     ],
+     "qt": "Darwin Film Society (DFS) is considering applying for a grant to further increase its work in supporting charitable organisations. Discuss whether a grant would be a suitable method of finance for DFS."
     },
     {
      "q": 32,
@@ -7119,7 +8987,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2021",
      "from": 100,
-     "to": 103
+     "to": 103,
+     "ex": [
+      100,
+      100
+     ],
+     "th": [
+      101,
+      102
+     ],
+     "qt": "Discuss whether share capital is likely to be a suitable method of finance for a business such as Hostelworld when planning its growth strategy."
     },
     {
      "q": 33,
@@ -7129,7 +9006,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2020",
      "from": 104,
-     "to": 106
+     "to": 106,
+     "ex": [
+      104,
+      104
+     ],
+     "th": [
+      105,
+      105
+     ],
+     "qt": "Stacey and Alexandra used their personal savings to set up Soul Boul. Discuss whether the use of personal savings is a suitable source of finance for a business such as Soul Boul."
     },
     {
      "q": 34,
@@ -7139,7 +9025,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2019",
      "from": 107,
-     "to": 110
+     "to": 110,
+     "ex": [
+      107,
+      107
+     ],
+     "th": [
+      108,
+      108
+     ],
+     "qt": "Evaluate whether a bank loan or peer-to-peer funding would be the more suitable source of finance for Royal Oven's expansion plans."
     },
     {
      "q": 35,
@@ -7149,7 +9044,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2022",
      "from": 111,
-     "to": 114
+     "to": 114,
+     "ex": [
+      111,
+      111
+     ],
+     "th": [
+      112,
+      112
+     ],
+     "qt": "Evaluate whether a bank loan or peer-to-peer funding would be the more suitable source of finance for Royal Oven's expansion plans."
     },
     {
      "q": 36,
@@ -7159,7 +9063,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2020",
      "from": 115,
-     "to": 118
+     "to": 118,
+     "ex": [
+      115,
+      115
+     ],
+     "th": [
+      116,
+      116
+     ],
+     "qt": "Evaluate whether Solutions Accountancy should float its business on the stock market."
     },
     {
      "q": 37,
@@ -7169,9 +9082,19 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2026",
      "from": 119,
-     "to": 122
+     "to": 122,
+     "ex": [
+      119,
+      119
+     ],
+     "th": [
+      120,
+      120
+     ],
+     "qt": "Bulungula Lodge is seeking financial assistance to raise $70 000 for the purchase of an electric-powered, allterrain vehicle. Evaluate whether the use of business angels or crowd funding is the more suitable source of finance for Bulungula Lodge."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u2fp",
@@ -7192,7 +9115,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two economic variables that could lead to a reduction in the sales forecasts of an Adventure Babies' franchisee, such as Jennifer."
     },
     {
      "q": 2,
@@ -7202,7 +9134,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 7,
-     "to": 9
+     "to": 9,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      8
+     ],
+     "qt": "Analyse two limitations of using a cash-flow forecast for a business such as Pancong Maleleh."
     },
     {
      "q": 3,
@@ -7212,7 +9153,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 10,
-     "to": 12
+     "to": 12,
+     "ex": [
+      10,
+      10
+     ],
+     "th": [
+      11,
+      11
+     ],
+     "qt": "Anika and Hans prepared a sales forecast for Cruise & Go. Analyse two possible factors that may affect this sales forecast."
     },
     {
      "q": 4,
@@ -7222,7 +9172,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 13,
-     "to": 16
+     "to": 16,
+     "ex": [
+      13,
+      13
+     ],
+     "th": [
+      14,
+      15
+     ],
+     "qt": "Using the data in Extract D, analyse two possible problems for Darwin Film Society (DFS) from its cash flow forecast from April–July 2021."
     },
     {
      "q": 5,
@@ -7232,7 +9191,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 17,
-     "to": 19
+     "to": 19,
+     "ex": [
+      17,
+      17
+     ],
+     "th": [
+      18,
+      18
+     ],
+     "qt": "Analyse two reasons why BHC's actual sales may be higher than the sales forecasts."
     },
     {
      "q": 6,
@@ -7242,7 +9210,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 20,
-     "to": 22
+     "to": 22,
+     "ex": [
+      20,
+      20
+     ],
+     "th": [
+      21,
+      21
+     ],
+     "qt": "Analyse two reasons why sales forecasting may be difficult for Kwik Fit."
     },
     {
      "q": 7,
@@ -7252,7 +9229,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2019",
      "from": 23,
-     "to": 25
+     "to": 25,
+     "ex": [
+      23,
+      23
+     ],
+     "th": [
+      24,
+      24
+     ],
+     "qt": "Zamtel conducted sales forecasts before making the decision to invest in its mobile phone network. Analyse two reasons why Zamtel conducted sales forecasts."
     },
     {
      "q": 8,
@@ -7262,7 +9248,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 26,
-     "to": 28
+     "to": 28,
+     "ex": [
+      26,
+      26
+     ],
+     "th": [
+      27,
+      27
+     ],
+     "qt": "Assess Green Tortoise's decision not to increase the price charged for tours following the decrease in capacity."
     },
     {
      "q": 9,
@@ -7272,7 +9267,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 29,
-     "to": 31
+     "to": 31,
+     "ex": [
+      29,
+      29
+     ],
+     "th": [
+      30,
+      30
+     ],
+     "qt": "Assess the extent to which a cash-flow forecast will ensure the success of Jetty Service Centre."
     },
     {
      "q": 10,
@@ -7282,7 +9286,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 32,
-     "to": 35
+     "to": 35,
+     "ex": [
+      32,
+      32
+     ],
+     "th": [
+      33,
+      34
+     ],
+     "qt": "Using the data in Extracts A and B, assess whether raising the price of a bus ticket by €1 is likely to be the best way for Arditi Tours to increase sales revenue."
     },
     {
      "q": 11,
@@ -7292,7 +9305,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2022",
      "from": 36,
-     "to": 38
+     "to": 38,
+     "ex": [
+      36,
+      36
+     ],
+     "th": [
+      37,
+      37
+     ],
+     "qt": "The estimated price elasticity of demand (PED) for the cheapest CCTV system that ASV installs is –0.38. Using the data in Extract A, calculate to two decimal places, the estimated percentage change in demand for this CCTV system if there is an increase in pric"
     },
     {
      "q": 12,
@@ -7302,7 +9324,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 39,
-     "to": 42
+     "to": 42,
+     "ex": [
+      39,
+      39
+     ],
+     "th": [
+      40,
+      41
+     ],
+     "qt": "Using the data in Extract D, calculate, to two decimal places, fixed costs for Darwin Film Society (DFS) as a percentage of total cash outflow for May 2021. You are advised to show your working."
     },
     {
      "q": 13,
@@ -7312,7 +9343,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2019",
      "from": 43,
-     "to": 45
+     "to": 45,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "Using the data in Extract C, calculate the monthly sales revenue of the Lava Z91 smartphone. You are advised to show your working."
     },
     {
      "q": 14,
@@ -7322,7 +9362,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 46,
-     "to": 48
+     "to": 48,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "In 2021 the average capacity utilisation for each film shown at The Rex Cinema was 39%. Using the data in Extract A, calculate the average sales revenue per film shown at The Rex Cinema in 2021. You are advised to show your working."
     },
     {
      "q": 15,
@@ -7332,7 +9381,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2020",
      "from": 49,
-     "to": 52
+     "to": 52,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      51
+     ],
+     "qt": "Using the data in Extract A, calculate the average total cost of an item of clothing made by Lotus Garments Co. You are advised to show your working."
     },
     {
      "q": 16,
@@ -7342,7 +9400,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 53,
-     "to": 55
+     "to": 55,
+     "ex": [
+      53,
+      53
+     ],
+     "th": [
+      54,
+      54
+     ],
+     "qt": "One of the most popular tours offered by Green Tortoise is the 'Pacific Trek', priced at $999 per passenger. Using the data above, calculate the decrease in revenue earned from a Pacific Trek tour, following Green Tortoise's decision to reduce the maximum numb"
     },
     {
      "q": 17,
@@ -7352,7 +9419,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 56,
-     "to": 58
+     "to": 58,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      57
+     ],
+     "qt": "In September 2023, Adventure Babies' franchisee, Jennifer, had a total of 198 children in her classes. Using the data in Extract B, calculate the margin of safety for Jennifer in September 2023. You are advised to show your working."
     },
     {
      "q": 18,
@@ -7362,7 +9438,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 59,
-     "to": 61
+     "to": 61,
+     "ex": [
+      59,
+      59
+     ],
+     "th": [
+      60,
+      60
+     ],
+     "qt": "Using the data in Extract C, calculate the monthly sales volume for Sew Sew. You are advised to show your working."
     },
     {
      "q": 19,
@@ -7372,7 +9457,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 62,
-     "to": 64
+     "to": 64,
+     "ex": [
+      62,
+      62
+     ],
+     "th": [
+      63,
+      63
+     ],
+     "qt": "Using the data in Extract A, calculate the percentage change in revenue per trip, following Mario's decision to use social media to promote the scheduled services of the MV Pride. You are advised to show your working."
     },
     {
      "q": 20,
@@ -7382,7 +9476,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 65,
-     "to": 67
+     "to": 67,
+     "ex": [
+      65,
+      65
+     ],
+     "th": [
+      66,
+      66
+     ],
+     "qt": "Using the data in Extract B, calculate, to two decimal places, the percentage change in the rate of UK unemployment from January 2015 to January 2020. You are advised to show your working."
     },
     {
      "q": 21,
@@ -7392,7 +9495,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 68,
-     "to": 70
+     "to": 70,
+     "ex": [
+      68,
+      68
+     ],
+     "th": [
+      69,
+      69
+     ],
+     "qt": "In March 2023, Viatour sold 175 bookings for the Belmont Estate tour."
     },
     {
      "q": 22,
@@ -7402,7 +9514,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2022",
      "from": 71,
-     "to": 73
+     "to": 73,
+     "ex": [
+      71,
+      71
+     ],
+     "th": [
+      72,
+      72
+     ],
+     "qt": "Dapaah Chocolates needs to sell 160 bars of chocolate a month in the UK to break even. The total fixed costs are £680 a month. Using the data in Extract B, calculate the total variable costs per month. You are advised to show your working."
     },
     {
      "q": 23,
@@ -7412,7 +9533,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 74,
-     "to": 76
+     "to": 76,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Ovan used a simple monthly cash-flow forecast when he opened Pancong Maleleh. In December 2023, total cash inflows were predicted to be exactly half that of November 2023. Using the data above and the table below, construct a simple cash-flow forecast for Panc"
     },
     {
      "q": 24,
@@ -7422,7 +9552,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2020",
      "from": 77,
-     "to": 79
+     "to": 79,
+     "ex": [
+      77,
+      77
+     ],
+     "th": [
+      78,
+      78
+     ],
+     "qt": "Define the term 'break-even'. (Extract C, line 16)"
     },
     {
      "q": 25,
@@ -7432,7 +9571,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2022",
      "from": 80,
-     "to": 82
+     "to": 82,
+     "ex": [
+      80,
+      80
+     ],
+     "th": [
+      81,
+      81
+     ],
+     "qt": "Define the term 'budget'. (Extract C, line 5)"
     },
     {
      "q": 26,
@@ -7442,7 +9590,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2024",
      "from": 83,
-     "to": 85
+     "to": 85,
+     "ex": [
+      83,
+      83
+     ],
+     "th": [
+      84,
+      84
+     ],
+     "qt": "Define the term 'complementary goods'. (Extract C, line 8)"
     },
     {
      "q": 27,
@@ -7452,7 +9609,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2024",
      "from": 86,
-     "to": 89
+     "to": 89,
+     "ex": [
+      86,
+      86
+     ],
+     "th": [
+      87,
+      88
+     ],
+     "qt": "Define the term 'economic variables'. (Extract B, line 11)"
     },
     {
      "q": 28,
@@ -7462,7 +9628,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2022",
      "from": 90,
-     "to": 92
+     "to": 92,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Define the term 'revenue'. (Extract B)"
     },
     {
      "q": 29,
@@ -7472,7 +9647,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2022",
      "from": 93,
-     "to": 95
+     "to": 95,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      94
+     ],
+     "qt": "Define the term 'supply'. (Extract B, line 8)"
     },
     {
      "q": 30,
@@ -7482,7 +9666,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2025",
      "from": 96,
-     "to": 98
+     "to": 98,
+     "ex": [
+      96,
+      96
+     ],
+     "th": [
+      97,
+      97
+     ],
+     "qt": "Define the term 'total costs'. (Extract B, line 8)"
     },
     {
      "q": 31,
@@ -7492,7 +9685,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2024",
      "from": 99,
-     "to": 101
+     "to": 101,
+     "ex": [
+      99,
+      99
+     ],
+     "th": [
+      100,
+      100
+     ],
+     "qt": "Define the term 'unique selling point (USP)'. (Extract A, line 3)"
     },
     {
      "q": 32,
@@ -7502,7 +9704,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2022",
      "from": 102,
-     "to": 104
+     "to": 104,
+     "ex": [
+      102,
+      102
+     ],
+     "th": [
+      103,
+      103
+     ],
+     "qt": "Define the term 'demand'. (Extract A, line 17)"
     },
     {
      "q": 33,
@@ -7512,7 +9723,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2019",
      "from": 105,
-     "to": 107
+     "to": 107,
+     "ex": [
+      105,
+      105
+     ],
+     "th": [
+      106,
+      106
+     ],
+     "qt": "Discuss how Lava could increase the sales volume of its Z91 smartphone in Zambia."
     },
     {
      "q": 34,
@@ -7522,7 +9742,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2021",
      "from": 108,
-     "to": 110
+     "to": 110,
+     "ex": [
+      108,
+      108
+     ],
+     "th": [
+      109,
+      109
+     ],
+     "qt": "Discuss how variance analysis could be helpful to Greggs when making future decisions."
     },
     {
      "q": 35,
@@ -7532,7 +9761,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2021",
      "from": 111,
-     "to": 113
+     "to": 113,
+     "ex": [
+      111,
+      111
+     ],
+     "th": [
+      112,
+      112
+     ],
+     "qt": "Discuss the possible effects that a change in the rate of unemployment may have on Symington's sales forecasts."
     },
     {
      "q": 36,
@@ -7542,7 +9780,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2020",
      "from": 114,
-     "to": 116
+     "to": 116,
+     "ex": [
+      114,
+      114
+     ],
+     "th": [
+      115,
+      115
+     ],
+     "qt": "Tharindu wants to use sales forecasting before making any decisions about his business. Discuss the extent to which the actions of competitors may affect Tharindu's sales forecasts."
     },
     {
      "q": 37,
@@ -7552,7 +9799,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 117,
-     "to": 119
+     "to": 119,
+     "ex": [
+      117,
+      117
+     ],
+     "th": [
+      118,
+      118
+     ],
+     "qt": "Using the data in Extracts A and B, discuss whether Arditi Tours should have been concerned about its margin of safety in April 2022."
     },
     {
      "q": 38,
@@ -7562,7 +9818,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2024",
      "from": 120,
-     "to": 122
+     "to": 122,
+     "ex": [
+      120,
+      120
+     ],
+     "th": [
+      121,
+      121
+     ],
+     "qt": "The cost of fuel needed to run the MV Pride can vary. A friend of Mario's suggested he uses budgeting. Discuss whether budgeting could be beneficial to Mario when running the MV Pride."
     },
     {
      "q": 39,
@@ -7572,7 +9837,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2024",
      "from": 123,
-     "to": 125
+     "to": 125,
+     "ex": [
+      123,
+      123
+     ],
+     "th": [
+      124,
+      124
+     ],
+     "qt": "Discuss whether consumer trends make it difficult to accurately forecast kayak rentals for Kajak Kanu Klub."
     },
     {
      "q": 40,
@@ -7582,7 +9856,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2022",
      "from": 126,
-     "to": 128
+     "to": 128,
+     "ex": [
+      126,
+      126
+     ],
+     "th": [
+      127,
+      127
+     ],
+     "qt": "Discuss whether Dapaah Chocolates is likely to find it difficult to accurately forecast sales."
     },
     {
      "q": 41,
@@ -7592,7 +9875,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 129,
-     "to": 133
+     "to": 133,
+     "ex": [
+      129,
+      129
+     ],
+     "th": [
+      130,
+      131
+     ],
+     "qt": "Evaluate whether a historical or zero based budget is more likely to help Kenya Airways return to being a profitable company."
     },
     {
      "q": 42,
@@ -7602,7 +9894,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 134,
-     "to": 136
+     "to": 136,
+     "ex": [
+      134,
+      134
+     ],
+     "th": [
+      135,
+      135
+     ],
+     "qt": "Using the data in Extract C, explain one way the change in the contribution of kayak rentals per hour will affect Kajak Kanu Klub's break-even point."
     },
     {
      "q": 43,
@@ -7612,7 +9913,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 137,
-     "to": 139
+     "to": 139,
+     "ex": [
+      137,
+      137
+     ],
+     "th": [
+      138,
+      138
+     ],
+     "qt": "Using the data in Extract A, explain one way the change in the contribution of a vegan roll may affect Greggs' break-even point."
     },
     {
      "q": 44,
@@ -7622,7 +9932,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 140,
-     "to": 142
+     "to": 142,
+     "ex": [
+      140,
+      140
+     ],
+     "th": [
+      141,
+      141
+     ],
+     "qt": "The variable cost of the pillar candle for Bee Hive Candles (BHC) has increased from $4.70 to $5.50. Using the data in Extract A, explain one way the change in the contribution of the pillar candle may affect BHC's break-even point."
     },
     {
      "q": 45,
@@ -7632,9 +9951,19 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2020",
      "from": 143,
-     "to": 146
+     "to": 146,
+     "ex": [
+      143,
+      143
+     ],
+     "th": [
+      144,
+      145
+     ],
+     "qt": "Damien and Benedict use cash-flow forecasts to help run George's Tavern. Analyse two benefits for a business, such as George's Tavern, of using cash-flow forecasts."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u2mf",
@@ -7655,7 +9984,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "The UK Government required many businesses to close their shops during the global health crisis. Some competitors of Golcar Fisheries did not survive this temporary closure. Analyse two possible reasons why this government legislation resulted in business fail"
     },
     {
      "q": 2,
@@ -7665,7 +10003,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2020",
      "from": 7,
-     "to": 10
+     "to": 10,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      9
+     ],
+     "qt": "Damien and Benedict want to make sure George's Tavern continues to be profitable. Assess how Damien and Benedict might improve profitability."
     },
     {
      "q": 3,
@@ -7675,7 +10022,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 11,
-     "to": 13
+     "to": 13,
+     "ex": [
+      11,
+      11
+     ],
+     "th": [
+      12,
+      12
+     ],
+     "qt": "Assess how Dapaah Chocolates could increase its profits."
     },
     {
      "q": 4,
@@ -7685,7 +10041,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 14,
-     "to": 16
+     "to": 16,
+     "ex": [
+      14,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "Assess how raising prices may affect the statement of comprehensive income for R B Rustico."
     },
     {
      "q": 5,
@@ -7695,7 +10060,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 17,
-     "to": 19
+     "to": 19,
+     "ex": [
+      17,
+      17
+     ],
+     "th": [
+      18,
+      18
+     ],
+     "qt": "Kwik Fit is considering increasing the price it charges for servicing cars. Using the data in Extract B, assess the extent to which gross profit might be affected if Kwik Fit increases its prices."
     },
     {
      "q": 6,
@@ -7705,7 +10079,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 20,
-     "to": 22
+     "to": 22,
+     "ex": [
+      20,
+      20
+     ],
+     "th": [
+      21,
+      21
+     ],
+     "qt": "Using the data in Extracts A and B, assess whether the causes of the previous cinema closure in"
     },
     {
      "q": 7,
@@ -7715,7 +10098,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 23,
-     "to": 25
+     "to": 25,
+     "ex": [
+      23,
+      23
+     ],
+     "th": [
+      24,
+      24
+     ],
+     "qt": "Before setting up Soul Boul with her co-founder, Stacey considered her experience of working at a hotel that failed. Assess whether the causes of the hotel failing as a business are likely to be avoided by Soul Boul."
     },
     {
      "q": 8,
@@ -7725,7 +10117,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2019",
      "from": 26,
-     "to": 28
+     "to": 28,
+     "ex": [
+      26,
+      26
+     ],
+     "th": [
+      27,
+      27
+     ],
+     "qt": "Following a review of the 2017 accounts, the financial manager of the jewellery business Gem Spinners India Ltd was worried about liquidity. Using the data in Extract B, assess whether the finance manager of Gem Spinners India Ltd was right to be worried."
     },
     {
      "q": 9,
@@ -7735,7 +10136,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 29,
-     "to": 31
+     "to": 31,
+     "ex": [
+      29,
+      29
+     ],
+     "th": [
+      30,
+      30
+     ],
+     "qt": "Anika and Hans intend to advertise their app on the internet. Assess whether the internet is likely to be the most effective advertising media to use for Cruise & Go to increase sales."
     },
     {
      "q": 10,
@@ -7745,7 +10155,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 32,
-     "to": 35
+     "to": 35,
+     "ex": [
+      32,
+      32
+     ],
+     "th": [
+      33,
+      34
+     ],
+     "qt": "Using the data in Extract C, calculate to two decimal places, the gross profit margin for KAL in the year ended 31 March 2022. You are advised to show your working."
     },
     {
      "q": 11,
@@ -7755,7 +10174,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 36,
-     "to": 38
+     "to": 38,
+     "ex": [
+      36,
+      36
+     ],
+     "th": [
+      37,
+      37
+     ],
+     "qt": "Using the data in Extract B, calculate the operating profit for Etsy in the third quarter of 2020. You are advised to show your working."
     },
     {
      "q": 12,
@@ -7765,7 +10193,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2020",
      "from": 39,
-     "to": 41
+     "to": 41,
+     "ex": [
+      39,
+      39
+     ],
+     "th": [
+      40,
+      40
+     ],
+     "qt": "Using the data in Extract C, calculate to two decimal places, the operating profit margin for Soul Boul in 2018. You are advised to show your working."
     },
     {
      "q": 13,
@@ -7775,7 +10212,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 42,
-     "to": 44
+     "to": 44,
+     "ex": [
+      42,
+      42
+     ],
+     "th": [
+      43,
+      43
+     ],
+     "qt": "Using the data in Extract B, calculate to two decimal places, the operating profit margin for Kwik Fit in 2024."
     },
     {
      "q": 14,
@@ -7785,7 +10231,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 45,
-     "to": 48
+     "to": 48,
+     "ex": [
+      45,
+      45
+     ],
+     "th": [
+      46,
+      47
+     ],
+     "qt": "Using the data in Extract C, calculate the profit for the year (net profit) for Hostelworld in 2018. You are advised to show your working."
     },
     {
      "q": 15,
@@ -7795,7 +10250,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 49,
-     "to": 51
+     "to": 51,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Using the data in Extract B, calculate to two decimal places, the profit for the year (net profit) margin for R B Rustico in 2019. You are advised to show your working."
     },
     {
      "q": 16,
@@ -7805,7 +10269,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 52,
-     "to": 54
+     "to": 54,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      53
+     ],
+     "qt": "Using the data in Extract C, calculate to 1 decimal place, Wilko's percentage decrease in gross profit from 2021 to 2022."
     },
     {
      "q": 17,
@@ -7815,7 +10288,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "June 2021",
      "from": 55,
-     "to": 58
+     "to": 58,
+     "ex": [
+      55,
+      55
+     ],
+     "th": [
+      56,
+      57
+     ],
+     "qt": "Define the term 'market conditions'. (Extract C, line 6)"
     },
     {
      "q": 18,
@@ -7825,7 +10307,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2020",
      "from": 59,
-     "to": 61
+     "to": 61,
+     "ex": [
+      59,
+      59
+     ],
+     "th": [
+      60,
+      60
+     ],
+     "qt": "Define the term 'profit'. (Extract A, line 12)"
     },
     {
      "q": 19,
@@ -7835,7 +10326,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2021",
      "from": 62,
-     "to": 64
+     "to": 64,
+     "ex": [
+      62,
+      62
+     ],
+     "th": [
+      63,
+      63
+     ],
+     "qt": "Define the term 'statement of comprehensive income'. (Extract A, line 17)"
     },
     {
      "q": 20,
@@ -7845,7 +10345,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2025",
      "from": 65,
-     "to": 67
+     "to": 67,
+     "ex": [
+      65,
+      65
+     ],
+     "th": [
+      66,
+      66
+     ],
+     "qt": "The owners of Belmont Estate are thinking of increasing the price of its chocolate bars. Discuss how increasing the price of Belmont Estate's products may increase its profit."
     },
     {
      "q": 21,
@@ -7855,7 +10364,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2022",
      "from": 68,
-     "to": 70
+     "to": 70,
+     "ex": [
+      68,
+      68
+     ],
+     "th": [
+      69,
+      69
+     ],
+     "qt": "Discuss the extent to which problems with suppliers may affect ASV."
     },
     {
      "q": 22,
@@ -7865,7 +10383,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2021",
      "from": 71,
-     "to": 73
+     "to": 73,
+     "ex": [
+      71,
+      71
+     ],
+     "th": [
+      72,
+      72
+     ],
+     "qt": "BDVP is considering the use of factoring. Discuss whether this is a suitable way to improve liquidity for BDVP."
     },
     {
      "q": 23,
@@ -7875,7 +10402,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2025",
      "from": 74,
-     "to": 76
+     "to": 76,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Discuss whether the causes of Wilko's business failure were likely to have only been external."
     },
     {
      "q": 24,
@@ -7885,7 +10421,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 77,
-     "to": 80
+     "to": 80,
+     "ex": [
+      77,
+      77
+     ],
+     "th": [
+      78,
+      78
+     ],
+     "qt": "Using the data in Extract D, evaluate whether Anzüge von Nicolaus (AvN) should be concerned about its liquidity and working capital position in 2021."
     },
     {
      "q": 25,
@@ -7895,7 +10440,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2023",
      "from": 81,
-     "to": 84
+     "to": 84,
+     "ex": [
+      81,
+      81
+     ],
+     "th": [
+      82,
+      82
+     ],
+     "qt": "Evaluate whether Amazon's decision to stop selling its Kindle in China was due to internal or external causes of business failure."
     },
     {
      "q": 26,
@@ -7905,7 +10459,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 85,
-     "to": 87
+     "to": 87,
+     "ex": [
+      85,
+      85
+     ],
+     "th": [
+      86,
+      86
+     ],
+     "qt": "EIZO wants to improve its liquidity."
     },
     {
      "q": 27,
@@ -7915,7 +10478,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2021",
      "from": 88,
-     "to": 91
+     "to": 91,
+     "ex": [
+      88,
+      88
+     ],
+     "th": [
+      89,
+      89
+     ],
+     "qt": "Evaluate whether market conditions were likely to have been the main cause of the problems for GameStop in 2019."
     },
     {
      "q": 28,
@@ -7925,7 +10497,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2024",
      "from": 92,
-     "to": 95
+     "to": 95,
+     "ex": [
+      92,
+      92
+     ],
+     "th": [
+      93,
+      93
+     ],
+     "qt": "Evaluate whether spending on advertising or selling to new markets would be more suitable for GourmIstra when trying to increase its profits."
     },
     {
      "q": 29,
@@ -7935,7 +10516,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2022",
      "from": 96,
-     "to": 98
+     "to": 98,
+     "ex": [
+      96,
+      96
+     ],
+     "th": [
+      97,
+      97
+     ],
+     "qt": "Discuss whether Etsy is likely to be affected by internal causes of business failure."
     },
     {
      "q": 30,
@@ -7945,9 +10535,19 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 99,
-     "to": 101
+     "to": 101,
+     "ex": [
+      99,
+      99
+     ],
+     "th": [
+      100,
+      100
+     ],
+     "qt": "Using the data in Extract D, calculate, to two decimal places, the acid test ratio for Jetty Service Centre in 2019. You are advised to show your working."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u2res",
@@ -7968,7 +10568,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two possible advantages of using cell production for a business such as R B Rustico."
     },
     {
      "q": 2,
@@ -7978,7 +10587,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 7,
-     "to": 9
+     "to": 9,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      8
+     ],
+     "qt": "Analyse two possible disadvantages for Symington's if there is over-utilisation of capacity."
     },
     {
      "q": 3,
@@ -7988,7 +10606,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 10,
-     "to": 12
+     "to": 12,
+     "ex": [
+      10,
+      10
+     ],
+     "th": [
+      11,
+      11
+     ],
+     "qt": "Analyse two possible disadvantages of capital-intensive production methods for employees of Valdigrano."
     },
     {
      "q": 4,
@@ -7998,7 +10625,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2022",
      "from": 13,
-     "to": 15
+     "to": 15,
+     "ex": [
+      13,
+      13
+     ],
+     "th": [
+      14,
+      14
+     ],
+     "qt": "Analyse two possible disadvantages to ASV of using job production."
     },
     {
      "q": 5,
@@ -8008,7 +10644,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2020",
      "from": 16,
-     "to": 19
+     "to": 19,
+     "ex": [
+      16,
+      16
+     ],
+     "th": [
+      17,
+      18
+     ],
+     "qt": "Analyse two possible problems for Lotus Garments Co. of using just in time (JIT)."
     },
     {
      "q": 6,
@@ -8018,7 +10663,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 20,
-     "to": 22
+     "to": 22,
+     "ex": [
+      20,
+      20
+     ],
+     "th": [
+      21,
+      21
+     ],
+     "qt": "Capacity on bus services from Pristina to Tirana is frequently under-utilised. Analyse two possible reasons why Arditi Tours continues to offer four bus journeys a day in each direction."
     },
     {
      "q": 7,
@@ -8028,7 +10682,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 23,
-     "to": 25
+     "to": 25,
+     "ex": [
+      23,
+      23
+     ],
+     "th": [
+      24,
+      24
+     ],
+     "qt": "Analyse two reasons why productivity may have improved at the Belmont Estate."
     },
     {
      "q": 8,
@@ -8038,7 +10701,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 26,
-     "to": 29
+     "to": 29,
+     "ex": [
+      26,
+      26
+     ],
+     "th": [
+      27,
+      28
+     ],
+     "qt": "Analyse two ways Hostelworld's efficiency might be affected by having an option of how to make a booking."
     },
     {
      "q": 9,
@@ -8048,7 +10720,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2024",
      "from": 30,
-     "to": 33
+     "to": 33,
+     "ex": [
+      30,
+      30
+     ],
+     "th": [
+      31,
+      32
+     ],
+     "qt": "Some of the peak time fitness classes operated by KAL are often at full capacity, leading to customer complaints. Analyse two ways that KAL could reduce capacity utilisation at these classes."
     },
     {
      "q": 10,
@@ -8058,7 +10739,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2021",
      "from": 34,
-     "to": 36
+     "to": 36,
+     "ex": [
+      34,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "Using the data in Extract B, analyse two possible ways the manager of this Greggs' shop could use the inventory control diagram."
     },
     {
      "q": 11,
@@ -8068,7 +10758,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Assess the likely advantages of using labour-intensive production methods, rather than capital-intensive methods, for a business such as Belmont Estate."
     },
     {
      "q": 12,
@@ -8078,7 +10777,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 40,
-     "to": 42
+     "to": 42,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "Assess the possible benefits for BHC of using labour-intensive production methods."
     },
     {
      "q": 13,
@@ -8088,7 +10796,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 43,
-     "to": 45
+     "to": 45,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "Assess whether flow production is a suitable method of production for Valdigrano."
     },
     {
      "q": 14,
@@ -8098,7 +10815,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 46,
-     "to": 48
+     "to": 48,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "Assess whether Grupo Tamazula will find it difficult to keep waste to a minimum."
     },
     {
      "q": 15,
@@ -8108,7 +10834,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 49,
-     "to": 51
+     "to": 51,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Assess whether improving employee motivation is likely to be the most effective way to increase productivity for a business such as BDVP."
     },
     {
      "q": 16,
@@ -8118,7 +10853,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2019",
      "from": 52,
-     "to": 54
+     "to": 54,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      53
+     ],
+     "qt": "Assess whether the use of Kaizen is likely to increase the success of Zamtel."
     },
     {
      "q": 17,
@@ -8128,7 +10872,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2024",
      "from": 55,
-     "to": 57
+     "to": 57,
+     "ex": [
+      55,
+      55
+     ],
+     "th": [
+      56,
+      56
+     ],
+     "qt": "Using the data in Extract C, calculate how many 25 kg sacks of potatoes will be ordered each week by Golcar Fisheries."
     },
     {
      "q": 18,
@@ -8138,7 +10891,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2020",
      "from": 58,
-     "to": 61
+     "to": 61,
+     "ex": [
+      58,
+      58
+     ],
+     "th": [
+      59,
+      60
+     ],
+     "qt": "Using the data in Extract B, calculate the capacity utilisation for George's Tavern at lunchtime in September. You are advised to show your working."
     },
     {
      "q": 19,
@@ -8148,7 +10910,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 62,
-     "to": 64
+     "to": 64,
+     "ex": [
+      62,
+      62
+     ],
+     "th": [
+      63,
+      63
+     ],
+     "qt": "Using the data in Extract C, calculate to two decimal places, the capacity utilisation of Valdigrano's production facilities."
     },
     {
      "q": 20,
@@ -8158,7 +10929,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 65,
-     "to": 67
+     "to": 67,
+     "ex": [
+      65,
+      65
+     ],
+     "th": [
+      66,
+      66
+     ],
+     "qt": "Using the data in Extract B, calculate to two decimal places the average daily capacity utilisation of services from Pristina to Tirana for Arditi Tours in April 2022. You are advised to show your working."
     },
     {
      "q": 21,
@@ -8168,7 +10948,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Jan 2025",
      "from": 68,
-     "to": 70
+     "to": 70,
+     "ex": [
+      68,
+      68
+     ],
+     "th": [
+      69,
+      69
+     ],
+     "qt": "Define the term 'batch production'. (Extract C, line 8)"
     },
     {
      "q": 22,
@@ -8178,7 +10967,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2024",
      "from": 71,
-     "to": 73
+     "to": 73,
+     "ex": [
+      71,
+      71
+     ],
+     "th": [
+      72,
+      72
+     ],
+     "qt": "Define the term 'capacity utilisation'. (Extract A, line 18)"
     },
     {
      "q": 23,
@@ -8188,7 +10986,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2022",
      "from": 74,
-     "to": 76
+     "to": 76,
+     "ex": [
+      74,
+      74
+     ],
+     "th": [
+      75,
+      75
+     ],
+     "qt": "Define the term 'inventory'. (Extract A, line 15)"
     },
     {
      "q": 24,
@@ -8198,7 +11005,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2019",
      "from": 77,
-     "to": 79
+     "to": 79,
+     "ex": [
+      77,
+      77
+     ],
+     "th": [
+      78,
+      78
+     ],
+     "qt": "Define the term 'productivity'. (Extract D, line 9)"
     },
     {
      "q": 25,
@@ -8208,7 +11024,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2023",
      "from": 80,
-     "to": 82
+     "to": 82,
+     "ex": [
+      80,
+      80
+     ],
+     "th": [
+      81,
+      81
+     ],
+     "qt": "Define the term 'quality'. (Extract A, line 10)"
     },
     {
      "q": 26,
@@ -8218,7 +11043,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2024",
      "from": 83,
-     "to": 85
+     "to": 85,
+     "ex": [
+      83,
+      83
+     ],
+     "th": [
+      84,
+      84
+     ],
+     "qt": "Discuss the drawbacks to Golcar Fisheries of holding buffer inventories."
     },
     {
      "q": 27,
@@ -8228,7 +11062,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2025",
      "from": 86,
-     "to": 88
+     "to": 88,
+     "ex": [
+      86,
+      86
+     ],
+     "th": [
+      87,
+      87
+     ],
+     "qt": "Discuss the factors that could affect efficiency at Pancong Maleleh."
     },
     {
      "q": 28,
@@ -8238,7 +11081,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2020",
      "from": 89,
-     "to": 92
+     "to": 92,
+     "ex": [
+      89,
+      89
+     ],
+     "th": [
+      90,
+      91
+     ],
+     "qt": "Discuss the importance to Lotus Garments Co. of using total quality management (TQM) to remain competitive."
     },
     {
      "q": 29,
@@ -8248,7 +11100,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2021",
      "from": 93,
-     "to": 95
+     "to": 95,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      94
+     ],
+     "qt": "Discuss whether an increase in labour productivity will always increase competitiveness for a business such as Jetty Service Centre."
     },
     {
      "q": 30,
@@ -8258,7 +11119,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2022",
      "from": 96,
-     "to": 98
+     "to": 98,
+     "ex": [
+      96,
+      96
+     ],
+     "th": [
+      97,
+      97
+     ],
+     "qt": "Discuss whether quality circles are likely to be beneficial for R B Rustico."
     },
     {
      "q": 31,
@@ -8268,7 +11138,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2024",
      "from": 99,
-     "to": 102
+     "to": 102,
+     "ex": [
+      99,
+      99
+     ],
+     "th": [
+      100,
+      100
+     ],
+     "qt": "Evaluate whether short product lead-in times or quality management is more likely to give Freewing Model Technology Co Ltd a competitive advantage."
     },
     {
      "q": 32,
@@ -8278,7 +11157,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2022",
      "from": 103,
-     "to": 106
+     "to": 106,
+     "ex": [
+      103,
+      103
+     ],
+     "th": [
+      104,
+      104
+     ],
+     "qt": "The Royal Bank of Scotland (RBS) is relocating 2,000 employees from Drummond House to its headquarters just outside Edinburgh. Evaluate the extent to which this is likely to increase the efficiency of RBS."
     },
     {
      "q": 33,
@@ -8288,7 +11176,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 107,
-     "to": 110
+     "to": 110,
+     "ex": [
+      107,
+      107
+     ],
+     "th": [
+      108,
+      108
+     ],
+     "qt": "Evaluate whether it is always better for a business to use quality assurance rather than quality control."
     },
     {
      "q": 34,
@@ -8298,9 +11195,19 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2019",
      "from": 111,
-     "to": 113
+     "to": 113,
+     "ex": [
+      111,
+      111
+     ],
+     "th": [
+      112,
+      112
+     ],
+     "qt": "Discuss the advantages of using labour-intensive production methods in an industry such as textiles."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u2ext",
@@ -8321,7 +11228,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 4,
-     "to": 6
+     "to": 6,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Analyse two ways Etsy has reduced the threat of competition in the market."
     },
     {
      "q": 2,
@@ -8331,7 +11247,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 7,
-     "to": 9
+     "to": 9,
+     "ex": [
+      7,
+      7
+     ],
+     "th": [
+      8,
+      8
+     ],
+     "qt": "A large number of businesses manufacture hot sauce in Mexico. Analyse two ways Grupo Tamazula may remain competitive."
     },
     {
      "q": 3,
@@ -8341,7 +11266,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2021",
      "from": 10,
-     "to": 12
+     "to": 12,
+     "ex": [
+      10,
+      10
+     ],
+     "th": [
+      11,
+      11
+     ],
+     "qt": "Analyse two ways that employee protection legislation may affect a business such as BDVP."
     },
     {
      "q": 4,
@@ -8351,7 +11285,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2021",
      "from": 13,
-     "to": 15
+     "to": 15,
+     "ex": [
+      13,
+      13
+     ],
+     "th": [
+      14,
+      14
+     ],
+     "qt": "Analyse two ways, other than reducing costs, a motorcycle repair shop on the island of Malé may try to compete with other businesses."
     },
     {
      "q": 5,
@@ -8361,7 +11304,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2019",
      "from": 16,
-     "to": 18
+     "to": 18,
+     "ex": [
+      16,
+      16
+     ],
+     "th": [
+      17,
+      17
+     ],
+     "qt": "Analyse two possible ways a small business in India could compete in a competitive export market."
     },
     {
      "q": 6,
@@ -8371,7 +11323,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 19,
-     "to": 21
+     "to": 21,
+     "ex": [
+      19,
+      19
+     ],
+     "th": [
+      20,
+      20
+     ],
+     "qt": "Assess the likely effectiveness of the ways Golcar Fisheries competes in the market for hot takeaway food."
     },
     {
      "q": 7,
@@ -8381,7 +11342,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 22,
-     "to": 25
+     "to": 25,
+     "ex": [
+      22,
+      22
+     ],
+     "th": [
+      23,
+      24
+     ],
+     "qt": "Assess the effect of environmental protection legislation on Darwin Film Society (DFS)."
     },
     {
      "q": 8,
@@ -8391,7 +11361,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 26,
-     "to": 29
+     "to": 29,
+     "ex": [
+      26,
+      26
+     ],
+     "th": [
+      27,
+      28
+     ],
+     "qt": "The Chief Executive of Hostelworld used forecasts about the increase in international tourism when planning the future of the business. Assess the extent to which the business cycle should also be considered by Hostelworld when making decisions."
     },
     {
      "q": 9,
@@ -8401,7 +11380,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 30,
-     "to": 33
+     "to": 33,
+     "ex": [
+      30,
+      30
+     ],
+     "th": [
+      31,
+      32
+     ],
+     "qt": "Assess the likely impact on Lotus Garments Co. of the recent changes in Egyptian interest rates."
     },
     {
      "q": 10,
@@ -8411,7 +11399,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 34,
-     "to": 36
+     "to": 36,
+     "ex": [
+      34,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "Assess the likely impact on Kajak Kanu Klub of the changes in the Slovenian interest rate in 2022."
     },
     {
      "q": 11,
@@ -8421,7 +11418,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Using the data in Extract D, calculate the average price in GBP (£) between 2018– 2020 of an activity that costs €79.50. You are advised to show your working."
     },
     {
      "q": 12,
@@ -8431,7 +11437,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2021",
      "from": 40,
-     "to": 42
+     "to": 42,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "Define the term 'competitive market'. (Extract A, line 7)"
     },
     {
      "q": 13,
@@ -8441,7 +11456,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2020",
      "from": 43,
-     "to": 46
+     "to": 46,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      45
+     ],
+     "qt": "Define the term 'health and safety'. (Extract A, line 11)"
     },
     {
      "q": 14,
@@ -8451,7 +11475,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2021",
      "from": 47,
-     "to": 49
+     "to": 49,
+     "ex": [
+      47,
+      47
+     ],
+     "th": [
+      48,
+      48
+     ],
+     "qt": "Define the term 'inflation'. (Extract C, line 7)"
     },
     {
      "q": 15,
@@ -8461,7 +11494,16 @@ window.HUB_DATA.revision = {
      "cw": "Define",
      "series": "Oct 2019",
      "from": 50,
-     "to": 52
+     "to": 52,
+     "ex": [
+      50,
+      50
+     ],
+     "th": [
+      51,
+      51
+     ],
+     "qt": "Define the term 'taxation'. (Extract A, line 4)"
     },
     {
      "q": 16,
@@ -8471,7 +11513,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2021",
      "from": 53,
-     "to": 55
+     "to": 55,
+     "ex": [
+      53,
+      53
+     ],
+     "th": [
+      54,
+      54
+     ],
+     "qt": "Discuss the extent to which health and safety and consumer protection legislation may affect a business such as Sew Sew."
     },
     {
      "q": 17,
@@ -8481,7 +11532,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2020",
      "from": 56,
-     "to": 59
+     "to": 59,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      58
+     ],
+     "qt": "The recent rate of inflation in Cyprus began to increase after April 2018. Discuss the extent to which this increase might have an impact on George's Tavern."
     },
     {
      "q": 18,
@@ -8491,7 +11551,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2023",
      "from": 60,
-     "to": 62
+     "to": 62,
+     "ex": [
+      60,
+      60
+     ],
+     "th": [
+      61,
+      61
+     ],
+     "qt": "At the end of 2021, the monthly minimum wage in Jakarta, Indonesia was increased by 5.1% to the equivalent of $325. Discuss the likely impact of this increase in the monthly minimum wage on CoLearn."
     },
     {
      "q": 19,
@@ -8501,7 +11570,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2023",
      "from": 63,
-     "to": 66
+     "to": 66,
+     "ex": [
+      63,
+      63
+     ],
+     "th": [
+      64,
+      65
+     ],
+     "qt": "Discuss whether BHC can successfully compete with larger candle making businesses."
     },
     {
      "q": 20,
@@ -8511,7 +11589,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2022",
      "from": 67,
-     "to": 70
+     "to": 70,
+     "ex": [
+      67,
+      67
+     ],
+     "th": [
+      68,
+      69
+     ],
+     "qt": "Discuss whether copyright is likely to benefit Cruise & Go."
     },
     {
      "q": 21,
@@ -8521,7 +11608,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2024",
      "from": 71,
-     "to": 74
+     "to": 74,
+     "ex": [
+      71,
+      71
+     ],
+     "th": [
+      72,
+      73
+     ],
+     "qt": "UK health and safety legislation affects the running of leisure services, such as public swimming pools, which must be under the constant supervision of trained lifeguards. Discuss whether health and safety legislation is likely to cause difficulties for KAL w"
     },
     {
      "q": 22,
@@ -8531,7 +11627,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2026",
      "from": 75,
-     "to": 77
+     "to": 77,
+     "ex": [
+      75,
+      75
+     ],
+     "th": [
+      76,
+      76
+     ],
+     "qt": "Valdigrano uses a registered trademark on its branded pasta. Discuss whether the use of a trademark is likely to benefit Valdigrano."
     },
     {
      "q": 23,
@@ -8541,7 +11646,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2022",
      "from": 78,
-     "to": 82
+     "to": 82,
+     "ex": [
+      78,
+      78
+     ],
+     "th": [
+      79,
+      80
+     ],
+     "qt": "Evaluate how economic influences in the Philippines may affect Gustavo's decision of which business he chooses to start."
     },
     {
      "q": 24,
@@ -8551,7 +11665,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2025",
      "from": 83,
-     "to": 86
+     "to": 86,
+     "ex": [
+      83,
+      83
+     ],
+     "th": [
+      84,
+      84
+     ],
+     "qt": "Evaluate the extent to which the business cycle is likely to affect Coles."
     },
     {
      "q": 25,
@@ -8561,7 +11684,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2023",
      "from": 87,
-     "to": 89
+     "to": 89,
+     "ex": [
+      87,
+      87
+     ],
+     "th": [
+      88,
+      88
+     ],
+     "qt": "The brand name of Salsa Valentina is a registered trademark in every country where it is sold. Explain one reason why Grupo Tamazula has registered a trademark for its brand, Salsa Valentina."
     },
     {
      "q": 26,
@@ -8571,9 +11703,19 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 90,
-     "to": 92
+     "to": 92,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Analyse two reasons why a boom or a peak in the business cycle may be beneficial to CoLearn."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u3obj",
@@ -8597,7 +11739,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2024",
      "from": 4,
-     "to": 7
+     "to": 7,
+     "ex": [
+      4,
+      5
+     ],
+     "th": [
+      6,
+      6
+     ],
+     "qt": "Assess the likely benefits for Bosch of using a SWOT analysis when developing its business strategy."
     },
     {
      "q": 2,
@@ -8607,7 +11758,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2020",
      "from": 8,
-     "to": 14
+     "to": 14,
+     "ex": [
+      8,
+      12
+     ],
+     "th": [
+      13,
+      13
+     ],
+     "qt": "Assess the extent to which the external technological environment will help with Burberry's growth in China. (Extract D)"
     },
     {
      "q": 3,
@@ -8617,7 +11777,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 15,
-     "to": 21
+     "to": 21,
+     "ex": [
+      15,
+      19
+     ],
+     "th": [
+      20,
+      20
+     ],
+     "qt": "Assess the likely implications of this policy for Kellogg's corporate strategy."
     },
     {
      "q": 4,
@@ -8627,7 +11796,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 22,
-     "to": 26
+     "to": 26,
+     "ex": [
+      22,
+      24
+     ],
+     "th": [
+      25,
+      25
+     ],
+     "qt": "Assess the likely strategic benefits for BA of reducing its environmental impact."
     },
     {
      "q": 5,
@@ -8637,7 +11815,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 27,
-     "to": 31
+     "to": 31,
+     "ex": [
+      27,
+      29
+     ],
+     "th": [
+      30,
+      30
+     ],
+     "qt": "Using Ansoff's Matrix, assess the possible benefits to Five Guys from launching its new clothing merchandise."
     },
     {
      "q": 6,
@@ -8647,7 +11834,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2025",
      "from": 32,
-     "to": 35
+     "to": 35,
+     "ex": [
+      32,
+      33
+     ],
+     "th": [
+      34,
+      34
+     ],
+     "qt": "Assess the possible strengths and weaknesses for Tesla of its strategic decision to reduce the size of its workforce."
     },
     {
      "q": 7,
@@ -8657,7 +11853,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 36,
-     "to": 40
+     "to": 40,
+     "ex": [
+      36,
+      38
+     ],
+     "th": [
+      39,
+      39
+     ],
+     "qt": "Assess the usefulness to Bramwell Brown of Porter's five forces model when analysing the market for weather clocks."
     },
     {
      "q": 8,
@@ -8667,7 +11872,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 41,
-     "to": 44
+     "to": 44,
+     "ex": [
+      41,
+      42
+     ],
+     "th": [
+      43,
+      43
+     ],
+     "qt": "Using PESTLE analysis, assess whether economic factors are the main influence on Mars' sales revenue."
     },
     {
      "q": 9,
@@ -8677,7 +11891,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 45,
-     "to": 48
+     "to": 48,
+     "ex": [
+      45,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "Assess whether Samsung's mission statement is likely to affect its stakeholders."
     },
     {
      "q": 10,
@@ -8687,7 +11910,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 49,
-     "to": 52
+     "to": 52,
+     "ex": [
+      49,
+      50
+     ],
+     "th": [
+      51,
+      51
+     ],
+     "qt": "Assess whether Spotify will be able to successfully compete against Amazon's Audible in the audiobook market."
     },
     {
      "q": 11,
@@ -8697,7 +11929,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "June 2022",
      "from": 53,
-     "to": 57
+     "to": 57,
+     "ex": [
+      53,
+      55
+     ],
+     "th": [
+      56,
+      56
+     ],
+     "qt": "Construct a supply and demand diagram for traditional gyms to show the impact of an increase in online fitness workouts."
     },
     {
      "q": 12,
@@ -8707,7 +11948,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Jan 2023",
      "from": 58,
-     "to": 61
+     "to": 61,
+     "ex": [
+      58,
+      59
+     ],
+     "th": [
+      60,
+      60
+     ],
+     "qt": "Construct a supply and demand diagram to show the impact on the market for e-bikes if the UK Government gave a subsidy for ebikes."
     },
     {
      "q": 13,
@@ -8717,7 +11967,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2023",
      "from": 62,
-     "to": 63
+     "to": 63,
+     "ex": [
+      62,
+      61
+     ],
+     "th": [
+      62,
+      62
+     ],
+     "qt": "Using Extract C, discuss the effects on Lush's financial resources of its strategic decision not to use social media."
     },
     {
      "q": 14,
@@ -8727,7 +11986,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2021",
      "from": 64,
-     "to": 69
+     "to": 69,
+     "ex": [
+      64,
+      67
+     ],
+     "th": [
+      68,
+      68
+     ],
+     "qt": "Discuss how the physical resources in McDonald's restaurants might be affected by the introduction of plant-based products."
     },
     {
      "q": 15,
@@ -8737,7 +12005,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2023",
      "from": 70,
-     "to": 74
+     "to": 74,
+     "ex": [
+      70,
+      72
+     ],
+     "th": [
+      73,
+      73
+     ],
+     "qt": "Discuss the impact of this on its human resources."
     },
     {
      "q": 16,
@@ -8747,7 +12024,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2022",
      "from": 75,
-     "to": 79
+     "to": 79,
+     "ex": [
+      75,
+      77
+     ],
+     "th": [
+      78,
+      78
+     ],
+     "qt": "Using Extract C, discuss the possible benefits for Peloton of having a mission statement."
     },
     {
      "q": 17,
@@ -8757,7 +12043,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2024",
      "from": 80,
-     "to": 84
+     "to": 84,
+     "ex": [
+      80,
+      82
+     ],
+     "th": [
+      83,
+      83
+     ],
+     "qt": "Using Extract C, discuss the threat to Patagonia from new entrants into the outdoor clothing market."
     },
     {
      "q": 18,
@@ -8767,7 +12062,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 85,
-     "to": 89
+     "to": 89,
+     "ex": [
+      85,
+      86
+     ],
+     "th": [
+      87,
+      87
+     ],
+     "qt": "Using the data in Extracts G and H, evaluate Pandora's strategic decision to focus its core business on selling bracelets and charms."
     },
     {
      "q": 19,
@@ -8777,7 +12081,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2021",
      "from": 90,
-     "to": 92
+     "to": 92,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Evaluate how cash-flow forecasting could have improved the financial position of a business such as Jamie's Italian."
     },
     {
      "q": 20,
@@ -8787,7 +12100,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2024",
      "from": 93,
-     "to": 95
+     "to": 95,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      94
+     ],
+     "qt": "Evaluate the extent to which changes in the competitive environment of the Middle Eastern airline market may affect Emirates."
     },
     {
      "q": 21,
@@ -8797,7 +12119,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2023",
      "from": 96,
-     "to": 98
+     "to": 98,
+     "ex": [
+      96,
+      96
+     ],
+     "th": [
+      97,
+      97
+     ],
+     "qt": "Evaluate the extent to which changes in external economic influences will impact on the growth of Dr Martens in the UK."
     },
     {
      "q": 22,
@@ -8807,7 +12138,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2025",
      "from": 99,
-     "to": 101
+     "to": 101,
+     "ex": [
+      99,
+      99
+     ],
+     "th": [
+      100,
+      100
+     ],
+     "qt": "Evaluate the possible impact on Coca-Cola from its strategic decision to launch Coca-Cola Spiced."
     },
     {
      "q": 23,
@@ -8817,7 +12157,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 102,
-     "to": 105
+     "to": 105,
+     "ex": [
+      102,
+      103
+     ],
+     "th": [
+      104,
+      104
+     ],
+     "qt": "Using Porter's Strategic Matrix, evaluate the best way Under Armour can compete with other sportswear businesses."
     },
     {
      "q": 24,
@@ -8827,7 +12176,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2025",
      "from": 106,
-     "to": 108
+     "to": 108,
+     "ex": [
+      106,
+      106
+     ],
+     "th": [
+      107,
+      107
+     ],
+     "qt": "Using PESTLE analysis, evaluate the extent to which legal factors are the most important influence on the success of Dyson."
     },
     {
      "q": 25,
@@ -8837,7 +12195,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2025",
      "from": 109,
-     "to": 112
+     "to": 112,
+     "ex": [
+      109,
+      109
+     ],
+     "th": [
+      110,
+      110
+     ],
+     "qt": "Using Porter's Strategic Matrix, evaluate whether differentiation or cost leadership is the best way for Superdry to gain a competitive advantage over other mass-market clothing brands."
     },
     {
      "q": 26,
@@ -8847,7 +12214,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2021",
      "from": 113,
-     "to": 115
+     "to": 115,
+     "ex": [
+      113,
+      113
+     ],
+     "th": [
+      114,
+      114
+     ],
+     "qt": "Using Ansoff's Matrix, evaluate whether the takeover of Graze is a good corporate strategy for Unilever."
     },
     {
      "q": 27,
@@ -8857,7 +12233,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2023",
      "from": 116,
-     "to": 118
+     "to": 118,
+     "ex": [
+      116,
+      115
+     ],
+     "th": [
+      116,
+      116
+     ],
+     "qt": "Using Porter's five forces and the data in Extracts F and G, evaluate whether the threat of substitutes is the most important external influence on Apple."
     },
     {
      "q": 28,
@@ -8867,7 +12252,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2020",
      "from": 119,
-     "to": 125
+     "to": 125,
+     "ex": [
+      119,
+      123
+     ],
+     "th": [
+      124,
+      124
+     ],
+     "qt": "Explain one aim of portfolio analysis for Kellogg's."
     },
     {
      "q": 29,
@@ -8877,7 +12271,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2024",
      "from": 126,
-     "to": 130
+     "to": 130,
+     "ex": [
+      126,
+      128
+     ],
+     "th": [
+      129,
+      129
+     ],
+     "qt": "Explain one benefit to Patagonia of having a mission statement."
     },
     {
      "q": 30,
@@ -8887,7 +12290,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 131,
-     "to": 134
+     "to": 134,
+     "ex": [
+      131,
+      132
+     ],
+     "th": [
+      133,
+      133
+     ],
+     "qt": "Using Ansoff's Matrix, assess whether Brompton Bikes was right to launch Brompton Bikes Hire to grow the business."
     },
     {
      "q": 31,
@@ -8897,11 +12309,21 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 135,
-     "to": 140
+     "to": 140,
+     "ex": [
+      135,
+      138
+     ],
+     "th": [
+      139,
+      139
+     ],
+     "qt": "Using Extracts A, B and C, assess the opportunities and threats for McDonald's of its strategic decision to develop plant-based fast food products in the US."
     }
    ],
    "unit": 3,
-   "label": "3.3.1 Business objectives and strategy"
+   "label": "3.3.1 Business objectives and strategy",
+   "mpm": 1.2
   },
   {
    "id": "u3grow",
@@ -8925,7 +12347,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 3,
-     "to": 6
+     "to": 6,
+     "ex": [
+      3,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Assess the possible advantages that Mars gains from operating as a conglomerate."
     },
     {
      "q": 2,
@@ -8935,7 +12366,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 7,
-     "to": 12
+     "to": 12,
+     "ex": [
+      7,
+      10
+     ],
+     "th": [
+      11,
+      11
+     ],
+     "qt": "Assess the possible financial risks to LVMH of purchasing Tiffany & Co in 2021."
     },
     {
      "q": 3,
@@ -8945,7 +12385,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2020",
      "from": 13,
-     "to": 19
+     "to": 19,
+     "ex": [
+      13,
+      17
+     ],
+     "th": [
+      18,
+      18
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 4,
@@ -8955,7 +12404,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2024",
      "from": 20,
-     "to": 23
+     "to": 23,
+     "ex": [
+      20,
+      21
+     ],
+     "th": [
+      22,
+      22
+     ],
+     "qt": "Discuss if this expansion programme is likely to result in internal economies of scale for Bosch."
     },
     {
      "q": 5,
@@ -8965,7 +12423,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2024",
      "from": 24,
-     "to": 27
+     "to": 27,
+     "ex": [
+      24,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "Discuss the benefits to Samsung of increasing the market share of its smartphones."
     },
     {
      "q": 6,
@@ -8975,7 +12442,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2021",
      "from": 28,
-     "to": 32
+     "to": 32,
+     "ex": [
+      28,
+      30
+     ],
+     "th": [
+      31,
+      31
+     ],
+     "qt": "Discuss the possible problems that might arise from IAG's takeover of Air Europa."
     },
     {
      "q": 7,
@@ -8985,7 +12461,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2023",
      "from": 33,
-     "to": 36
+     "to": 36,
+     "ex": [
+      33,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "Using Extract D, discuss whether the new factory will result in internal economies of scale for Brompton Bikes."
     },
     {
      "q": 8,
@@ -8995,7 +12480,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2023",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Evaluate the likely advantages of Air India and Vistara merging."
     },
     {
      "q": 9,
@@ -9005,7 +12499,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2023",
      "from": 40,
-     "to": 41
+     "to": 41,
+     "ex": [
+      40,
+      39
+     ],
+     "th": [
+      40,
+      40
+     ],
+     "qt": "Using the data in Extract H, evaluate whether franchising is the best way to increase Sosyo's market share in India."
     },
     {
      "q": 10,
@@ -9015,7 +12518,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 42,
-     "to": 45
+     "to": 45,
+     "ex": [
+      42,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "Evaluate whether Netflix should fund its expansion by using long-term loans."
     },
     {
      "q": 11,
@@ -9025,7 +12537,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2022",
      "from": 46,
-     "to": 48
+     "to": 48,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "Evaluate whether organic growth is the best method for Spotify to use when planning for further expansion."
     },
     {
      "q": 12,
@@ -9035,7 +12556,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2021",
      "from": 49,
-     "to": 51
+     "to": 51,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Using Ansoff's Matrix, evaluate whether the takeover of Graze is a good corporate strategy for Unilever."
     },
     {
      "q": 13,
@@ -9045,11 +12575,21 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 52,
-     "to": 56
+     "to": 56,
+     "ex": [
+      52,
+      54
+     ],
+     "th": [
+      55,
+      55
+     ],
+     "qt": "Using Extract D, assess the advantages of inorganic growth for Peloton."
     }
    ],
    "unit": 3,
-   "label": "3.3.2 Business growth"
+   "label": "3.3.2 Business growth",
+   "mpm": 1.2
   },
   {
    "id": "u3dmt",
@@ -9073,7 +12613,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 3,
-     "to": 7
+     "to": 7,
+     "ex": [
+      3,
+      5
+     ],
+     "th": [
+      6,
+      6
+     ],
+     "qt": "Using Extracts A and B, assess how Pets at Home could use portfolio analysis when deciding which products and services to sell."
     },
     {
      "q": 2,
@@ -9083,7 +12632,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 8,
-     "to": 11
+     "to": 11,
+     "ex": [
+      8,
+      9
+     ],
+     "th": [
+      10,
+      10
+     ],
+     "qt": "Assess the advantages to Brompton Bikes of using the simple payback method of investment appraisal when planning its new factory."
     },
     {
      "q": 3,
@@ -9093,7 +12651,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2022",
      "from": 12,
-     "to": 16
+     "to": 16,
+     "ex": [
+      12,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 4,
@@ -9103,7 +12670,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2026",
      "from": 17,
-     "to": 20
+     "to": 20,
+     "ex": [
+      17,
+      18
+     ],
+     "th": [
+      19,
+      19
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 5,
@@ -9113,7 +12689,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2022",
      "from": 21,
-     "to": 25
+     "to": 25,
+     "ex": [
+      21,
+      23
+     ],
+     "th": [
+      24,
+      24
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 6,
@@ -9123,7 +12708,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "June 2023",
      "from": 26,
-     "to": 27
+     "to": 27,
+     "ex": [
+      26,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "Using Extract B, calculate the total monthly contribution if Lush sells 3,300,000 bath soaps per month. You are advised to show your working."
     },
     {
      "q": 7,
@@ -9133,7 +12727,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2024",
      "from": 28,
-     "to": 32
+     "to": 32,
+     "ex": [
+      28,
+      30
+     ],
+     "th": [
+      31,
+      31
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 8,
@@ -9143,7 +12746,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2023",
      "from": 33,
-     "to": 37
+     "to": 37,
+     "ex": [
+      33,
+      35
+     ],
+     "th": [
+      36,
+      36
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 9,
@@ -9153,7 +12765,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2022",
      "from": 38,
-     "to": 42
+     "to": 42,
+     "ex": [
+      38,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "Discuss the possible limitations of quantitative sales forecasting for future sales at Pets at Home."
     },
     {
      "q": 10,
@@ -9163,7 +12784,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2025",
      "from": 43,
-     "to": 46
+     "to": 46,
+     "ex": [
+      43,
+      44
+     ],
+     "th": [
+      45,
+      45
+     ],
+     "qt": "Using Extract C, discuss the possible usefulness for Spotify of using quantitative sales forecasting."
     },
     {
      "q": 11,
@@ -9173,7 +12803,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2022",
      "from": 47,
-     "to": 50
+     "to": 50,
+     "ex": [
+      47,
+      47
+     ],
+     "th": [
+      48,
+      48
+     ],
+     "qt": "Using the data in Extracts F and G, and appropriate critical path analysis (CPA) calculations, evaluate the benefits of CPA to a business such as Coca-Cola."
     },
     {
      "q": 12,
@@ -9183,7 +12822,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2024",
      "from": 51,
-     "to": 54
+     "to": 54,
+     "ex": [
+      51,
+      51
+     ],
+     "th": [
+      52,
+      52
+     ],
+     "qt": "Using critical path analysis (CPA) calculations and the data in Extracts G and H, evaluate the benefits to Burger King of using CPA for its renovation programme."
     },
     {
      "q": 13,
@@ -9193,7 +12841,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2024",
      "from": 55,
-     "to": 58
+     "to": 58,
+     "ex": [
+      55,
+      55
+     ],
+     "th": [
+      56,
+      56
+     ],
+     "qt": "Using the data in Extracts E and F, and decision tree analysis (DTA) calculations, evaluate the extent to which DTA will help Center Parcs decide on its growth strategy."
     },
     {
      "q": 14,
@@ -9203,7 +12860,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2020",
      "from": 59,
-     "to": 61
+     "to": 61,
+     "ex": [
+      59,
+      59
+     ],
+     "th": [
+      60,
+      60
+     ],
+     "qt": "Using the data in Extract F and appropriate calculations, evaluate which is the best option for Tata Motors."
     },
     {
      "q": 15,
@@ -9213,7 +12879,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2021",
      "from": 62,
-     "to": 66
+     "to": 66,
+     "ex": [
+      62,
+      64
+     ],
+     "th": [
+      65,
+      65
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 16,
@@ -9223,11 +12898,21 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 67,
-     "to": 72
+     "to": 72,
+     "ex": [
+      67,
+      70
+     ],
+     "th": [
+      71,
+      71
+     ],
+     "qt": "Assess the likely benefits for McDonald's of using critical path analysis (CPA) to help redesign its drive-throughs."
     }
    ],
    "unit": 3,
-   "label": "3.3.3 Decision-making techniques"
+   "label": "3.3.3 Decision-making techniques",
+   "mpm": 1.2
   },
   {
    "id": "u3inf",
@@ -9247,7 +12932,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 3,
-     "to": 6
+     "to": 6,
+     "ex": [
+      3,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Assess the extent to which Samsung may benefit from this change."
     },
     {
      "q": 2,
@@ -9257,7 +12951,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 7,
-     "to": 10
+     "to": 10,
+     "ex": [
+      7,
+      8
+     ],
+     "th": [
+      9,
+      9
+     ],
+     "qt": "Assess the extent to which Dunelm's corporate culture contributes to its success."
     },
     {
      "q": 3,
@@ -9267,7 +12970,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2023",
      "from": 11,
-     "to": 12
+     "to": 12,
+     "ex": [
+      11,
+      10
+     ],
+     "th": [
+      11,
+      11
+     ],
+     "qt": "Assess the extent to which Lush considers its stakeholders when making business decisions."
     },
     {
      "q": 4,
@@ -9277,7 +12989,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 13,
-     "to": 17
+     "to": 17,
+     "ex": [
+      13,
+      15
+     ],
+     "th": [
+      16,
+      16
+     ],
+     "qt": "Assess the impact of Patagonia's commitment to the environment rather than to its shareholders."
     },
     {
      "q": 5,
@@ -9287,7 +13008,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 18,
-     "to": 22
+     "to": 22,
+     "ex": [
+      18,
+      20
+     ],
+     "th": [
+      21,
+      21
+     ],
+     "qt": "Assess the likely strategic benefits for BA of reducing its environmental impact."
     },
     {
      "q": 6,
@@ -9297,7 +13027,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 23,
-     "to": 27
+     "to": 27,
+     "ex": [
+      23,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "Assess the possible impact on Peloton's internal stakeholders from the recall of its treadmill."
     },
     {
      "q": 7,
@@ -9307,7 +13046,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2020",
      "from": 28,
-     "to": 34
+     "to": 34,
+     "ex": [
+      28,
+      32
+     ],
+     "th": [
+      33,
+      33
+     ],
+     "qt": "Assess the possible trade-offs between profit and ethics from Burberry's strategic decisions."
     },
     {
      "q": 8,
@@ -9317,7 +13065,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2022",
      "from": 35,
-     "to": 39
+     "to": 39,
+     "ex": [
+      35,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Discuss the possible benefits for Bramwell Brown of using job production to manufacture its weather clocks."
     },
     {
      "q": 9,
@@ -9327,7 +13084,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2025",
      "from": 40,
-     "to": 42
+     "to": 42,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "Evaluate the likely benefits for a business of having a Corporate Social Responsibility (CSR) strategy."
     },
     {
      "q": 10,
@@ -9337,7 +13103,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2022",
      "from": 43,
-     "to": 45
+     "to": 45,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "Evaluate the benefits of a task culture for a business such as Zappos.com."
     },
     {
      "q": 11,
@@ -9347,7 +13122,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2022",
      "from": 46,
-     "to": 48
+     "to": 48,
+     "ex": [
+      46,
+      46
+     ],
+     "th": [
+      47,
+      47
+     ],
+     "qt": "Evaluate the benefits of being ethical for a business such as Volvo Cars."
     },
     {
      "q": 12,
@@ -9357,7 +13141,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2024",
      "from": 49,
-     "to": 52
+     "to": 52,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Evaluate the extent to which Wells Fargo's corporate social responsibility (CSR) programme is likely to affect its success as a business."
     },
     {
      "q": 13,
@@ -9367,7 +13160,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2022",
      "from": 53,
-     "to": 55
+     "to": 55,
+     "ex": [
+      53,
+      53
+     ],
+     "th": [
+      54,
+      54
+     ],
+     "qt": "Evaluate the likely impact on Starbucks' stakeholders from the strategic decision to expand its Starbucks Pickup service."
     },
     {
      "q": 14,
@@ -9377,7 +13179,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2023",
      "from": 56,
-     "to": 58
+     "to": 58,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      57
+     ],
+     "qt": "Using the data in Extracts E and F, evaluate whether the Board of Directors of Stellantis should accept the shareholders' vote."
     },
     {
      "q": 15,
@@ -9387,7 +13198,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2020",
      "from": 59,
-     "to": 65
+     "to": 65,
+     "ex": [
+      59,
+      63
+     ],
+     "th": [
+      64,
+      64
+     ],
+     "qt": "Explain one likely difficulty for Burberry when changing its established culture and brand identity."
     },
     {
      "q": 16,
@@ -9397,7 +13217,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2021",
      "from": 66,
-     "to": 70
+     "to": 70,
+     "ex": [
+      66,
+      68
+     ],
+     "th": [
+      69,
+      69
+     ],
+     "qt": "Explain one way a shareholder of IAG might be affected by the data shown in Extract A."
     },
     {
      "q": 17,
@@ -9407,11 +13236,21 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 71,
-     "to": 74
+     "to": 74,
+     "ex": [
+      71,
+      72
+     ],
+     "th": [
+      73,
+      73
+     ],
+     "qt": "Assess the effect on Spotify's external stakeholders of the decision to increase its subscription prices."
     }
    ],
    "unit": 3,
-   "label": "3.3.4 Influences on business decisions"
+   "label": "3.3.4 Influences on business decisions",
+   "mpm": 1.2
   },
   {
    "id": "u3comp",
@@ -9435,7 +13274,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 3,
-     "to": 6
+     "to": 6,
+     "ex": [
+      3,
+      4
+     ],
+     "th": [
+      5,
+      5
+     ],
+     "qt": "Assess the likely benefits for Dunelm from offering financial and non-financial rewards to its employees."
     },
     {
      "q": 2,
@@ -9445,7 +13293,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 7,
-     "to": 11
+     "to": 11,
+     "ex": [
+      7,
+      9
+     ],
+     "th": [
+      10,
+      10
+     ],
+     "qt": "Assess the likely effectiveness for Five Guys of using financial rewards to reduce labour turnover."
     },
     {
      "q": 3,
@@ -9455,7 +13312,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 12,
-     "to": 16
+     "to": 16,
+     "ex": [
+      12,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "Assess the potential difficulties for Bramwell Brown of protecting its intellectual property (IP) rights."
     },
     {
      "q": 4,
@@ -9465,7 +13331,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2023",
      "from": 17,
-     "to": 18
+     "to": 18,
+     "ex": [
+      17,
+      16
+     ],
+     "th": [
+      17,
+      17
+     ],
+     "qt": "Assess whether employee share ownership might reduce labour turnover for a business such as Lush."
     },
     {
      "q": 5,
@@ -9475,7 +13350,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2022",
      "from": 19,
-     "to": 23
+     "to": 23,
+     "ex": [
+      19,
+      21
+     ],
+     "th": [
+      22,
+      22
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 6,
@@ -9485,7 +13369,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2024",
      "from": 24,
-     "to": 27
+     "to": 27,
+     "ex": [
+      24,
+      25
+     ],
+     "th": [
+      26,
+      26
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 7,
@@ -9495,7 +13388,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2022",
      "from": 28,
-     "to": 32
+     "to": 32,
+     "ex": [
+      28,
+      30
+     ],
+     "th": [
+      31,
+      31
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 8,
@@ -9505,7 +13407,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2020",
      "from": 33,
-     "to": 39
+     "to": 39,
+     "ex": [
+      33,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 9,
@@ -9515,7 +13426,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2025",
      "from": 40,
-     "to": 43
+     "to": 43,
+     "ex": [
+      40,
+      41
+     ],
+     "th": [
+      42,
+      42
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 10,
@@ -9525,7 +13445,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2026",
      "from": 44,
-     "to": 47
+     "to": 47,
+     "ex": [
+      44,
+      45
+     ],
+     "th": [
+      46,
+      46
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 11,
@@ -9535,7 +13464,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "June 2022",
      "from": 48,
-     "to": 52
+     "to": 52,
+     "ex": [
+      48,
+      50
+     ],
+     "th": [
+      51,
+      51
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 12,
@@ -9545,7 +13483,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2023",
      "from": 53,
-     "to": 56
+     "to": 56,
+     "ex": [
+      53,
+      54
+     ],
+     "th": [
+      55,
+      55
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 13,
@@ -9555,7 +13502,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "June 2024",
      "from": 57,
-     "to": 60
+     "to": 60,
+     "ex": [
+      57,
+      58
+     ],
+     "th": [
+      59,
+      59
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 14,
@@ -9565,7 +13521,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "June 2021",
      "from": 61,
-     "to": 64
+     "to": 64,
+     "ex": [
+      61,
+      62
+     ],
+     "th": [
+      63,
+      63
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 15,
@@ -9575,7 +13540,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Oct 2023",
      "from": 65,
-     "to": 69
+     "to": 69,
+     "ex": [
+      65,
+      67
+     ],
+     "th": [
+      68,
+      68
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 16,
@@ -9585,7 +13559,16 @@ window.HUB_DATA.revision = {
      "cw": "Calculate",
      "series": "Jan 2025",
      "from": 70,
-     "to": 73
+     "to": 73,
+     "ex": [
+      70,
+      71
+     ],
+     "th": [
+      72,
+      72
+     ],
+     "qt": "You are advised to show your working."
     },
     {
      "q": 17,
@@ -9595,7 +13578,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2026",
      "from": 74,
-     "to": 77
+     "to": 77,
+     "ex": [
+      74,
+      75
+     ],
+     "th": [
+      76,
+      76
+     ],
+     "qt": "Discuss how using labour turnover calculations can help with recruitment decisions at Mars."
     },
     {
      "q": 18,
@@ -9605,7 +13597,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2020",
      "from": 78,
-     "to": 84
+     "to": 84,
+     "ex": [
+      78,
+      82
+     ],
+     "th": [
+      83,
+      83
+     ],
+     "qt": "Discuss the possible benefits for Kellogg's of operating the summer hours scheme."
     },
     {
      "q": 19,
@@ -9615,7 +13616,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 85,
-     "to": 89
+     "to": 89,
+     "ex": [
+      85,
+      86
+     ],
+     "th": [
+      87,
+      87
+     ],
+     "qt": "Using the data in Extracts G and H, evaluate Pandora's strategic decision to focus its core business on selling bracelets and charms."
     },
     {
      "q": 20,
@@ -9625,7 +13635,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2024",
      "from": 90,
-     "to": 92
+     "to": 92,
+     "ex": [
+      90,
+      90
+     ],
+     "th": [
+      91,
+      91
+     ],
+     "qt": "Using the data in Extracts G and H, evaluate ASOS' survival plan to improve its financial position."
     },
     {
      "q": 21,
@@ -9635,7 +13654,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2021",
      "from": 93,
-     "to": 96
+     "to": 96,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      94
+     ],
+     "qt": "Evaluate the effectiveness of this strategy to increase productivity and employee retention for a business, such as Richer Sounds."
     },
     {
      "q": 22,
@@ -9645,7 +13673,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2025",
      "from": 97,
-     "to": 99
+     "to": 99,
+     "ex": [
+      97,
+      97
+     ],
+     "th": [
+      98,
+      98
+     ],
+     "qt": "Evaluate the effect on employee/partner retention if JLP does not pay a bonus to its employees/partners in 2023."
     },
     {
      "q": 23,
@@ -9655,7 +13692,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2025",
      "from": 100,
-     "to": 103
+     "to": 103,
+     "ex": [
+      100,
+      100
+     ],
+     "th": [
+      101,
+      101
+     ],
+     "qt": "Evaluate the effectiveness of employee consultation strategies to increase productivity for a business such as the Mears Group."
     },
     {
      "q": 24,
@@ -9665,7 +13711,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2022",
      "from": 104,
-     "to": 106
+     "to": 106,
+     "ex": [
+      104,
+      104
+     ],
+     "th": [
+      105,
+      105
+     ],
+     "qt": "Evaluate the importance of financial rewards to recruit and retain employees for a business such as Levi's."
     },
     {
      "q": 25,
@@ -9675,7 +13730,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 107,
-     "to": 110
+     "to": 110,
+     "ex": [
+      107,
+      107
+     ],
+     "th": [
+      108,
+      108
+     ],
+     "qt": "Evaluate whether a business such as Microsoft Japan should permanently introduce a four-day working week to increase labour productivity."
     },
     {
      "q": 26,
@@ -9685,7 +13749,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 111,
-     "to": 114
+     "to": 114,
+     "ex": [
+      111,
+      112
+     ],
+     "th": [
+      113,
+      113
+     ],
+     "qt": "Evaluate whether Netflix should fund its expansion by using long-term loans."
     },
     {
      "q": 27,
@@ -9695,7 +13768,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2026",
      "from": 115,
-     "to": 117
+     "to": 117,
+     "ex": [
+      115,
+      115
+     ],
+     "th": [
+      116,
+      116
+     ],
+     "qt": "Using liquidity ratios, evaluate whether Ralph Lauren should expand by opening more stores."
     },
     {
      "q": 28,
@@ -9705,7 +13787,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "June 2023",
      "from": 118,
-     "to": 119
+     "to": 119,
+     "ex": [
+      118,
+      117
+     ],
+     "th": [
+      118,
+      118
+     ],
+     "qt": "Explain one reason why shareholders might be interested in the financial statements of Lush."
     },
     {
      "q": 29,
@@ -9715,11 +13806,21 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 120,
-     "to": 126
+     "to": 126,
+     "ex": [
+      120,
+      124
+     ],
+     "th": [
+      125,
+      125
+     ],
+     "qt": "Using Extract E, assess the financial performance of Kellogg's in 2017."
     }
    ],
    "unit": 3,
-   "label": "3.3.5 Assessing competitiveness"
+   "label": "3.3.5 Assessing competitiveness",
+   "mpm": 1.2
   },
   {
    "id": "u3chg",
@@ -9739,7 +13840,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 3,
-     "to": 7
+     "to": 7,
+     "ex": [
+      3,
+      5
+     ],
+     "th": [
+      6,
+      6
+     ],
+     "qt": "Assess the extent to which contingency planning might have reduced the risk of an IT systems failure for a business such as BA."
     },
     {
      "q": 2,
@@ -9749,7 +13859,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2025",
      "from": 8,
-     "to": 11
+     "to": 11,
+     "ex": [
+      8,
+      9
+     ],
+     "th": [
+      10,
+      10
+     ],
+     "qt": "Assess the extent to which the use of a risk assessment might have avoided the loss of key staff at Tesla."
     },
     {
      "q": 3,
@@ -9759,7 +13878,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 12,
-     "to": 16
+     "to": 16,
+     "ex": [
+      12,
+      14
+     ],
+     "th": [
+      15,
+      15
+     ],
+     "qt": "Assess the importance of succession planning for Pets at Home."
     },
     {
      "q": 4,
@@ -9769,7 +13897,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 17,
-     "to": 21
+     "to": 21,
+     "ex": [
+      17,
+      19
+     ],
+     "th": [
+      20,
+      20
+     ],
+     "qt": "Assess the importance of transformative leadership to Patagonia's long-term success."
     },
     {
      "q": 5,
@@ -9779,7 +13916,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2020",
      "from": 22,
-     "to": 28
+     "to": 28,
+     "ex": [
+      22,
+      26
+     ],
+     "th": [
+      27,
+      27
+     ],
+     "qt": "Using the data in Extracts B and C, discuss the importance of change in the senior leadership for Burberry's success."
     },
     {
      "q": 6,
@@ -9789,7 +13935,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2021",
      "from": 29,
-     "to": 33
+     "to": 33,
+     "ex": [
+      29,
+      30
+     ],
+     "th": [
+      31,
+      31
+     ],
+     "qt": "Evaluate the extent to which the transformative leadership of Dave Lewis was the main reason for Tesco's improved financial position."
     },
     {
      "q": 7,
@@ -9799,7 +13954,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2020",
      "from": 34,
-     "to": 36
+     "to": 36,
+     "ex": [
+      34,
+      34
+     ],
+     "th": [
+      35,
+      35
+     ],
+     "qt": "Evaluate the extent to which succession planning can reduce risk for a business such as Alibaba."
     },
     {
      "q": 8,
@@ -9809,7 +13973,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2023",
      "from": 37,
-     "to": 39
+     "to": 39,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Evaluate the extent to which there might be resistance to change at Disney."
     },
     {
      "q": 9,
@@ -9819,7 +13992,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2024",
      "from": 40,
-     "to": 42
+     "to": 42,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "Evaluate the likely benefits of contingency planning for a business such as IKEA."
     },
     {
      "q": 10,
@@ -9829,7 +14011,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2026",
      "from": 43,
-     "to": 45
+     "to": 45,
+     "ex": [
+      43,
+      43
+     ],
+     "th": [
+      44,
+      44
+     ],
+     "qt": "Evaluate the extent to which contingency planning might have reduced the impact of an IT systems failure for Asda."
     },
     {
      "q": 11,
@@ -9839,11 +14030,21 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 46,
-     "to": 51
+     "to": 51,
+     "ex": [
+      46,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Assess the benefits of implementing a succession plan at LVMH."
     }
    ],
    "unit": 3,
-   "label": "3.3.6 Managing change"
+   "label": "3.3.6 Managing change",
+   "mpm": 1.2
   },
   {
    "id": "u4glob",
@@ -9864,7 +14065,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 4,
-     "to": 7
+     "to": 7,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      6
+     ],
+     "qt": "Assess the benefits for Australian businesses of membership of ECTA."
     },
     {
      "q": 2,
@@ -9874,7 +14084,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2024",
      "from": 8,
-     "to": 11
+     "to": 11,
+     "ex": [
+      8,
+      8
+     ],
+     "th": [
+      9,
+      10
+     ],
+     "qt": "Assess the benefits for Valio of being in the EU trading bloc."
     },
     {
      "q": 3,
@@ -9884,7 +14103,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 12,
-     "to": 15
+     "to": 15,
+     "ex": [
+      12,
+      12
+     ],
+     "th": [
+      13,
+      14
+     ],
+     "qt": "Chile is a member of several trading blocs and has signed Free Trade Agreements with many countries such as the US. Assess the impact these agreements may have on Chilean businesses."
     },
     {
      "q": 4,
@@ -9894,7 +14122,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 16,
-     "to": 20
+     "to": 20,
+     "ex": [
+      16,
+      17
+     ],
+     "th": [
+      18,
+      19
+     ],
+     "qt": "Assess the implications for Alaska of specialising in seafood."
     },
     {
      "q": 5,
@@ -9904,7 +14141,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2025",
      "from": 21,
-     "to": 24
+     "to": 24,
+     "ex": [
+      21,
+      21
+     ],
+     "th": [
+      22,
+      23
+     ],
+     "qt": "Assess the implications of specialisation for an emerging economy such as Indonesia."
     },
     {
      "q": 6,
@@ -9914,7 +14160,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 25,
-     "to": 29
+     "to": 29,
+     "ex": [
+      25,
+      26
+     ],
+     "th": [
+      27,
+      28
+     ],
+     "qt": "Assess the importance of increased investment flows (FDI) to increased globalisation."
     },
     {
      "q": 7,
@@ -9924,7 +14179,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 30,
-     "to": 33
+     "to": 33,
+     "ex": [
+      30,
+      30
+     ],
+     "th": [
+      31,
+      32
+     ],
+     "qt": "Assess the importance of trade liberalisation in increased globalisation."
     },
     {
      "q": 8,
@@ -9934,7 +14198,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 34,
-     "to": 38
+     "to": 38,
+     "ex": [
+      34,
+      35
+     ],
+     "th": [
+      36,
+      37
+     ],
+     "qt": "Assess the likely impact of membership of the ASEAN trade bloc on Vietnamese businesses."
     },
     {
      "q": 9,
@@ -9944,7 +14217,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 39,
-     "to": 42
+     "to": 42,
+     "ex": [
+      39,
+      39
+     ],
+     "th": [
+      40,
+      41
+     ],
+     "qt": "Assess the possible impact on businesses in countries such as Thailand and Vietnam from their membership of a trading bloc."
     },
     {
      "q": 10,
@@ -9954,7 +14236,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 43,
-     "to": 47
+     "to": 47,
+     "ex": [
+      43,
+      44
+     ],
+     "th": [
+      45,
+      46
+     ],
+     "qt": "Assess the role of reduced costs of transport and communication in increasing globalisation."
     },
     {
      "q": 11,
@@ -9964,7 +14255,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 48,
-     "to": 51
+     "to": 51,
+     "ex": [
+      48,
+      48
+     ],
+     "th": [
+      49,
+      50
+     ],
+     "qt": "Assess the role of the World Trade Organisation (WTO) in increasing trade liberalisation."
     },
     {
      "q": 12,
@@ -9974,7 +14274,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2026",
      "from": 52,
-     "to": 55
+     "to": 55,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      54
+     ],
+     "qt": "Assess the role of the WTO in trade liberalisation."
     },
     {
      "q": 13,
@@ -9984,7 +14293,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2023",
      "from": 56,
-     "to": 59
+     "to": 59,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      58
+     ],
+     "qt": "Using Extract A, calculate to two decimal places the GDP per capita of Senegal in 2021."
     },
     {
      "q": 14,
@@ -9994,7 +14312,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2025",
      "from": 60,
-     "to": 63
+     "to": 63,
+     "ex": [
+      60,
+      60
+     ],
+     "th": [
+      61,
+      62
+     ],
+     "qt": "Using Extract A, calculate the number of Indonesians under the age of 15 in 2022."
     },
     {
      "q": 15,
@@ -10004,7 +14331,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2026",
      "from": 64,
-     "to": 67
+     "to": 67,
+     "ex": [
+      64,
+      64
+     ],
+     "th": [
+      65,
+      66
+     ],
+     "qt": "Using Extract A, calculate to two decimal places the percentage increase in GDP between 2024 and 2025. You are advised to show your working."
     },
     {
      "q": 16,
@@ -10014,7 +14350,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2022",
      "from": 68,
-     "to": 71
+     "to": 71,
+     "ex": [
+      68,
+      68
+     ],
+     "th": [
+      69,
+      70
+     ],
+     "qt": "Using Extract A, calculate to two decimal places the GDP per capita of Thailand."
     },
     {
      "q": 17,
@@ -10024,7 +14369,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2023",
      "from": 72,
-     "to": 74
+     "to": 74,
+     "ex": [
+      72,
+      72
+     ],
+     "th": [
+      73,
+      73
+     ],
+     "qt": "Using Extract A, calculate to two decimal places the GDP per capita of Chile."
     },
     {
      "q": 18,
@@ -10034,7 +14388,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2025",
      "from": 75,
-     "to": 78
+     "to": 78,
+     "ex": [
+      75,
+      75
+     ],
+     "th": [
+      76,
+      77
+     ],
+     "qt": "Using Extract A, calculate to two decimal places the GDP per capita of Chile."
     },
     {
      "q": 19,
@@ -10044,7 +14407,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Oct 2024",
      "from": 79,
-     "to": 83
+     "to": 83,
+     "ex": [
+      79,
+      80
+     ],
+     "th": [
+      81,
+      82
+     ],
+     "qt": "Construct a supply and demand diagram to show the effect on the market for wheat in Turkey following the introduction of the tariff as described in Extract A."
     },
     {
      "q": 20,
@@ -10054,7 +14426,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "June 2021",
      "from": 84,
-     "to": 88
+     "to": 88,
+     "ex": [
+      84,
+      85
+     ],
+     "th": [
+      86,
+      87
+     ],
+     "qt": "Construct a supply and demand diagram to show the market for Alaskan seafood in China after the 25% tariff was imposed by China."
     },
     {
      "q": 21,
@@ -10064,7 +14445,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2022",
      "from": 89,
-     "to": 92
+     "to": 92,
+     "ex": [
+      89,
+      89
+     ],
+     "th": [
+      90,
+      91
+     ],
+     "qt": "Discuss the benefits for the EU fishing industry from receiving subsidies."
     },
     {
      "q": 22,
@@ -10074,7 +14464,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2022",
      "from": 93,
-     "to": 96
+     "to": 96,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      95
+     ],
+     "qt": "Discuss the extent to which economic growth in a country such as Vietnam may have caused its employment patterns to change."
     },
     {
      "q": 23,
@@ -10084,7 +14483,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2020",
      "from": 97,
-     "to": 101
+     "to": 101,
+     "ex": [
+      97,
+      98
+     ],
+     "th": [
+      99,
+      100
+     ],
+     "qt": "Discuss the importance of foreign direct investment (FDI) to the growth of businesses in ASEAN."
     },
     {
      "q": 24,
@@ -10094,7 +14502,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2023",
      "from": 102,
-     "to": 105
+     "to": 105,
+     "ex": [
+      102,
+      102
+     ],
+     "th": [
+      103,
+      104
+     ],
+     "qt": "Discuss the usefulness of GDP as an indicator of growth."
     },
     {
      "q": 25,
@@ -10104,7 +14521,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2024",
      "from": 106,
-     "to": 110
+     "to": 110,
+     "ex": [
+      106,
+      107
+     ],
+     "th": [
+      108,
+      109
+     ],
+     "qt": "Discuss the usefulness of HDI as an indicator of growth."
     },
     {
      "q": 26,
@@ -10114,7 +14540,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2021",
      "from": 111,
-     "to": 115
+     "to": 115,
+     "ex": [
+      111,
+      112
+     ],
+     "th": [
+      113,
+      114
+     ],
+     "qt": "Discuss the usefulness of the Human Development Index (HDI) as an indicator of a growing economy."
     },
     {
      "q": 27,
@@ -10124,7 +14559,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2024",
      "from": 116,
-     "to": 119
+     "to": 119,
+     "ex": [
+      116,
+      116
+     ],
+     "th": [
+      117,
+      117
+     ],
+     "qt": "Evaluate the impact on businesses of increased globalisation."
     },
     {
      "q": 28,
@@ -10134,7 +14578,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2022",
      "from": 120,
-     "to": 123
+     "to": 123,
+     "ex": [
+      120,
+      120
+     ],
+     "th": [
+      121,
+      121
+     ],
+     "qt": "Evaluate the impact on global businesses from increased protectionism."
     },
     {
      "q": 29,
@@ -10144,7 +14597,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2023",
      "from": 124,
-     "to": 127
+     "to": 127,
+     "ex": [
+      124,
+      124
+     ],
+     "th": [
+      125,
+      125
+     ],
+     "qt": "Evaluate the implications for non-Asian businesses of the growing economic power of Asia."
     },
     {
      "q": 30,
@@ -10154,7 +14616,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "June 2022",
      "from": 128,
-     "to": 131
+     "to": 131,
+     "ex": [
+      128,
+      128
+     ],
+     "th": [
+      129,
+      130
+     ],
+     "qt": "Explain one advantage for Thailand of specialising in the production of rubber."
     },
     {
      "q": 31,
@@ -10164,7 +14635,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2023",
      "from": 132,
-     "to": 135
+     "to": 135,
+     "ex": [
+      132,
+      132
+     ],
+     "th": [
+      133,
+      134
+     ],
+     "qt": "Explain one advantage for an African country, such as Senegal, of being a member of the African Continental Free Trade Area (AfCFTA)."
     },
     {
      "q": 32,
@@ -10174,7 +14654,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2021",
      "from": 136,
-     "to": 139
+     "to": 139,
+     "ex": [
+      136,
+      136
+     ],
+     "th": [
+      137,
+      138
+     ],
+     "qt": "Australia is a developed economy. Explain one characteristic of a developed economy."
     },
     {
      "q": 33,
@@ -10184,7 +14673,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2021",
      "from": 140,
-     "to": 144
+     "to": 144,
+     "ex": [
+      140,
+      141
+     ],
+     "th": [
+      142,
+      143
+     ],
+     "qt": "Explain one characteristic of an emerging economy such as Brazil."
     },
     {
      "q": 34,
@@ -10194,7 +14692,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "June 2025",
      "from": 145,
-     "to": 148
+     "to": 148,
+     "ex": [
+      145,
+      145
+     ],
+     "th": [
+      146,
+      147
+     ],
+     "qt": "Explain one characteristic of an emerging economy such as Chile."
     },
     {
      "q": 35,
@@ -10204,7 +14711,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2022",
      "from": 149,
-     "to": 152
+     "to": 152,
+     "ex": [
+      149,
+      149
+     ],
+     "th": [
+      150,
+      151
+     ],
+     "qt": "Explain one disadvantage for Turkey of specialising in the growing of hazelnuts."
     },
     {
      "q": 36,
@@ -10214,7 +14730,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2026",
      "from": 153,
-     "to": 156
+     "to": 156,
+     "ex": [
+      153,
+      153
+     ],
+     "th": [
+      154,
+      155
+     ],
+     "qt": "Explain one disadvantage of using GDP as a measure of growth."
     },
     {
      "q": 37,
@@ -10224,7 +14749,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2024",
      "from": 157,
-     "to": 161
+     "to": 161,
+     "ex": [
+      157,
+      158
+     ],
+     "th": [
+      159,
+      160
+     ],
+     "qt": "Explain one possible disadvantage for Turkey of reintroducing the tariff on imported wheat."
     },
     {
      "q": 38,
@@ -10234,9 +14768,19 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2022",
      "from": 162,
-     "to": 165
+     "to": 165,
+     "ex": [
+      162,
+      162
+     ],
+     "th": [
+      163,
+      164
+     ],
+     "qt": "Assess how economic growth in developing economies may affect the trade opportunities for European businesses."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u4exp",
@@ -10257,7 +14801,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 4,
-     "to": 7
+     "to": 7,
+     "ex": [
+      4,
+      4
+     ],
+     "th": [
+      5,
+      6
+     ],
+     "qt": "Assess the importance of the likely return on investment for a business when choosing a production location."
     },
     {
      "q": 2,
@@ -10267,7 +14820,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2024",
      "from": 8,
-     "to": 11
+     "to": 11,
+     "ex": [
+      8,
+      8
+     ],
+     "th": [
+      9,
+      10
+     ],
+     "qt": "Assess the advantages of inorganic growth for a global business such as Valio."
     },
     {
      "q": 3,
@@ -10277,7 +14839,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2023",
      "from": 12,
-     "to": 15
+     "to": 15,
+     "ex": [
+      12,
+      12
+     ],
+     "th": [
+      13,
+      14
+     ],
+     "qt": "Assess the advantages of outsourcing for a business wanting to improve cost competitiveness."
     },
     {
      "q": 4,
@@ -10287,7 +14858,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 16,
-     "to": 20
+     "to": 20,
+     "ex": [
+      16,
+      17
+     ],
+     "th": [
+      18,
+      19
+     ],
+     "qt": "Assess the importance of exchange rates for a global business based in Turkey."
     },
     {
      "q": 5,
@@ -10297,7 +14877,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2021",
      "from": 21,
-     "to": 25
+     "to": 25,
+     "ex": [
+      21,
+      22
+     ],
+     "th": [
+      23,
+      24
+     ],
+     "qt": "Assess the importance of government incentives for an international business when choosing a production location."
     },
     {
      "q": 6,
@@ -10307,7 +14896,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2021",
      "from": 26,
-     "to": 30
+     "to": 30,
+     "ex": [
+      26,
+      27
+     ],
+     "th": [
+      28,
+      29
+     ],
+     "qt": "Assess the importance of infrastructure, in an area such as Alaska, when a business is choosing a production location."
     },
     {
      "q": 7,
@@ -10317,7 +14915,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2023",
      "from": 31,
-     "to": 34
+     "to": 34,
+     "ex": [
+      31,
+      31
+     ],
+     "th": [
+      32,
+      33
+     ],
+     "qt": "Assess the importance of political stability in a country when choosing a production location."
     },
     {
      "q": 8,
@@ -10327,7 +14934,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2020",
      "from": 35,
-     "to": 39
+     "to": 39,
+     "ex": [
+      35,
+      36
+     ],
+     "th": [
+      37,
+      38
+     ],
+     "qt": "Assess the importance of skills and availability of the labour force for a business when choosing a production location."
     },
     {
      "q": 9,
@@ -10337,7 +14953,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2021",
      "from": 40,
-     "to": 43
+     "to": 43,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      42
+     ],
+     "qt": "Assess the importance of the ease of doing business in a country, such as Vietnam, when choosing a production location."
     },
     {
      "q": 10,
@@ -10347,7 +14972,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "June 2025",
      "from": 44,
-     "to": 47
+     "to": 47,
+     "ex": [
+      44,
+      44
+     ],
+     "th": [
+      45,
+      46
+     ],
+     "qt": "Assess the importance of the ease of doing business for a business such as Krispy Kreme when entering a new market."
     },
     {
      "q": 11,
@@ -10357,7 +14991,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "June 2023",
      "from": 48,
-     "to": 50
+     "to": 50,
+     "ex": [
+      48,
+      48
+     ],
+     "th": [
+      49,
+      49
+     ],
+     "qt": "Using Extract A calculate, to two decimal places, the percentage decrease in Netflix subscribers in 2022."
     },
     {
      "q": 12,
@@ -10367,7 +15010,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Oct 2023",
      "from": 51,
-     "to": 54
+     "to": 54,
+     "ex": [
+      51,
+      51
+     ],
+     "th": [
+      52,
+      53
+     ],
+     "qt": "Using Extract A calculate, to two decimal places, the percentage decrease in Netflix subscribers in 2022."
     },
     {
      "q": 13,
@@ -10377,7 +15029,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Oct 2021",
      "from": 55,
-     "to": 58
+     "to": 58,
+     "ex": [
+      55,
+      55
+     ],
+     "th": [
+      56,
+      57
+     ],
+     "qt": "Construct a supply and demand diagram to show the likely impact of increased coal use on the market for Australian coal."
     },
     {
      "q": 14,
@@ -10387,7 +15048,16 @@ window.HUB_DATA.revision = {
      "cw": "Construct",
      "series": "Oct 2022",
      "from": 59,
-     "to": 62
+     "to": 62,
+     "ex": [
+      59,
+      59
+     ],
+     "th": [
+      60,
+      61
+     ],
+     "qt": "Construct a supply and demand diagram to show the impact on the global market for hazelnuts after the events described in Extract A."
     },
     {
      "q": 15,
@@ -10397,7 +15067,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2024",
      "from": 63,
-     "to": 66
+     "to": 66,
+     "ex": [
+      63,
+      63
+     ],
+     "th": [
+      64,
+      65
+     ],
+     "qt": "Discuss the benefits for a global business that come from extending the product life cycle of its products by entering a new overseas market."
     },
     {
      "q": 16,
@@ -10407,7 +15086,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2023",
      "from": 67,
-     "to": 70
+     "to": 70,
+     "ex": [
+      67,
+      67
+     ],
+     "th": [
+      68,
+      69
+     ],
+     "qt": "Discuss the benefits of a merger for a business such as HBO in a saturated market."
     },
     {
      "q": 17,
@@ -10417,7 +15105,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2025",
      "from": 71,
-     "to": 74
+     "to": 74,
+     "ex": [
+      71,
+      71
+     ],
+     "th": [
+      72,
+      73
+     ],
+     "qt": "Discuss the benefits of forming a joint venture for a global business such as Hyundai."
     },
     {
      "q": 18,
@@ -10427,7 +15124,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2026",
      "from": 75,
-     "to": 78
+     "to": 78,
+     "ex": [
+      75,
+      75
+     ],
+     "th": [
+      76,
+      77
+     ],
+     "qt": "Discuss the likely benefits of inorganic growth for a business such as Nissin Foods wanting to enter the Australian market."
     },
     {
      "q": 19,
@@ -10437,7 +15143,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Jan 2022",
      "from": 79,
-     "to": 83
+     "to": 83,
+     "ex": [
+      79,
+      80
+     ],
+     "th": [
+      81,
+      82
+     ],
+     "qt": "Discuss the likely benefits to Maxion Wheels of a joint venture with Dongfeng."
     },
     {
      "q": 20,
@@ -10447,7 +15162,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2021",
      "from": 84,
-     "to": 87
+     "to": 87,
+     "ex": [
+      84,
+      84
+     ],
+     "th": [
+      85,
+      85
+     ],
+     "qt": "Evaluate whether inorganic growth is always beneficial to a global business such as a car manufacturer."
     },
     {
      "q": 21,
@@ -10457,7 +15181,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2021",
      "from": 88,
-     "to": 92
+     "to": 92,
+     "ex": [
+      88,
+      88
+     ],
+     "th": [
+      89,
+      90
+     ],
+     "qt": "Evaluate the impact of movements in exchange rates on international businesses."
     },
     {
      "q": 22,
@@ -10467,7 +15200,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2026",
      "from": 93,
-     "to": 96
+     "to": 96,
+     "ex": [
+      93,
+      93
+     ],
+     "th": [
+      94,
+      94
+     ],
+     "qt": "Evaluate the impact on international businesses of movements in exchange rates."
     },
     {
      "q": 23,
@@ -10477,7 +15219,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2021",
      "from": 97,
-     "to": 100
+     "to": 100,
+     "ex": [
+      97,
+      97
+     ],
+     "th": [
+      98,
+      98
+     ],
+     "qt": "Evaluate the potential impact of skill shortages on the international competitiveness of businesses in a country such as Hungary."
     },
     {
      "q": 24,
@@ -10487,7 +15238,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2024",
      "from": 101,
-     "to": 104
+     "to": 104,
+     "ex": [
+      101,
+      101
+     ],
+     "th": [
+      102,
+      102
+     ],
+     "qt": "Evaluate whether a skills shortage is the most limiting factor on international competitiveness."
     },
     {
      "q": 25,
@@ -10497,7 +15257,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2026",
      "from": 105,
-     "to": 108
+     "to": 108,
+     "ex": [
+      105,
+      105
+     ],
+     "th": [
+      106,
+      106
+     ],
+     "qt": "Evaluate whether economies of scale are necessary for an international business to succeed."
     },
     {
      "q": 26,
@@ -10507,7 +15276,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2025",
      "from": 109,
-     "to": 112
+     "to": 112,
+     "ex": [
+      109,
+      109
+     ],
+     "th": [
+      110,
+      110
+     ],
+     "qt": "Evaluate whether organic or inorganic growth is the best way for a global business to expand."
     },
     {
      "q": 27,
@@ -10517,7 +15295,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2022",
      "from": 113,
-     "to": 116
+     "to": 116,
+     "ex": [
+      113,
+      113
+     ],
+     "th": [
+      114,
+      114
+     ],
+     "qt": "Evaluate whether push or pull factors are more important for an international business when deciding where to locate."
     },
     {
      "q": 28,
@@ -10527,7 +15314,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2022",
      "from": 117,
-     "to": 121
+     "to": 121,
+     "ex": [
+      117,
+      118
+     ],
+     "th": [
+      119,
+      120
+     ],
+     "qt": "Explain one advantage of inorganic growth for a global business such as Maxion Wheels."
     },
     {
      "q": 29,
@@ -10537,7 +15333,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2023",
      "from": 122,
-     "to": 125
+     "to": 125,
+     "ex": [
+      122,
+      122
+     ],
+     "th": [
+      123,
+      124
+     ],
+     "qt": "Explain one disadvantage for a business of operating in a saturated market."
     },
     {
      "q": 30,
@@ -10547,7 +15352,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "June 2024",
      "from": 126,
-     "to": 129
+     "to": 129,
+     "ex": [
+      126,
+      126
+     ],
+     "th": [
+      127,
+      128
+     ],
+     "qt": "Explain one push factor that may have caused Valio to expand overseas."
     },
     {
      "q": 31,
@@ -10557,7 +15371,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Oct 2020",
      "from": 130,
-     "to": 134
+     "to": 134,
+     "ex": [
+      130,
+      131
+     ],
+     "th": [
+      132,
+      133
+     ],
+     "qt": "Explain one reason why a European business might want to trade with countries in ASEAN."
     },
     {
      "q": 32,
@@ -10567,9 +15390,19 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 135,
-     "to": 138
+     "to": 138,
+     "ex": [
+      135,
+      135
+     ],
+     "th": [
+      136,
+      137
+     ],
+     "qt": "Assess the importance of exchange rates for a global business when considering entering a market such as Kenya."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u4mkt",
@@ -10590,7 +15423,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2022",
      "from": 3,
-     "to": 7
+     "to": 7,
+     "ex": [
+      3,
+      4
+     ],
+     "th": [
+      5,
+      6
+     ],
+     "qt": "Using Extract C, calculate to two decimal places the gross profit margin of Maxion Wheels."
     },
     {
      "q": 2,
@@ -10600,7 +15442,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2023",
      "from": 8,
-     "to": 11
+     "to": 11,
+     "ex": [
+      8,
+      8
+     ],
+     "th": [
+      9,
+      9
+     ],
+     "qt": "Evaluate the benefits for a business of operating in a global niche market."
     },
     {
      "q": 3,
@@ -10610,7 +15461,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2024",
      "from": 12,
-     "to": 15
+     "to": 15,
+     "ex": [
+      12,
+      12
+     ],
+     "th": [
+      13,
+      13
+     ],
+     "qt": "Evaluate the benefits for a business of operating in a global niche market."
     },
     {
      "q": 4,
@@ -10620,7 +15480,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2022",
      "from": 16,
-     "to": 19
+     "to": 19,
+     "ex": [
+      16,
+      16
+     ],
+     "th": [
+      17,
+      17
+     ],
+     "qt": "Evaluate the extent to which a global business will benefit from adapting to local tastes and preferences."
     },
     {
      "q": 5,
@@ -10630,7 +15499,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2022",
      "from": 20,
-     "to": 23
+     "to": 23,
+     "ex": [
+      20,
+      20
+     ],
+     "th": [
+      21,
+      21
+     ],
+     "qt": ". Evaluate the extent to which the marketing mix may need to be adapted for a global niche product such as Halo Top."
     },
     {
      "q": 6,
@@ -10640,7 +15518,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2024",
      "from": 24,
-     "to": 27
+     "to": 27,
+     "ex": [
+      24,
+      24
+     ],
+     "th": [
+      25,
+      25
+     ],
+     "qt": "Evaluate the importance of place in the global marketing strategy of a business such as Starbucks."
     },
     {
      "q": 7,
@@ -10650,7 +15537,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2025",
      "from": 28,
-     "to": 31
+     "to": 31,
+     "ex": [
+      28,
+      28
+     ],
+     "th": [
+      29,
+      29
+     ],
+     "qt": "Evaluate the usefulness of Ansoff's matrix to a global business when making marketing decisions."
     },
     {
      "q": 8,
@@ -10660,7 +15556,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 32,
-     "to": 35
+     "to": 35,
+     "ex": [
+      32,
+      32
+     ],
+     "th": [
+      33,
+      33
+     ],
+     "qt": "Evaluate the usefulness of Ansoff's matrix for a business such as Harley-Davidson, when developing a global marketing strategy."
     },
     {
      "q": 9,
@@ -10670,7 +15575,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2022",
      "from": 36,
-     "to": 39
+     "to": 39,
+     "ex": [
+      36,
+      36
+     ],
+     "th": [
+      37,
+      37
+     ],
+     "qt": "Evaluate the usefulness of Porter's five forces for a global business such as Glovo, when assessing potential markets."
     },
     {
      "q": 10,
@@ -10680,7 +15594,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2023",
      "from": 40,
-     "to": 43
+     "to": 43,
+     "ex": [
+      40,
+      40
+     ],
+     "th": [
+      41,
+      41
+     ],
+     "qt": "Evaluate the usefulness of Porter's matrix to a business considering entry into the Vietnamese cosmetics market."
     },
     {
      "q": 11,
@@ -10690,7 +15613,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2020",
      "from": 44,
-     "to": 47
+     "to": 47,
+     "ex": [
+      44,
+      44
+     ],
+     "th": [
+      45,
+      45
+     ],
+     "qt": "Evaluate whether adapting to local preferences is the best way to build a global brand."
     },
     {
      "q": 12,
@@ -10700,7 +15632,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2025",
      "from": 48,
-     "to": 51
+     "to": 51,
+     "ex": [
+      48,
+      48
+     ],
+     "th": [
+      49,
+      49
+     ],
+     "qt": "Evaluate whether glocalisation is necessary for a global business to be successful."
     },
     {
      "q": 13,
@@ -10710,7 +15651,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2021",
      "from": 52,
-     "to": 55
+     "to": 55,
+     "ex": [
+      52,
+      52
+     ],
+     "th": [
+      53,
+      53
+     ],
+     "qt": "Evaluate whether or not a business benefits by operating in a global niche market."
     },
     {
      "q": 14,
@@ -10720,7 +15670,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2024",
      "from": 56,
-     "to": 59
+     "to": 59,
+     "ex": [
+      56,
+      56
+     ],
+     "th": [
+      57,
+      57
+     ],
+     "qt": "Evaluate whether price or product is the most important component of a global marketing strategy for a business such as Netflix."
     },
     {
      "q": 15,
@@ -10730,7 +15689,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 60,
-     "to": 63
+     "to": 63,
+     "ex": [
+      60,
+      60
+     ],
+     "th": [
+      61,
+      61
+     ],
+     "qt": "Evaluate whether promotion or product is the most important element in the marketing mix for a global business."
     },
     {
      "q": 16,
@@ -10740,9 +15708,19 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2024",
      "from": 64,
-     "to": 67
+     "to": 67,
+     "ex": [
+      64,
+      64
+     ],
+     "th": [
+      65,
+      66
+     ],
+     "qt": "Assess the importance of cultural and social factors in global marketing."
     }
-   ]
+   ],
+   "mpm": 1.2
   },
   {
    "id": "u4mnc",
@@ -10763,7 +15741,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 3,
-     "to": 7
+     "to": 7,
+     "ex": [
+      3,
+      4
+     ],
+     "th": [
+      5,
+      6
+     ],
+     "qt": "Assess the importance of supply chain considerations for a global business such as Maxion Wheels."
     },
     {
      "q": 2,
@@ -10773,7 +15760,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2022",
      "from": 8,
-     "to": 11
+     "to": 11,
+     "ex": [
+      8,
+      8
+     ],
+     "th": [
+      9,
+      10
+     ],
+     "qt": "Assess the possible impact of sustainable policies on a global business such as Epson."
     },
     {
      "q": 3,
@@ -10783,7 +15779,16 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Jan 2022",
      "from": 12,
-     "to": 16
+     "to": 16,
+     "ex": [
+      12,
+      13
+     ],
+     "th": [
+      14,
+      15
+     ],
+     "qt": "Assess the possible impact on the local economy from Maxion Wheels opening a new plant in a location such as Limeira, Brazil."
     },
     {
      "q": 4,
@@ -10793,7 +15798,16 @@ window.HUB_DATA.revision = {
      "cw": "Analyse",
      "series": "Jan 2024",
      "from": 17,
-     "to": 20
+     "to": 20,
+     "ex": [
+      17,
+      17
+     ],
+     "th": [
+      18,
+      19
+     ],
+     "qt": "Using the data in Extract A, calculate the price elasticity of demand (PED) for Reckitt Benckiser's products following the price change in 2022. You are advised to show your working."
     },
     {
      "q": 5,
@@ -10803,7 +15817,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "June 2024",
      "from": 21,
-     "to": 24
+     "to": 24,
+     "ex": [
+      21,
+      21
+     ],
+     "th": [
+      22,
+      23
+     ],
+     "qt": "Discuss the benefits of sustainability for a global business such as Valio."
     },
     {
      "q": 6,
@@ -10813,7 +15836,16 @@ window.HUB_DATA.revision = {
      "cw": "Discuss",
      "series": "Oct 2021",
      "from": 25,
-     "to": 28
+     "to": 28,
+     "ex": [
+      25,
+      25
+     ],
+     "th": [
+      26,
+      27
+     ],
+     "qt": "Discuss the possible impact of increased FDI flows on the national economy of a country such as Vietnam."
     },
     {
      "q": 7,
@@ -10823,7 +15855,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2022",
      "from": 29,
-     "to": 32
+     "to": 32,
+     "ex": [
+      29,
+      29
+     ],
+     "th": [
+      30,
+      30
+     ],
+     "qt": "Evaluate the extent to which the actions of multinational corporations (MNCs) can be controlled."
     },
     {
      "q": 8,
@@ -10833,7 +15874,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "June 2025",
      "from": 33,
-     "to": 36
+     "to": 36,
+     "ex": [
+      33,
+      33
+     ],
+     "th": [
+      34,
+      34
+     ],
+     "qt": "Evaluate whether legal controls are the most effective way to control multinational corporations (MNCs)."
     },
     {
      "q": 9,
@@ -10843,7 +15893,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2023",
      "from": 37,
-     "to": 40
+     "to": 40,
+     "ex": [
+      37,
+      37
+     ],
+     "th": [
+      38,
+      38
+     ],
+     "qt": "Evaluate the impact that MNCs might have on the local economy where they operate."
     },
     {
      "q": 10,
@@ -10853,7 +15912,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Jan 2024",
      "from": 41,
-     "to": 44
+     "to": 44,
+     "ex": [
+      41,
+      41
+     ],
+     "th": [
+      42,
+      42
+     ],
+     "qt": "Evaluate the impact that MNCs might have on the local economy where they operate."
     },
     {
      "q": 11,
@@ -10863,7 +15931,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2023",
      "from": 45,
-     "to": 48
+     "to": 48,
+     "ex": [
+      45,
+      45
+     ],
+     "th": [
+      46,
+      46
+     ],
+     "qt": "Evaluate the importance of business ethics for a global business."
     },
     {
      "q": 12,
@@ -10873,7 +15950,16 @@ window.HUB_DATA.revision = {
      "cw": "Evaluate",
      "series": "Oct 2021",
      "from": 49,
-     "to": 52
+     "to": 52,
+     "ex": [
+      49,
+      49
+     ],
+     "th": [
+      50,
+      50
+     ],
+     "qt": "Evaluate the potential for stakeholder conflict from IKEA's commitment to environmental considerations."
     },
     {
      "q": 13,
@@ -10883,7 +15969,16 @@ window.HUB_DATA.revision = {
      "cw": "Explain",
      "series": "Jan 2025",
      "from": 53,
-     "to": 56
+     "to": 56,
+     "ex": [
+      53,
+      53
+     ],
+     "th": [
+      54,
+      55
+     ],
+     "qt": "Explain one advantage to the Indonesian economy of Foreign Direct Investment (FDI)."
     },
     {
      "q": 14,
@@ -10893,9 +15988,19 @@ window.HUB_DATA.revision = {
      "cw": "Assess",
      "series": "Oct 2024",
      "from": 57,
-     "to": 61
+     "to": 61,
+     "ex": [
+      57,
+      58
+     ],
+     "th": [
+      59,
+      60
+     ],
+     "qt": "Assess the importance of environmental considerations for a global business such as ISKO."
     }
-   ]
+   ],
+   "mpm": 1.2
   }
  ]
 };
