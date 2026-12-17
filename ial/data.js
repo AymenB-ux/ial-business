@@ -4414,8 +4414,550 @@ window.HUB_DATA.sow = [
 
 window.HUB_DATA.revision = {
  "banks": [],
- "guides": [],
- "guidesSoon": true,
+ "guides": [
+  {
+   "id": "ig1",
+   "unit": 1,
+   "title": "Marketing and people",
+   "pages": 61,
+   "intro": {
+    "from": 4,
+    "to": 7
+   },
+   "topics": [
+    {
+     "code": "1.1.1",
+     "title": "The market",
+     "from": 8,
+     "to": 10
+    },
+    {
+     "code": "1.1.2",
+     "title": "Market research",
+     "from": 11,
+     "to": 13
+    },
+    {
+     "code": "1.1.3",
+     "title": "Market positioning",
+     "from": 14,
+     "to": 16
+    },
+    {
+     "code": "1.2.1",
+     "title": "Demand",
+     "from": 17,
+     "to": 19
+    },
+    {
+     "code": "1.2.2",
+     "title": "Supply",
+     "from": 20,
+     "to": 21
+    },
+    {
+     "code": "1.2.3",
+     "title": "Markets and equilibrium",
+     "from": 22,
+     "to": 23
+    },
+    {
+     "code": "1.2.4",
+     "title": "Price elasticity of demand",
+     "from": 24,
+     "to": 25
+    },
+    {
+     "code": "1.2.5",
+     "title": "Income elasticity of demand",
+     "from": 26,
+     "to": 27
+    },
+    {
+     "code": "1.3.1",
+     "title": "Marketing objectives and strategy",
+     "from": 28,
+     "to": 30
+    },
+    {
+     "code": "1.3.2",
+     "title": "Product and service design",
+     "from": 31,
+     "to": 32
+    },
+    {
+     "code": "1.3.3",
+     "title": "Promotion and branding",
+     "from": 33,
+     "to": 34
+    },
+    {
+     "code": "1.3.4",
+     "title": "Pricing strategies",
+     "from": 35,
+     "to": 36
+    },
+    {
+     "code": "1.3.5",
+     "title": "Distribution",
+     "from": 37,
+     "to": 38
+    },
+    {
+     "code": "1.4.1",
+     "title": "Approaches to staffing",
+     "from": 39,
+     "to": 40
+    },
+    {
+     "code": "1.4.2",
+     "title": "Recruitment, selection and training",
+     "from": 41,
+     "to": 42
+    },
+    {
+     "code": "1.4.3",
+     "title": "Organisational design",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "code": "1.4.4",
+     "title": "Motivation in theory and practice",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "code": "1.4.5",
+     "title": "Leadership",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "code": "1.5.1",
+     "title": "The role of an entrepreneur",
+     "from": 52,
+     "to": 53
+    },
+    {
+     "code": "1.5.2",
+     "title": "Entrepreneurial motives and characteristics",
+     "from": 54,
+     "to": 55
+    },
+    {
+     "code": "1.5.3",
+     "title": "Business objectives",
+     "from": 56,
+     "to": 57
+    },
+    {
+     "code": "1.5.4",
+     "title": "Business choices",
+     "from": 58,
+     "to": 59
+    }
+   ],
+   "tail": {
+    "label": "Formula bank and Model and diagram bank",
+    "from": 60,
+    "to": 61
+   }
+  },
+  {
+   "id": "ig2",
+   "unit": 2,
+   "title": "Managing business activities",
+   "pages": 51,
+   "intro": {
+    "from": 3,
+    "to": 6
+   },
+   "topics": [
+    {
+     "code": "2.1.1",
+     "title": "Planning",
+     "from": 7,
+     "to": 8
+    },
+    {
+     "code": "2.1.2",
+     "title": "Internal finance",
+     "from": 9,
+     "to": 10
+    },
+    {
+     "code": "2.1.3",
+     "title": "External finance",
+     "from": 11,
+     "to": 12
+    },
+    {
+     "code": "2.1.4",
+     "title": "Forms of business",
+     "from": 13,
+     "to": 14
+    },
+    {
+     "code": "2.1.5",
+     "title": "Liability",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "code": "2.2.1",
+     "title": "Sales, revenue and costs",
+     "from": 17,
+     "to": 18
+    },
+    {
+     "code": "2.2.2",
+     "title": "Sales forecasting",
+     "from": 19,
+     "to": 20
+    },
+    {
+     "code": "2.2.3",
+     "title": "Break-even",
+     "from": 21,
+     "to": 23
+    },
+    {
+     "code": "2.2.4",
+     "title": "Cash flow",
+     "from": 24,
+     "to": 25
+    },
+    {
+     "code": "2.2.5",
+     "title": "Budgets",
+     "from": 26,
+     "to": 27
+    },
+    {
+     "code": "2.3.1",
+     "title": "Profit",
+     "from": 28,
+     "to": 29
+    },
+    {
+     "code": "2.3.2",
+     "title": "Liquidity",
+     "from": 30,
+     "to": 31
+    },
+    {
+     "code": "2.3.3",
+     "title": "Business failure",
+     "from": 32,
+     "to": 33
+    },
+    {
+     "code": "2.4.1",
+     "title": "Production, productivity and efficiency",
+     "from": 34,
+     "to": 35
+    },
+    {
+     "code": "2.4.2",
+     "title": "Capacity utilisation",
+     "from": 36,
+     "to": 37
+    },
+    {
+     "code": "2.4.3",
+     "title": "Inventory control",
+     "from": 38,
+     "to": 40
+    },
+    {
+     "code": "2.4.4",
+     "title": "Quality management",
+     "from": 41,
+     "to": 42
+    },
+    {
+     "code": "2.5.1",
+     "title": "Economic influences",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "code": "2.5.2",
+     "title": "Legislation",
+     "from": 46,
+     "to": 47
+    },
+    {
+     "code": "2.5.3",
+     "title": "The competitive environment",
+     "from": 48,
+     "to": 49
+    }
+   ],
+   "tail": {
+    "label": "Formula bank and Model and diagram bank",
+    "from": 50,
+    "to": 51
+   }
+  },
+  {
+   "id": "ig3",
+   "unit": 3,
+   "title": "Business decisions and strategy",
+   "pages": 58,
+   "intro": {
+    "from": 4,
+    "to": 7
+   },
+   "topics": [
+    {
+     "code": "3.1.1",
+     "title": "Corporate objectives",
+     "from": 8,
+     "to": 9
+    },
+    {
+     "code": "3.1.2",
+     "title": "Theories of corporate strategy",
+     "from": 10,
+     "to": 12
+    },
+    {
+     "code": "3.1.3",
+     "title": "SWOT analysis",
+     "from": 13,
+     "to": 14
+    },
+    {
+     "code": "3.1.4",
+     "title": "Impact of external influences",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "code": "3.2.1",
+     "title": "Growth",
+     "from": 17,
+     "to": 19
+    },
+    {
+     "code": "3.2.2",
+     "title": "Organic growth",
+     "from": 20,
+     "to": 21
+    },
+    {
+     "code": "3.2.3",
+     "title": "Inorganic growth",
+     "from": 22,
+     "to": 23
+    },
+    {
+     "code": "3.2.4",
+     "title": "Problems arising from growth",
+     "from": 24,
+     "to": 25
+    },
+    {
+     "code": "3.3.1",
+     "title": "Quantitative sales forecasting",
+     "from": 26,
+     "to": 28
+    },
+    {
+     "code": "3.3.2",
+     "title": "Investment appraisal",
+     "from": 29,
+     "to": 31
+    },
+    {
+     "code": "3.3.3",
+     "title": "Decision trees",
+     "from": 32,
+     "to": 33
+    },
+    {
+     "code": "3.3.4",
+     "title": "Critical path analysis",
+     "from": 34,
+     "to": 35
+    },
+    {
+     "code": "3.3.5",
+     "title": "Contribution",
+     "from": 36,
+     "to": 37
+    },
+    {
+     "code": "3.4.1",
+     "title": "Corporate culture",
+     "from": 38,
+     "to": 40
+    },
+    {
+     "code": "3.4.2",
+     "title": "Shareholders vs stakeholders",
+     "from": 41,
+     "to": 42
+    },
+    {
+     "code": "3.4.3",
+     "title": "Business ethics",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "code": "3.5.1",
+     "title": "Interpreting financial statements",
+     "from": 46,
+     "to": 47
+    },
+    {
+     "code": "3.5.2",
+     "title": "Ratio analysis",
+     "from": 48,
+     "to": 49
+    },
+    {
+     "code": "3.5.3",
+     "title": "Human resources",
+     "from": 50,
+     "to": 51
+    },
+    {
+     "code": "3.6.1",
+     "title": "Key factors in change",
+     "from": 52,
+     "to": 54
+    },
+    {
+     "code": "3.6.2",
+     "title": "Contingency planning",
+     "from": 55,
+     "to": 56
+    }
+   ],
+   "tail": {
+    "label": "Formula bank and Model and diagram bank",
+    "from": 57,
+    "to": 58
+   }
+  },
+  {
+   "id": "ig4",
+   "unit": 4,
+   "title": "Global business",
+   "pages": 40,
+   "intro": {
+    "from": 3,
+    "to": 6
+   },
+   "topics": [
+    {
+     "code": "4.1.1",
+     "title": "Growing economies",
+     "from": 7,
+     "to": 8
+    },
+    {
+     "code": "4.1.2",
+     "title": "International trade and business growth",
+     "from": 9,
+     "to": 10
+    },
+    {
+     "code": "4.1.3",
+     "title": "Factors contributing to increased globalisation",
+     "from": 11,
+     "to": 12
+    },
+    {
+     "code": "4.1.4",
+     "title": "Protectionism",
+     "from": 13,
+     "to": 14
+    },
+    {
+     "code": "4.1.5",
+     "title": "Trading blocs",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "code": "4.2.1",
+     "title": "Conditions that prompt trade",
+     "from": 17,
+     "to": 18
+    },
+    {
+     "code": "4.2.2",
+     "title": "Assessment of a country as a market",
+     "from": 19,
+     "to": 20
+    },
+    {
+     "code": "4.2.3",
+     "title": "Assessment of a country as a production",
+     "from": 21,
+     "to": 22
+    },
+    {
+     "code": "4.2.4",
+     "title": "Reasons for global mergers or joint ventures",
+     "from": 23,
+     "to": 24
+    },
+    {
+     "code": "4.2.5",
+     "title": "Global competitiveness",
+     "from": 25,
+     "to": 26
+    },
+    {
+     "code": "4.3.1",
+     "title": "Global marketing",
+     "from": 27,
+     "to": 28
+    },
+    {
+     "code": "4.3.2",
+     "title": "Global niche markets",
+     "from": 29,
+     "to": 30
+    },
+    {
+     "code": "4.3.3",
+     "title": "Cultural and social factors",
+     "from": 31,
+     "to": 32
+    },
+    {
+     "code": "4.4.1",
+     "title": "The impact of multinational corporations",
+     "from": 33,
+     "to": 34
+    },
+    {
+     "code": "4.4.2",
+     "title": "Ethics",
+     "from": 35,
+     "to": 36
+    },
+    {
+     "code": "4.4.3",
+     "title": "Controlling MNCs",
+     "from": 37,
+     "to": 38
+    }
+   ],
+   "tail": {
+    "label": "Formula bank and Model and diagram bank",
+    "from": 39,
+    "to": 40
+   }
+  }
+ ],
  "unitTitles": {
   "1": "Marketing and people",
   "2": "Managing business activities",
