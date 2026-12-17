@@ -511,9 +511,9 @@
   </div>
 </div>
 
-<script src="assets.js?v=1797488365"></script>
-<script src="data.js?v=1797488365"></script>
-<script src="icons.js?v=1797488365"></script>
+<script src="assets.js?v=1797492779"></script>
+<script src="data.js?v=1797492779"></script>
+<script src="icons.js?v=1797492779"></script>
 <script>
 (function(){
   const D=window.HUB_DATA, A=window.ASSETS||{}, IC=window.ICONS||{};
@@ -554,7 +554,7 @@
     if(parts[0]==='exams'&&parts[1]==='cw'&&parts[2]){renderCwExample(parts[2]);return;}
     if(parts[0]==='models'&&hasModels()){renderModels();return;}
     if(parts[0]==='progress'){renderProgress();return;}
-    if(['revision','revguide','practice'].includes(parts[0])&&D.revision){renderRevision(parts[0]);return;}
+    if(['revision','revguide','practice'].includes(parts[0])&&D.revision){renderRevision(parts[0],parts[1]);return;}
     if(/^view-/.test(parts[0])&&D.revision){renderPageView(parts[0]);return;}
     if(parts[0]==='calendar'&&D.sow){renderCalendar();return;}
     if(parts[0]==='week'&&D.sow){renderThisWeek();return;}
@@ -1357,7 +1357,7 @@
   function revDoc(id){const R=D.revision;return (R.banks||[]).find(b=>b.id===id)||(R.guides||[]).find(g=>g.id===id)||(R.booklets||[]).find(b=>b.id===id);}
   function revTitle(d){if(d.items)return `Unit ${d.unit} · past exam questions with THINK boxes`;return d.label?`${d.label} · ${d.cw}`:`Unit ${d.unit} revision ${d.topics?'guide':'challenge'} · ${d.title}`;}
   function pg(a,b){return a===b?`p. ${a}`:`pp. ${a}–${b}`;}
-  function renderRevision(mode){
+  function renderRevision(mode,sub){
     mode=mode||'revision';
     const PT={revguide:'Revision guides',practice:'Practice questions',revision:'Revision guide and practice questions'}[mode];
     setCrumb(PT);
@@ -1379,16 +1379,19 @@
           :g.parts.map(p=>`<a class="rvl ${p.label==='Answers'?'all':''}" href="#view-${g.id}-${p.from}-${p.to}"><b>${p.label}</b><span class="rr">${pg(p.from,p.to)} →</span></a>`).join('')}
           <a class="rvl all" href="#view-${g.id}-1-${g.pages}"><b>${g.topics?'The whole guide':'The whole challenge'}</b><span class="rr">${g.pages} pages →</span></a>
         </div></details>`).join('');
-    const BK=(R.booklets||[]).length?[...new Set(R.booklets.map(b=>b.unit))].map(u=>`<div class="section"><div class="section-h"><h2>Unit ${u} · ${(R.unitTitles||{})[u]||''}</h2><span class="tag">${R.booklets.filter(b=>b.unit===u).reduce((s,b)=>s+b.items.length,0)} questions</span></div>
+    const bkUnits=[...new Set((R.booklets||[]).map(b=>b.unit))].sort();const subU=(sub||'').match(/^u(\d)$/);const showU=subU&&bkUnits.includes(+subU[1])?[+subU[1]]:null;
+    const BK=(R.booklets||[]).length&&showU?showU.map(u=>`<div class="section"><div class="section-h"><h2>Booklets by topic</h2><span class="tag">${R.booklets.filter(b=>b.unit===u).reduce((s,b)=>s+b.items.length,0)} questions</span></div>
         <div class="intro">One booklet per topic. Each question has its extracts, a THINK box to revise from, and space to write your answer. Read the extracts, revise from the THINK box, then cover it and answer. Mark yourself in purple pen.</div>
         ${R.booklets.filter(b=>b.unit===u).map(b=>`<details class="rvbank">
           <summary class="rvbank-h">${b.code} ${b.title}<span>${b.items.length} questions</span></summary>
           <div class="rvlinks">
             <a class="rvl recipe" href="#view-${b.id}-${b.intro.from}-${b.intro.to}"><b>Start here: mark ladder and key terms</b><span class="rr">${pg(b.intro.from,b.intro.to)} →</span></a>
-            ${b.items.map(i=>`<a class="rvl" href="#view-${b.id}-${i.from}-${i.to}"><b>Q${i.q} ${i.biz} · ${i.topic}</b><span class="rr">${i.marks} · ${i.cw} · ${i.series} →</span></a>`).join('')}
+            ${b.items.map(i=>`<a class="rvl" href="#view-${b.id}-${i.from}-${i.to}"><b>Q${i.q} ${i.biz?i.biz+' · ':''}${i.topic}</b><span class="rr">${i.marks} · ${i.cw} · ${i.series} →</span></a>`).join('')}
             ${b.answers?`<a class="rvl" href="#view-${b.id}-${b.answers.from}-${b.answers.to}"><b>Answers to the calculations</b><span class="rr">${pg(b.answers.from,b.answers.to)} →</span></a>`:''}
             <a class="rvl all" href="#view-${b.id}-1-${b.pages}"><b>The whole booklet</b><span class="rr">${b.pages} pages →</span></a>
           </div></details>`).join('')}</div>`).join(''):'';
+    const yr=u=>{const x=(D.units||[]).find(v=>v.id==='u'+u);return x&&x.year?`<span class="ytag">${x.year}</span>`:'';};
+    const UT=(R.booklets||[]).length&&!showU?`<div class="section"><div class="grid">${bkUnits.map(u=>{const bs=R.booklets.filter(b=>b.unit===u);return `<button class="tile unit-tile" onclick="location.hash='practice/u${u}'">${ic('target','ic')}<div class="tt">Unit ${u}</div><div class="tcode">${(R.unitTitles||{})[u]||''}</div><div class="tsub">${bs.length} topic${bs.length===1?'':'s'} · ${bs.reduce((s,b)=>s+b.items.length,0)} questions</div>${yr(u)}</button>`;}).join('')}</div></div>`:'';
     const leads={revguide:'One revision guide per unit, with key words, formulas, diagrams and exam technique for every topic. Tap a unit to open its topics.',practice:'Past exam questions sorted by mark type and unit, each with a THINK box and a writing frame.',revision:'Everything for revision in one place.'};
     const QS=`<div class="section"><div class="section-h"><h2>Practice question banks</h2><span class="tag">Past exam questions</span></div>
         <div class="intro">Tap a mark type to open it. Read its recipe page first, then choose a unit. Write your answer in the frame, then self-assess in purple pen.</div>
@@ -1396,10 +1399,11 @@
         <div class="intro">${(D.revision.guides[0]||{}).topics?'One booklet per unit with key words, formulas, diagrams and exam technique for every topic. Pick your unit, then go straight to the topic you need.':'One challenge per unit: ten timed rounds, then exam technique. No notes, mark yourself with the answers at the back, and redo any round under 70% in three days.'}</div>
         ${guides}</div>`;
     if(!(R.guides||[]).length)leads.revguide='One revision guide per unit, with key words, formulas, diagrams and exam technique for every topic.';
-    if((R.booklets||[]).length)leads.practice='Real past exam questions, sorted by topic. Tap a topic to see its questions, then open one.';
-    app.innerHTML=`<button class="backlink" onclick="location.hash='home'">← Home</button>
-      <div class="page-h"><h1>${PT}</h1><div class="lead">${leads[mode]}</div></div>
-      ${mode==='practice'?BK+((R.banks||[]).length?QS:''):mode==='revguide'?((R.guides||[]).length?GS:`<div class="section"><div class="empty"><h3>Coming soon</h3><p>Revision guides for each unit are being added. Check back soon.</p></div></div>`):QS+GS}`;
+    if((R.booklets||[]).length)leads.practice=showU?`${R.booklets.filter(b=>b.unit===showU[0]).reduce((s,b)=>s+b.items.length,0)} real past exam questions, sorted by topic. Tap a topic to see its questions, then open one.`:'Real past exam questions, sorted by unit and topic. Pick your unit.';
+    if(showU)setCrumb('Practice questions · Unit '+showU[0]);
+    app.innerHTML=`<button class="backlink" onclick="location.hash='${showU?'practice':'home'}'">← ${showU?'All units':'Home'}</button>
+      <div class="page-h"><h1>${showU?`Unit ${showU[0]} · ${(R.unitTitles||{})[showU[0]]||''}`:PT}</h1><div class="lead">${leads[mode]}</div></div>
+      ${mode==='practice'?(showU?BK:UT+((R.banks||[]).length?QS:'')):mode==='revguide'?((R.guides||[]).length?GS:`<div class="section"><div class="empty"><h3>Coming soon</h3><p>Revision guides for each unit are being added. Check back soon.</p></div></div>`):QS+GS}`;
   }
   function renderPageView(key){
     const m=key.match(/^view-([a-z0-9]+)-(\d+)-(\d+)$/);const d=m&&revDoc(m[1]);
@@ -1407,11 +1411,11 @@
     const a=+m[2],b=+m[3];
     if(!renderPageView.st||renderPageView.st.key!==key) renderPageView.st={key,p:a};
     const st=renderPageView.st;
-    setCrumb(d.label?'Practice questions':'Revision guides');
+    setCrumb(d.label||d.items?'Practice questions':'Revision guides');
     const draw=()=>{
       const n=st.p-a+1,tot=b-a+1;
-      app.innerHTML=`<button class="backlink" onclick="location.hash='${d.label?'practice':'revguide'}'">← Back</button>
-        <div class="page-h"><h1>${d.label||('Unit '+d.unit+' revision '+(d.topics?'guide':'challenge'))}</h1><div class="lead">${revTitle(d)}</div></div>
+      app.innerHTML=`<button class="backlink" onclick="location.hash='${d.label?'practice':d.items?'practice/u'+d.unit:'revguide'}'">← Back</button>
+        <div class="page-h"><h1>${d.label||(d.items?d.code+' '+d.title:('Unit '+d.unit+' revision '+(d.topics?'guide':'challenge')))}</h1><div class="lead">${revTitle(d)}</div></div>
         <div class="pv-wrap"><img src="assets/rev/${d.id}/p${String(st.p).padStart(2,'0')}.jpg" alt="Page ${st.p}"></div>
         <div class="pv-bar"><button id="pvPrev" ${st.p<=a?'disabled':''}>← Previous</button>
           <div class="pv-mid">Page ${st.p} · ${n} of ${tot}</div>

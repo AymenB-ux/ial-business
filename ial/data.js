@@ -4966,6 +4966,3616 @@ window.HUB_DATA.revision = {
  },
  "booklets": [
   {
+   "id": "u1cust",
+   "unit": 1,
+   "code": "1.3.1",
+   "title": "Meeting customer needs",
+   "pages": 136,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Skechers",
+     "topic": "Focus groups",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2020",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "The Coffee House",
+     "topic": "Secondary research",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 7,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "JLP",
+     "topic": "Primary research",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 11,
+     "to": 13
+    },
+    {
+     "q": 4,
+     "biz": "Sony",
+     "topic": "Product orientation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 14,
+     "to": 16
+    },
+    {
+     "q": 5,
+     "biz": "Chocolate market",
+     "topic": "Market segmentation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 17,
+     "to": 20
+    },
+    {
+     "q": 6,
+     "biz": "Coca-Cola",
+     "topic": "Interviews",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2019",
+     "from": 21,
+     "to": 23
+    },
+    {
+     "q": 7,
+     "biz": "Oppo",
+     "topic": "Primary research",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 24,
+     "to": 26
+    },
+    {
+     "q": 8,
+     "biz": "Lehman",
+     "topic": "Niche markets",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 27,
+     "to": 29
+    },
+    {
+     "q": 9,
+     "biz": "GoPro",
+     "topic": "Product orientation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 30,
+     "to": 32
+    },
+    {
+     "q": 10,
+     "biz": "Mr Cory's Cookies",
+     "topic": "Online retailing",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 33,
+     "to": 35
+    },
+    {
+     "q": 11,
+     "biz": "Just Naples",
+     "topic": "Secondary research",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 36,
+     "to": 38
+    },
+    {
+     "q": 12,
+     "biz": "Market Kurly",
+     "topic": "Market mapping",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2024",
+     "from": 39,
+     "to": 41
+    },
+    {
+     "q": 13,
+     "biz": "Nando",
+     "topic": "Market research data",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 42,
+     "to": 45
+    },
+    {
+     "q": 14,
+     "biz": "Vietjet Air",
+     "topic": "Market research data",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 46,
+     "to": 49
+    },
+    {
+     "q": 15,
+     "biz": "",
+     "topic": "Market share",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 50,
+     "to": 53
+    },
+    {
+     "q": 16,
+     "biz": "Key term",
+     "topic": "Competitive advantage",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2023",
+     "from": 54,
+     "to": 57
+    },
+    {
+     "q": 17,
+     "biz": "Key term",
+     "topic": "Branding",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2021",
+     "from": 58,
+     "to": 60
+    },
+    {
+     "q": 18,
+     "biz": "Key term",
+     "topic": "Competition",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2026",
+     "from": 61,
+     "to": 63
+    },
+    {
+     "q": 19,
+     "biz": "Key term",
+     "topic": "Dynamic markets",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2024",
+     "from": 64,
+     "to": 66
+    },
+    {
+     "q": 20,
+     "biz": "Key term",
+     "topic": "Market share",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2022",
+     "from": 67,
+     "to": 69
+    },
+    {
+     "q": 21,
+     "biz": "Key term",
+     "topic": "Mass markets",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2025",
+     "from": 70,
+     "to": 73
+    },
+    {
+     "q": 22,
+     "biz": "Key term",
+     "topic": "Niche markets",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2021",
+     "from": 74,
+     "to": 76
+    },
+    {
+     "q": 23,
+     "biz": "Key term",
+     "topic": "Market research",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2020",
+     "from": 77,
+     "to": 79
+    },
+    {
+     "q": 24,
+     "biz": "Key term",
+     "topic": "Market research",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2021",
+     "from": 80,
+     "to": 82
+    },
+    {
+     "q": 25,
+     "biz": "Key term",
+     "topic": "Risk and uncertainty",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2023",
+     "from": 83,
+     "to": 86
+    },
+    {
+     "q": 26,
+     "biz": "Key term",
+     "topic": "Secondary research",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2020",
+     "from": 87,
+     "to": 89
+    },
+    {
+     "q": 27,
+     "biz": "Key term",
+     "topic": "Test marketing",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2024",
+     "from": 90,
+     "to": 92
+    },
+    {
+     "q": 28,
+     "biz": "Key term",
+     "topic": "Risk and uncertainty",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2020",
+     "from": 93,
+     "to": 96
+    },
+    {
+     "q": 29,
+     "biz": "Key term",
+     "topic": "Market research data",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2022",
+     "from": 97,
+     "to": 99
+    },
+    {
+     "q": 30,
+     "biz": "Mr Cory's Cookies",
+     "topic": "Test marketing",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2023",
+     "from": 100,
+     "to": 102
+    },
+    {
+     "q": 31,
+     "biz": "Birkenstock",
+     "topic": "Focus groups",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2022",
+     "from": 103,
+     "to": 105
+    },
+    {
+     "q": 32,
+     "biz": "Vietjet Air",
+     "topic": "Competition",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2022",
+     "from": 106,
+     "to": 109
+    },
+    {
+     "q": 33,
+     "biz": "",
+     "topic": "Online retailing",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2020",
+     "from": 110,
+     "to": 113
+    },
+    {
+     "q": 34,
+     "biz": "Mumzworld",
+     "topic": "Online retailing",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2025",
+     "from": 114,
+     "to": 116
+    },
+    {
+     "q": 35,
+     "biz": "Vaibhav Anant",
+     "topic": "Secondary research",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2022",
+     "from": 117,
+     "to": 119
+    },
+    {
+     "q": 36,
+     "biz": "Samsung",
+     "topic": "Secondary research",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2020",
+     "from": 120,
+     "to": 122
+    },
+    {
+     "q": 37,
+     "biz": "",
+     "topic": "Niche markets",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2023",
+     "from": 123,
+     "to": 126
+    },
+    {
+     "q": 38,
+     "biz": "Oppo",
+     "topic": "Market research",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2021",
+     "from": 127,
+     "to": 129
+    },
+    {
+     "q": 39,
+     "biz": "",
+     "topic": "Market mapping",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2023",
+     "from": 130,
+     "to": 133
+    },
+    {
+     "q": 40,
+     "biz": "Emirates",
+     "topic": "Market mapping",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2019",
+     "from": 134,
+     "to": 136
+    }
+   ]
+  },
+  {
+   "id": "u1mkt",
+   "unit": 1,
+   "code": "1.3.2",
+   "title": "The market",
+   "pages": 100,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Alibaba",
+     "topic": "Demand",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "",
+     "topic": "Demand",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 7,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "Fast-food market",
+     "topic": "Supply",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 11,
+     "to": 14
+    },
+    {
+     "q": 4,
+     "biz": "Turkey",
+     "topic": "Supply",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 15,
+     "to": 17
+    },
+    {
+     "q": 5,
+     "biz": "",
+     "topic": "Price elasticity of demand (PED)",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 18,
+     "to": 20
+    },
+    {
+     "q": 6,
+     "biz": "Turkey",
+     "topic": "Consumer income",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2019",
+     "from": 21,
+     "to": 24
+    },
+    {
+     "q": 7,
+     "biz": "Turkey",
+     "topic": "Consumer income",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 25,
+     "to": 27
+    },
+    {
+     "q": 8,
+     "biz": "Meqnes",
+     "topic": "Income elasticity of demand (YED)",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 28,
+     "to": 30
+    },
+    {
+     "q": 9,
+     "biz": "Sony",
+     "topic": "Income elasticity of demand (YED)",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 31,
+     "to": 33
+    },
+    {
+     "q": 10,
+     "biz": "",
+     "topic": "Income elasticity of demand (YED)",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 34,
+     "to": 36
+    },
+    {
+     "q": 11,
+     "biz": "Coca-Cola",
+     "topic": "Income elasticity of demand (YED)",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2019",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 12,
+     "biz": "GoPro",
+     "topic": "Income elasticity of demand (YED)",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 40,
+     "to": 42
+    },
+    {
+     "q": 13,
+     "biz": "",
+     "topic": "Price elasticity of demand (PED)",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2020",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "q": 14,
+     "biz": "Nurus",
+     "topic": "Price elasticity of demand (PED)",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Jan 2026",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "q": 15,
+     "biz": "",
+     "topic": "Price elasticity of demand (PED)",
+     "marks": 4,
+     "cw": "Calculate",
+     "series": "Oct 2023",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "q": 16,
+     "biz": "",
+     "topic": "Supply",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Oct 2021",
+     "from": 52,
+     "to": 54
+    },
+    {
+     "q": 17,
+     "biz": "Market Kurly",
+     "topic": "Substitutes and complements",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 55,
+     "to": 57
+    },
+    {
+     "q": 18,
+     "biz": "Oceans of the world",
+     "topic": "Supply",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Jan 2022",
+     "from": 58,
+     "to": 60
+    },
+    {
+     "q": 19,
+     "biz": "",
+     "topic": "Supply",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Oct 2022",
+     "from": 61,
+     "to": 63
+    },
+    {
+     "q": 20,
+     "biz": "",
+     "topic": "Supply",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Jan 2025",
+     "from": 64,
+     "to": 66
+    },
+    {
+     "q": 21,
+     "biz": "Lehman",
+     "topic": "Supply",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Oct 2020",
+     "from": 67,
+     "to": 69
+    },
+    {
+     "q": 22,
+     "biz": "",
+     "topic": "Supply",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Jan 2020",
+     "from": 70,
+     "to": 73
+    },
+    {
+     "q": 23,
+     "biz": "Key term",
+     "topic": "Consumer income",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2022",
+     "from": 74,
+     "to": 77
+    },
+    {
+     "q": 24,
+     "biz": "Key term",
+     "topic": "Demand",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2021",
+     "from": 78,
+     "to": 81
+    },
+    {
+     "q": 25,
+     "biz": "Key term",
+     "topic": "Demand",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2024",
+     "from": 82,
+     "to": 84
+    },
+    {
+     "q": 26,
+     "biz": "",
+     "topic": "Price elasticity of demand (PED)",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2023",
+     "from": 85,
+     "to": 88
+    },
+    {
+     "q": 27,
+     "biz": "",
+     "topic": "Demand",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2022",
+     "from": 89,
+     "to": 91
+    },
+    {
+     "q": 28,
+     "biz": "",
+     "topic": "Price elasticity of demand (PED)",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 92,
+     "to": 94
+    },
+    {
+     "q": 29,
+     "biz": "Pukka",
+     "topic": "Demand",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2019",
+     "from": 95,
+     "to": 97
+    },
+    {
+     "q": 30,
+     "biz": "Pukka",
+     "topic": "Demand",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 98,
+     "to": 100
+    }
+   ]
+  },
+  {
+   "id": "u1mix",
+   "unit": 1,
+   "code": "1.3.3",
+   "title": "Marketing mix and strategy",
+   "pages": 181,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "",
+     "topic": "Pricing strategies",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 4,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Emirates",
+     "topic": "Branding",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2019",
+     "from": 8,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "Coca-Cola",
+     "topic": "Branding",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2019",
+     "from": 11,
+     "to": 13
+    },
+    {
+     "q": 4,
+     "biz": "GoPro",
+     "topic": "Promotion",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 14,
+     "to": 16
+    },
+    {
+     "q": 5,
+     "biz": "Meqnes",
+     "topic": "Branding",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 17,
+     "to": 19
+    },
+    {
+     "q": 6,
+     "biz": "",
+     "topic": "Product and service design",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2022",
+     "from": 20,
+     "to": 22
+    },
+    {
+     "q": 7,
+     "biz": "",
+     "topic": "The marketing mix",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 23,
+     "to": 26
+    },
+    {
+     "q": 8,
+     "biz": "Samsung",
+     "topic": "Branding",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2023",
+     "from": 27,
+     "to": 29
+    },
+    {
+     "q": 9,
+     "biz": "Samsung",
+     "topic": "Branding",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2020",
+     "from": 30,
+     "to": 32
+    },
+    {
+     "q": 10,
+     "biz": "Nurus",
+     "topic": "Marketing mix and strategy",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 33,
+     "to": 35
+    },
+    {
+     "q": 11,
+     "biz": "Electronics market",
+     "topic": "Pricing strategies",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 36,
+     "to": 38
+    },
+    {
+     "q": 12,
+     "biz": "Meqnes",
+     "topic": "Boston Matrix",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 39,
+     "to": 41
+    },
+    {
+     "q": 13,
+     "biz": "Pukka",
+     "topic": "Marketing objectives and strategy",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 42,
+     "to": 44
+    },
+    {
+     "q": 14,
+     "biz": "Samsung",
+     "topic": "Pricing strategies",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 45,
+     "to": 47
+    },
+    {
+     "q": 15,
+     "biz": "Aldi",
+     "topic": "Promotion",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 48,
+     "to": 51
+    },
+    {
+     "q": 16,
+     "biz": "Tony's Chocolonely",
+     "topic": "Marketing and ethics",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "q": 17,
+     "biz": "Turkey",
+     "topic": "The marketing mix",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 56,
+     "to": 58
+    },
+    {
+     "q": 18,
+     "biz": "",
+     "topic": "Pricing strategies",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 59,
+     "to": 62
+    },
+    {
+     "q": 19,
+     "biz": "",
+     "topic": "Pricing strategies",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 63,
+     "to": 66
+    },
+    {
+     "q": 20,
+     "biz": "Nurus",
+     "topic": "Boston Matrix",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 67,
+     "to": 69
+    },
+    {
+     "q": 21,
+     "biz": "Birkenstock",
+     "topic": "Product life cycle",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 70,
+     "to": 72
+    },
+    {
+     "q": 22,
+     "biz": "",
+     "topic": "Distribution",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 73,
+     "to": 76
+    },
+    {
+     "q": 23,
+     "biz": "",
+     "topic": "Marketing mix and strategy",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 77,
+     "to": 80
+    },
+    {
+     "q": 24,
+     "biz": "Australia",
+     "topic": "Distribution",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 81,
+     "to": 83
+    },
+    {
+     "q": 25,
+     "biz": "Skechers",
+     "topic": "Distribution",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2020",
+     "from": 84,
+     "to": 86
+    },
+    {
+     "q": 26,
+     "biz": "JLP",
+     "topic": "Marketing mix and strategy",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 87,
+     "to": 89
+    },
+    {
+     "q": 27,
+     "biz": "Vietnam",
+     "topic": "Branding",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 90,
+     "to": 93
+    },
+    {
+     "q": 28,
+     "biz": "Key term",
+     "topic": "Branding",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2025",
+     "from": 94,
+     "to": 96
+    },
+    {
+     "q": 29,
+     "biz": "Key term",
+     "topic": "Pricing strategies",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2019",
+     "from": 97,
+     "to": 99
+    },
+    {
+     "q": 30,
+     "biz": "Key term",
+     "topic": "Marketing mix and strategy",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2021",
+     "from": 100,
+     "to": 102
+    },
+    {
+     "q": 31,
+     "biz": "Key term",
+     "topic": "Distribution",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2019",
+     "from": 103,
+     "to": 105
+    },
+    {
+     "q": 32,
+     "biz": "Key term",
+     "topic": "Distribution",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2025",
+     "from": 106,
+     "to": 108
+    },
+    {
+     "q": 33,
+     "biz": "Key term",
+     "topic": "Marketing mix and strategy",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2020",
+     "from": 109,
+     "to": 111
+    },
+    {
+     "q": 34,
+     "biz": "Key term",
+     "topic": "Marketing objectives and strategy",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2023",
+     "from": 112,
+     "to": 114
+    },
+    {
+     "q": 35,
+     "biz": "Key term",
+     "topic": "Marketing mix and strategy",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2022",
+     "from": 115,
+     "to": 117
+    },
+    {
+     "q": 36,
+     "biz": "Key term",
+     "topic": "Promotion",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2021",
+     "from": 118,
+     "to": 121
+    },
+    {
+     "q": 37,
+     "biz": "",
+     "topic": "Unique selling point",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2022",
+     "from": 122,
+     "to": 124
+    },
+    {
+     "q": 38,
+     "biz": "Key term",
+     "topic": "Marketing mix and strategy",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2022",
+     "from": 125,
+     "to": 128
+    },
+    {
+     "q": 39,
+     "biz": "",
+     "topic": "Branding",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2024",
+     "from": 129,
+     "to": 132
+    },
+    {
+     "q": 40,
+     "biz": "Sony",
+     "topic": "Product life cycle",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2025",
+     "from": 133,
+     "to": 135
+    },
+    {
+     "q": 41,
+     "biz": "",
+     "topic": "Marketing objectives and strategy",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2022",
+     "from": 136,
+     "to": 138
+    },
+    {
+     "q": 42,
+     "biz": "Nintendo",
+     "topic": "Boston Matrix",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2021",
+     "from": 139,
+     "to": 141
+    },
+    {
+     "q": 43,
+     "biz": "Skechers",
+     "topic": "Product life cycle",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2020",
+     "from": 142,
+     "to": 144
+    },
+    {
+     "q": 44,
+     "biz": "Deutsche Bank",
+     "topic": "Promotion",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2021",
+     "from": 145,
+     "to": 148
+    },
+    {
+     "q": 45,
+     "biz": "Nando",
+     "topic": "Pricing strategies",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2023",
+     "from": 149,
+     "to": 152
+    },
+    {
+     "q": 46,
+     "biz": "Just Naples",
+     "topic": "Pricing strategies",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2026",
+     "from": 153,
+     "to": 155
+    },
+    {
+     "q": 47,
+     "biz": "Meqnes",
+     "topic": "Product and service design",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2024",
+     "from": 156,
+     "to": 158
+    },
+    {
+     "q": 48,
+     "biz": "Lehman",
+     "topic": "Product and service design",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2020",
+     "from": 159,
+     "to": 161
+    },
+    {
+     "q": 49,
+     "biz": "GoPro",
+     "topic": "Marketing and ethics",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2022",
+     "from": 162,
+     "to": 164
+    },
+    {
+     "q": 50,
+     "biz": "Nike",
+     "topic": "Distribution",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2022",
+     "from": 165,
+     "to": 168
+    },
+    {
+     "q": 51,
+     "biz": "Dyson",
+     "topic": "The marketing mix",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2025",
+     "from": 169,
+     "to": 172
+    },
+    {
+     "q": 52,
+     "biz": "Mr Cory's Cookies",
+     "topic": "Pricing strategies",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2023",
+     "from": 173,
+     "to": 175
+    },
+    {
+     "q": 53,
+     "biz": "Emirates",
+     "topic": "The marketing mix",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2019",
+     "from": 176,
+     "to": 178
+    },
+    {
+     "q": 54,
+     "biz": "Nintendo",
+     "topic": "Pricing strategies",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 179,
+     "to": 181
+    }
+   ]
+  },
+  {
+   "id": "u1ppl",
+   "unit": 1,
+   "code": "1.3.4",
+   "title": "Managing people",
+   "pages": 110,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Lehman",
+     "topic": "Approaches to staffing",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2020",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Nando",
+     "topic": "Approaches to staffing",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 7,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "Birkenstock",
+     "topic": "Motivation",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2022",
+     "from": 11,
+     "to": 13
+    },
+    {
+     "q": 4,
+     "biz": "Alibaba",
+     "topic": "Leadership",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 14,
+     "to": 16
+    },
+    {
+     "q": 5,
+     "biz": "Nintendo",
+     "topic": "Organisational design",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 17,
+     "to": 19
+    },
+    {
+     "q": 6,
+     "biz": "Vietjet Air",
+     "topic": "Motivation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 20,
+     "to": 23
+    },
+    {
+     "q": 7,
+     "biz": "Skechers",
+     "topic": "Organisational design",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2020",
+     "from": 24,
+     "to": 26
+    },
+    {
+     "q": 8,
+     "biz": "Deutsche Bank",
+     "topic": "Organisational design",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 27,
+     "to": 30
+    },
+    {
+     "q": 9,
+     "biz": "PNP",
+     "topic": "Motivation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 31,
+     "to": 33
+    },
+    {
+     "q": 10,
+     "biz": "JLP",
+     "topic": "Motivation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 34,
+     "to": 36
+    },
+    {
+     "q": 11,
+     "biz": "Mumzworld",
+     "topic": "Flexible working",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 12,
+     "biz": "Mars Wrigley",
+     "topic": "Managing people",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "q": 13,
+     "biz": "Key term",
+     "topic": "Motivation",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2025",
+     "from": 44,
+     "to": 46
+    },
+    {
+     "q": 14,
+     "biz": "JLP",
+     "topic": "Collective bargaining",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2025",
+     "from": 47,
+     "to": 49
+    },
+    {
+     "q": 15,
+     "biz": "The Coffee House",
+     "topic": "Managing people",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2024",
+     "from": 50,
+     "to": 53
+    },
+    {
+     "q": 16,
+     "biz": "Coca-Cola",
+     "topic": "Motivation",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2019",
+     "from": 54,
+     "to": 56
+    },
+    {
+     "q": 17,
+     "biz": "Kapgel",
+     "topic": "Flexible working",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2021",
+     "from": 57,
+     "to": 59
+    },
+    {
+     "q": 18,
+     "biz": "Ferrero",
+     "topic": "Motivation",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2021",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "q": 19,
+     "biz": "Nurus",
+     "topic": "Leadership",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2026",
+     "from": 64,
+     "to": 66
+    },
+    {
+     "q": 20,
+     "biz": "Market Kurly",
+     "topic": "Flexible working",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2024",
+     "from": 67,
+     "to": 69
+    },
+    {
+     "q": 21,
+     "biz": "Walt Disney",
+     "topic": "Recruitment, selection and trainin",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2023",
+     "from": 70,
+     "to": 73
+    },
+    {
+     "q": 22,
+     "biz": "Hilton Hotels",
+     "topic": "Organisational design",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2022",
+     "from": 74,
+     "to": 77
+    },
+    {
+     "q": 23,
+     "biz": "Richard Branson",
+     "topic": "Leadership",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 78,
+     "to": 80
+    },
+    {
+     "q": 24,
+     "biz": "Nestlé",
+     "topic": "Flexible working",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2020",
+     "from": 81,
+     "to": 85
+    },
+    {
+     "q": 25,
+     "biz": "Elon Musk",
+     "topic": "Leadership",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2024",
+     "from": 86,
+     "to": 89
+    },
+    {
+     "q": 26,
+     "biz": "",
+     "topic": "Recruitment, selection and trainin",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 90,
+     "to": 93
+    },
+    {
+     "q": 27,
+     "biz": "Shangri-La Hotels",
+     "topic": "Recruitment, selection and trainin",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 94,
+     "to": 98
+    },
+    {
+     "q": 28,
+     "biz": "Deutsche Bank",
+     "topic": "Motivation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 99,
+     "to": 102
+    },
+    {
+     "q": 29,
+     "biz": "Tata Motors",
+     "topic": "Organisational design",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2019",
+     "from": 103,
+     "to": 106
+    },
+    {
+     "q": 30,
+     "biz": "Deutsche Bank",
+     "topic": "Collective bargaining",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 107,
+     "to": 110
+    }
+   ]
+  },
+  {
+   "id": "u1ent",
+   "unit": 1,
+   "code": "1.3.5",
+   "title": "Entrepreneurs and leaders",
+   "pages": 78,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Sophie Kim",
+     "topic": "Entrepreneurial characteristics",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Nguyen Thi Phuong Thao",
+     "topic": "Entrepreneurial motives",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 7,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "Mona Ataya",
+     "topic": "Entrepreneurial motives",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 11,
+     "to": 13
+    },
+    {
+     "q": 4,
+     "biz": "Aldi",
+     "topic": "Business objectives",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 14,
+     "to": 17
+    },
+    {
+     "q": 5,
+     "biz": "Vaibhav Anant",
+     "topic": "Entrepreneurial characteristics",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 18,
+     "to": 20
+    },
+    {
+     "q": 6,
+     "biz": "Rossi Mitova",
+     "topic": "Entrepreneurial characteristics",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2020",
+     "from": 21,
+     "to": 24
+    },
+    {
+     "q": 7,
+     "biz": "Tilak Mehta",
+     "topic": "Opportunity cost",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 25,
+     "to": 27
+    },
+    {
+     "q": 8,
+     "biz": "Farmhopping",
+     "topic": "Business objectives",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2020",
+     "from": 28,
+     "to": 31
+    },
+    {
+     "q": 9,
+     "biz": "Bambrew",
+     "topic": "Ethics",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "q": 10,
+     "biz": "",
+     "topic": "Risk and uncertainty",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 35,
+     "to": 37
+    },
+    {
+     "q": 11,
+     "biz": "Smartphone market",
+     "topic": "Business objectives",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 38,
+     "to": 41
+    },
+    {
+     "q": 12,
+     "biz": "Key term",
+     "topic": "Business objectives",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2026",
+     "from": 42,
+     "to": 44
+    },
+    {
+     "q": 13,
+     "biz": "Key term",
+     "topic": "Business objectives",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2024",
+     "from": 45,
+     "to": 48
+    },
+    {
+     "q": 14,
+     "biz": "Key term",
+     "topic": "Role of an entrepreneur",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2023",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "q": 15,
+     "biz": "Key term",
+     "topic": "Business objectives",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2024",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "q": 16,
+     "biz": "Alibaba",
+     "topic": "Business objectives",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2019",
+     "from": 56,
+     "to": 58
+    },
+    {
+     "q": 17,
+     "biz": "Alibaba",
+     "topic": "Business objectives",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2021",
+     "from": 59,
+     "to": 61
+    },
+    {
+     "q": 18,
+     "biz": "Sebastian",
+     "topic": "Barriers to entrepreneurship",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2023",
+     "from": 62,
+     "to": 64
+    },
+    {
+     "q": 19,
+     "biz": "Mars Wrigley",
+     "topic": "Business objectives",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2025",
+     "from": 65,
+     "to": 68
+    },
+    {
+     "q": 20,
+     "biz": "PNP",
+     "topic": "Business objectives",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2024",
+     "from": 69,
+     "to": 71
+    },
+    {
+     "q": 21,
+     "biz": "TOMS",
+     "topic": "Business objectives",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2021",
+     "from": 72,
+     "to": 75
+    },
+    {
+     "q": 22,
+     "biz": "Jack Ma",
+     "topic": "Risk and uncertainty",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2021",
+     "from": 76,
+     "to": 78
+    }
+   ]
+  },
+  {
+   "id": "u2plan",
+   "unit": 2,
+   "code": "2.3.1",
+   "title": "Planning a business and raising finance",
+   "pages": 122,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Green Tortoise",
+     "topic": "Liability",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Kajak Kanu Klub",
+     "topic": "Planning and business plans",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 7,
+     "to": 9
+    },
+    {
+     "q": 3,
+     "biz": "Sew Sew",
+     "topic": "Forms of business",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 10,
+     "to": 12
+    },
+    {
+     "q": 4,
+     "biz": "Mundin",
+     "topic": "Internal finance",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 13,
+     "to": 15
+    },
+    {
+     "q": 5,
+     "biz": "Wilko",
+     "topic": "External finance",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 16,
+     "to": 18
+    },
+    {
+     "q": 6,
+     "biz": "Soul Boul",
+     "topic": "Planning and raising finance",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2020",
+     "from": 19,
+     "to": 21
+    },
+    {
+     "q": 7,
+     "biz": "MV Pride",
+     "topic": "Planning and raising finance",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 22,
+     "to": 24
+    },
+    {
+     "q": 8,
+     "biz": "Dapaah Chocolates",
+     "topic": "Planning and business plans",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2022",
+     "from": 25,
+     "to": 27
+    },
+    {
+     "q": 9,
+     "biz": "Sew Sew",
+     "topic": "Planning and business plans",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 28,
+     "to": 30
+    },
+    {
+     "q": 10,
+     "biz": "",
+     "topic": "Planning and raising finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 31,
+     "to": 33
+    },
+    {
+     "q": 11,
+     "biz": "CoLearn",
+     "topic": "External finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 34,
+     "to": 36
+    },
+    {
+     "q": 12,
+     "biz": "Etsy",
+     "topic": "Planning and raising finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 13,
+     "biz": "Mario",
+     "topic": "External finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2024",
+     "from": 40,
+     "to": 42
+    },
+    {
+     "q": 14,
+     "biz": "ASV",
+     "topic": "Forms of business",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "q": 15,
+     "biz": "Jennifer",
+     "topic": "Sources of finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "q": 16,
+     "biz": "Symington",
+     "topic": "External finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "q": 17,
+     "biz": "Tharindu",
+     "topic": "External finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2020",
+     "from": 52,
+     "to": 54
+    },
+    {
+     "q": 18,
+     "biz": "CoLearn",
+     "topic": "Planning and raising finance",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 55,
+     "to": 57
+    },
+    {
+     "q": 19,
+     "biz": "Key term",
+     "topic": "External finance",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2021",
+     "from": 58,
+     "to": 60
+    },
+    {
+     "q": 20,
+     "biz": "Key term",
+     "topic": "Planning and raising finance",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2023",
+     "from": 61,
+     "to": 63
+    },
+    {
+     "q": 21,
+     "biz": "Key term",
+     "topic": "Planning and business plans",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2020",
+     "from": 64,
+     "to": 67
+    },
+    {
+     "q": 22,
+     "biz": "Key term",
+     "topic": "Forms of business",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2021",
+     "from": 68,
+     "to": 70
+    },
+    {
+     "q": 23,
+     "biz": "Key term",
+     "topic": "Forms of business",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2024",
+     "from": 71,
+     "to": 73
+    },
+    {
+     "q": 24,
+     "biz": "Key term",
+     "topic": "Internal finance",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2023",
+     "from": 74,
+     "to": 76
+    },
+    {
+     "q": 25,
+     "biz": "",
+     "topic": "Forms of business",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2025",
+     "from": 77,
+     "to": 79
+    },
+    {
+     "q": 26,
+     "biz": "Key term",
+     "topic": "Planning and raising finance",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2023",
+     "from": 80,
+     "to": 82
+    },
+    {
+     "q": 27,
+     "biz": "Key term",
+     "topic": "Planning and raising finance",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2022",
+     "from": 83,
+     "to": 86
+    },
+    {
+     "q": 28,
+     "biz": "",
+     "topic": "Planning and raising finance",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2024",
+     "from": 87,
+     "to": 89
+    },
+    {
+     "q": 29,
+     "biz": "Grupo Tamazula",
+     "topic": "Forms of business",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2023",
+     "from": 90,
+     "to": 92
+    },
+    {
+     "q": 30,
+     "biz": "Jennifer",
+     "topic": "Forms of business",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2025",
+     "from": 93,
+     "to": 95
+    },
+    {
+     "q": 31,
+     "biz": "DFS",
+     "topic": "Sources of finance",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2022",
+     "from": 96,
+     "to": 99
+    },
+    {
+     "q": 32,
+     "biz": "Hostelworld",
+     "topic": "External finance",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2021",
+     "from": 100,
+     "to": 103
+    },
+    {
+     "q": 33,
+     "biz": "Soul Boul",
+     "topic": "Internal finance",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2020",
+     "from": 104,
+     "to": 106
+    },
+    {
+     "q": 34,
+     "biz": "Royal Oven",
+     "topic": "External finance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2019",
+     "from": 107,
+     "to": 110
+    },
+    {
+     "q": 35,
+     "biz": "Royal Oven",
+     "topic": "External finance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2022",
+     "from": 111,
+     "to": 114
+    },
+    {
+     "q": 36,
+     "biz": "Solutions Accountancy",
+     "topic": "Planning and raising finance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2020",
+     "from": 115,
+     "to": 118
+    },
+    {
+     "q": 37,
+     "biz": "Bulungula Lodge",
+     "topic": "Sources of finance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2026",
+     "from": 119,
+     "to": 122
+    }
+   ]
+  },
+  {
+   "id": "u2fp",
+   "unit": 2,
+   "code": "2.3.2",
+   "title": "Financial planning",
+   "pages": 146,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Jennifer",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Pancong Maleleh",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 7,
+     "to": 9
+    },
+    {
+     "q": 3,
+     "biz": "",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 10,
+     "to": 12
+    },
+    {
+     "q": 4,
+     "biz": "Darwin Film Society",
+     "topic": "Cash flow forecasts",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 13,
+     "to": 16
+    },
+    {
+     "q": 5,
+     "biz": "BHC",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 17,
+     "to": 19
+    },
+    {
+     "q": 6,
+     "biz": "Kwik Fit",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 20,
+     "to": 22
+    },
+    {
+     "q": 7,
+     "biz": "Zamtel",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2019",
+     "from": 23,
+     "to": 25
+    },
+    {
+     "q": 8,
+     "biz": "",
+     "topic": "Financial planning",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 26,
+     "to": 28
+    },
+    {
+     "q": 9,
+     "biz": "Jetty Service Centre",
+     "topic": "Sales forecasting",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 29,
+     "to": 31
+    },
+    {
+     "q": 10,
+     "biz": "Arditi Tours",
+     "topic": "Sales, revenue and costs",
+     "marks": 10,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "q": 11,
+     "biz": "",
+     "topic": "Financial planning",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2022",
+     "from": 36,
+     "to": 38
+    },
+    {
+     "q": 12,
+     "biz": "Darwin Film Society",
+     "topic": "Sales, revenue and costs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 39,
+     "to": 42
+    },
+    {
+     "q": 13,
+     "biz": "Lava Z91",
+     "topic": "Sales, revenue and costs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2019",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "q": 14,
+     "biz": "",
+     "topic": "Sales, revenue and costs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "q": 15,
+     "biz": "Lotus Garments Co",
+     "topic": "Sales, revenue and costs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2020",
+     "from": 49,
+     "to": 52
+    },
+    {
+     "q": 16,
+     "biz": "Green Tortoise",
+     "topic": "Sales, revenue and costs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 53,
+     "to": 55
+    },
+    {
+     "q": 17,
+     "biz": "Jennifer",
+     "topic": "Break-even",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 56,
+     "to": 58
+    },
+    {
+     "q": 18,
+     "biz": "Sew Sew",
+     "topic": "Financial planning",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 59,
+     "to": 61
+    },
+    {
+     "q": 19,
+     "biz": "Mario",
+     "topic": "Sales, revenue and costs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 62,
+     "to": 64
+    },
+    {
+     "q": 20,
+     "biz": "",
+     "topic": "Financial planning",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 65,
+     "to": 67
+    },
+    {
+     "q": 21,
+     "biz": "Viatour",
+     "topic": "Financial planning",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 68,
+     "to": 70
+    },
+    {
+     "q": 22,
+     "biz": "Dapaah Chocolates",
+     "topic": "Break-even",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2022",
+     "from": 71,
+     "to": 73
+    },
+    {
+     "q": 23,
+     "biz": "",
+     "topic": "Sales forecasting",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 74,
+     "to": 76
+    },
+    {
+     "q": 24,
+     "biz": "Key term",
+     "topic": "Break-even",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2020",
+     "from": 77,
+     "to": 79
+    },
+    {
+     "q": 25,
+     "biz": "Key term",
+     "topic": "Budgets",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2022",
+     "from": 80,
+     "to": 82
+    },
+    {
+     "q": 26,
+     "biz": "Key term",
+     "topic": "Financial planning",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2024",
+     "from": 83,
+     "to": 85
+    },
+    {
+     "q": 27,
+     "biz": "Key term",
+     "topic": "Financial planning",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2024",
+     "from": 86,
+     "to": 89
+    },
+    {
+     "q": 28,
+     "biz": "Key term",
+     "topic": "Sales, revenue and costs",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2022",
+     "from": 90,
+     "to": 92
+    },
+    {
+     "q": 29,
+     "biz": "Key term",
+     "topic": "Financial planning",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2022",
+     "from": 93,
+     "to": 95
+    },
+    {
+     "q": 30,
+     "biz": "Key term",
+     "topic": "Sales, revenue and costs",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2025",
+     "from": 96,
+     "to": 98
+    },
+    {
+     "q": 31,
+     "biz": "",
+     "topic": "Financial planning",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2024",
+     "from": 99,
+     "to": 101
+    },
+    {
+     "q": 32,
+     "biz": "Key term",
+     "topic": "Financial planning",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2022",
+     "from": 102,
+     "to": 104
+    },
+    {
+     "q": 33,
+     "biz": "Lava",
+     "topic": "Financial planning",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2019",
+     "from": 105,
+     "to": 107
+    },
+    {
+     "q": 34,
+     "biz": "Greggs",
+     "topic": "Budgets",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2021",
+     "from": 108,
+     "to": 110
+    },
+    {
+     "q": 35,
+     "biz": "Symington",
+     "topic": "Sales forecasting",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2021",
+     "from": 111,
+     "to": 113
+    },
+    {
+     "q": 36,
+     "biz": "Tharindu",
+     "topic": "Sales forecasting",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2020",
+     "from": 114,
+     "to": 116
+    },
+    {
+     "q": 37,
+     "biz": "Arditi Tours",
+     "topic": "Break-even",
+     "marks": 8,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 117,
+     "to": 119
+    },
+    {
+     "q": 38,
+     "biz": "Mario",
+     "topic": "Budgets",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2024",
+     "from": 120,
+     "to": 122
+    },
+    {
+     "q": 39,
+     "biz": "Kajak Kanu Klub",
+     "topic": "Sales forecasting",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2024",
+     "from": 123,
+     "to": 125
+    },
+    {
+     "q": 40,
+     "biz": "Dapaah Chocolates",
+     "topic": "Sales forecasting",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2022",
+     "from": 126,
+     "to": 128
+    },
+    {
+     "q": 41,
+     "biz": "Kenya Airways",
+     "topic": "Budgets",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 129,
+     "to": 133
+    },
+    {
+     "q": 42,
+     "biz": "Kajak Kanu Klub",
+     "topic": "Break-even",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 134,
+     "to": 136
+    },
+    {
+     "q": 43,
+     "biz": "Greggs",
+     "topic": "Break-even",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 137,
+     "to": 139
+    },
+    {
+     "q": 44,
+     "biz": "Bee Hive Candles",
+     "topic": "Break-even",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 140,
+     "to": 142
+    },
+    {
+     "q": 45,
+     "biz": "George's Tavern",
+     "topic": "Sales forecasting",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2020",
+     "from": 143,
+     "to": 146
+    }
+   ]
+  },
+  {
+   "id": "u2mf",
+   "unit": 2,
+   "code": "2.3.3",
+   "title": "Managing finance",
+   "pages": 101,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Golcar Fisheries",
+     "topic": "Managing finance",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Damien",
+     "topic": "Managing finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2020",
+     "from": 7,
+     "to": 10
+    },
+    {
+     "q": 3,
+     "biz": "Dapaah Chocolates",
+     "topic": "Managing finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 11,
+     "to": 13
+    },
+    {
+     "q": 4,
+     "biz": "R B Rustico",
+     "topic": "Profit",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 14,
+     "to": 16
+    },
+    {
+     "q": 5,
+     "biz": "Kwik Fit",
+     "topic": "Profit",
+     "marks": 10,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 17,
+     "to": 19
+    },
+    {
+     "q": 6,
+     "biz": "",
+     "topic": "Managing finance",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 20,
+     "to": 22
+    },
+    {
+     "q": 7,
+     "biz": "Soul Boul",
+     "topic": "Managing finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 23,
+     "to": 25
+    },
+    {
+     "q": 8,
+     "biz": "Gem Spinners India Ltd",
+     "topic": "Liquidity",
+     "marks": 10,
+     "cw": "Analyse",
+     "series": "Oct 2019",
+     "from": 26,
+     "to": 28
+    },
+    {
+     "q": 9,
+     "biz": "",
+     "topic": "Managing finance",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 29,
+     "to": 31
+    },
+    {
+     "q": 10,
+     "biz": "KAL",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "q": 11,
+     "biz": "Etsy",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 36,
+     "to": 38
+    },
+    {
+     "q": 12,
+     "biz": "Soul Boul",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2020",
+     "from": 39,
+     "to": 41
+    },
+    {
+     "q": 13,
+     "biz": "Kwik Fit",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 42,
+     "to": 44
+    },
+    {
+     "q": 14,
+     "biz": "Hostelworld",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 45,
+     "to": 48
+    },
+    {
+     "q": 15,
+     "biz": "R B Rustico",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "q": 16,
+     "biz": "Wilko",
+     "topic": "Profit",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 52,
+     "to": 54
+    },
+    {
+     "q": 17,
+     "biz": "Key term",
+     "topic": "Managing finance",
+     "marks": 2,
+     "cw": "Define",
+     "series": "June 2021",
+     "from": 55,
+     "to": 58
+    },
+    {
+     "q": 18,
+     "biz": "Key term",
+     "topic": "Profit",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2020",
+     "from": 59,
+     "to": 61
+    },
+    {
+     "q": 19,
+     "biz": "Key term",
+     "topic": "Profit",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2021",
+     "from": 62,
+     "to": 64
+    },
+    {
+     "q": 20,
+     "biz": "Belmont Estate",
+     "topic": "Profit",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2025",
+     "from": 65,
+     "to": 67
+    },
+    {
+     "q": 21,
+     "biz": "ASV",
+     "topic": "Managing finance",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2022",
+     "from": 68,
+     "to": 70
+    },
+    {
+     "q": 22,
+     "biz": "BDVP",
+     "topic": "Liquidity",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2021",
+     "from": 71,
+     "to": 73
+    },
+    {
+     "q": 23,
+     "biz": "Wilko",
+     "topic": "Business failure",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2025",
+     "from": 74,
+     "to": 76
+    },
+    {
+     "q": 24,
+     "biz": "Anzüge",
+     "topic": "Liquidity",
+     "marks": 20,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 77,
+     "to": 80
+    },
+    {
+     "q": 25,
+     "biz": "Amazon",
+     "topic": "Business failure",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2023",
+     "from": 81,
+     "to": 84
+    },
+    {
+     "q": 26,
+     "biz": "EIZO",
+     "topic": "Liquidity",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 85,
+     "to": 87
+    },
+    {
+     "q": 27,
+     "biz": "GameStop",
+     "topic": "Managing finance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2021",
+     "from": 88,
+     "to": 91
+    },
+    {
+     "q": 28,
+     "biz": "GourmIstra",
+     "topic": "Managing finance",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2024",
+     "from": 92,
+     "to": 95
+    },
+    {
+     "q": 29,
+     "biz": "Etsy",
+     "topic": "Business failure",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2022",
+     "from": 96,
+     "to": 98
+    },
+    {
+     "q": 30,
+     "biz": "Jetty Service Centre",
+     "topic": "Liquidity",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 99,
+     "to": 101
+    }
+   ]
+  },
+  {
+   "id": "u2res",
+   "unit": 2,
+   "code": "2.3.4",
+   "title": "Resource management",
+   "pages": 113,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "R B Rustico",
+     "topic": "Production, productivity and effic",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "Symington",
+     "topic": "Resource management",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 7,
+     "to": 9
+    },
+    {
+     "q": 3,
+     "biz": "Valdigrano",
+     "topic": "Production, productivity and effic",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 10,
+     "to": 12
+    },
+    {
+     "q": 4,
+     "biz": "ASV",
+     "topic": "Production, productivity and effic",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2022",
+     "from": 13,
+     "to": 15
+    },
+    {
+     "q": 5,
+     "biz": "Lotus Garments Co",
+     "topic": "Inventory control",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2020",
+     "from": 16,
+     "to": 19
+    },
+    {
+     "q": 6,
+     "biz": "",
+     "topic": "Resource management",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 20,
+     "to": 22
+    },
+    {
+     "q": 7,
+     "biz": "Belmont Estate",
+     "topic": "Production, productivity and effic",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 23,
+     "to": 25
+    },
+    {
+     "q": 8,
+     "biz": "Hostelworld",
+     "topic": "Production, productivity and effic",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 26,
+     "to": 29
+    },
+    {
+     "q": 9,
+     "biz": "KAL",
+     "topic": "Capacity utilisation",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2024",
+     "from": 30,
+     "to": 33
+    },
+    {
+     "q": 10,
+     "biz": "Greggs",
+     "topic": "Inventory control",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2021",
+     "from": 34,
+     "to": 36
+    },
+    {
+     "q": 11,
+     "biz": "Belmont Estate",
+     "topic": "Production, productivity and effic",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 12,
+     "biz": "BHC",
+     "topic": "Production, productivity and effic",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 40,
+     "to": 42
+    },
+    {
+     "q": 13,
+     "biz": "Valdigrano",
+     "topic": "Production, productivity and effic",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 43,
+     "to": 45
+    },
+    {
+     "q": 14,
+     "biz": "Grupo Tamazula",
+     "topic": "Resource management",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "q": 15,
+     "biz": "BDVP",
+     "topic": "Production, productivity and effic",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 49,
+     "to": 51
+    },
+    {
+     "q": 16,
+     "biz": "",
+     "topic": "Resource management",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2019",
+     "from": 52,
+     "to": 54
+    },
+    {
+     "q": 17,
+     "biz": "Golcar Fisheries",
+     "topic": "Resource management",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2024",
+     "from": 55,
+     "to": 57
+    },
+    {
+     "q": 18,
+     "biz": "George's Tavern",
+     "topic": "Capacity utilisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2020",
+     "from": 58,
+     "to": 61
+    },
+    {
+     "q": 19,
+     "biz": "Valdigrano",
+     "topic": "Capacity utilisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 62,
+     "to": 64
+    },
+    {
+     "q": 20,
+     "biz": "",
+     "topic": "Capacity utilisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 65,
+     "to": 67
+    },
+    {
+     "q": 21,
+     "biz": "Key term",
+     "topic": "Production, productivity and effic",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Jan 2025",
+     "from": 68,
+     "to": 70
+    },
+    {
+     "q": 22,
+     "biz": "Key term",
+     "topic": "Capacity utilisation",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2024",
+     "from": 71,
+     "to": 73
+    },
+    {
+     "q": 23,
+     "biz": "Key term",
+     "topic": "Inventory control",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2022",
+     "from": 74,
+     "to": 76
+    },
+    {
+     "q": 24,
+     "biz": "Key term",
+     "topic": "Production, productivity and effic",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2019",
+     "from": 77,
+     "to": 79
+    },
+    {
+     "q": 25,
+     "biz": "Key term",
+     "topic": "Quality management",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2023",
+     "from": 80,
+     "to": 82
+    },
+    {
+     "q": 26,
+     "biz": "Golcar Fisheries",
+     "topic": "Resource management",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2024",
+     "from": 83,
+     "to": 85
+    },
+    {
+     "q": 27,
+     "biz": "Pancong Maleleh",
+     "topic": "Production, productivity and effic",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2025",
+     "from": 86,
+     "to": 88
+    },
+    {
+     "q": 28,
+     "biz": "Lotus Garments Co",
+     "topic": "Quality management",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2020",
+     "from": 89,
+     "to": 92
+    },
+    {
+     "q": 29,
+     "biz": "Jetty Service Centre",
+     "topic": "Production, productivity and effic",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2021",
+     "from": 93,
+     "to": 95
+    },
+    {
+     "q": 30,
+     "biz": "R B Rustico",
+     "topic": "Quality management",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2022",
+     "from": 96,
+     "to": 98
+    },
+    {
+     "q": 31,
+     "biz": "Freewing Model Technology",
+     "topic": "Quality management",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2024",
+     "from": 99,
+     "to": 102
+    },
+    {
+     "q": 32,
+     "biz": "",
+     "topic": "Production, productivity and effic",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2022",
+     "from": 103,
+     "to": 106
+    },
+    {
+     "q": 33,
+     "biz": "",
+     "topic": "Quality management",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 107,
+     "to": 110
+    },
+    {
+     "q": 34,
+     "biz": "",
+     "topic": "Production, productivity and effic",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2019",
+     "from": 111,
+     "to": 113
+    }
+   ]
+  },
+  {
+   "id": "u2ext",
+   "unit": 2,
+   "code": "2.3.5",
+   "title": "External influences",
+   "pages": 92,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Etsy",
+     "topic": "The competitive environment",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "q": 2,
+     "biz": "",
+     "topic": "The competitive environment",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 7,
+     "to": 9
+    },
+    {
+     "q": 3,
+     "biz": "BDVP",
+     "topic": "Legislation",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "June 2021",
+     "from": 10,
+     "to": 12
+    },
+    {
+     "q": 4,
+     "biz": "",
+     "topic": "External influences",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2021",
+     "from": 13,
+     "to": 15
+    },
+    {
+     "q": 5,
+     "biz": "",
+     "topic": "The competitive environment",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Oct 2019",
+     "from": 16,
+     "to": 18
+    },
+    {
+     "q": 6,
+     "biz": "Golcar Fisheries",
+     "topic": "External influences",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 19,
+     "to": 21
+    },
+    {
+     "q": 7,
+     "biz": "Darwin Film Society",
+     "topic": "Legislation",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 22,
+     "to": 25
+    },
+    {
+     "q": 8,
+     "biz": "Hostelworld",
+     "topic": "External influences",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 26,
+     "to": 29
+    },
+    {
+     "q": 9,
+     "biz": "Lotus Garments Co",
+     "topic": "Economic influences: interest rate",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 30,
+     "to": 33
+    },
+    {
+     "q": 10,
+     "biz": "Kajak Kanu Klub",
+     "topic": "Economic influences: interest rate",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 34,
+     "to": 36
+    },
+    {
+     "q": 11,
+     "biz": "",
+     "topic": "External influences",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "q": 12,
+     "biz": "Key term",
+     "topic": "The competitive environment",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2021",
+     "from": 40,
+     "to": 42
+    },
+    {
+     "q": 13,
+     "biz": "Key term",
+     "topic": "External influences",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2020",
+     "from": 43,
+     "to": 46
+    },
+    {
+     "q": 14,
+     "biz": "Key term",
+     "topic": "Economic influences: inflation",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2021",
+     "from": 47,
+     "to": 49
+    },
+    {
+     "q": 15,
+     "biz": "Key term",
+     "topic": "External influences",
+     "marks": 2,
+     "cw": "Define",
+     "series": "Oct 2019",
+     "from": 50,
+     "to": 52
+    },
+    {
+     "q": 16,
+     "biz": "Sew Sew",
+     "topic": "Legislation",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2021",
+     "from": 53,
+     "to": 55
+    },
+    {
+     "q": 17,
+     "biz": "",
+     "topic": "Economic influences: inflation",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2020",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "q": 18,
+     "biz": "",
+     "topic": "External influences",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2023",
+     "from": 60,
+     "to": 62
+    },
+    {
+     "q": 19,
+     "biz": "BHC",
+     "topic": "External influences",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2023",
+     "from": 63,
+     "to": 66
+    },
+    {
+     "q": 20,
+     "biz": "",
+     "topic": "External influences",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2022",
+     "from": 67,
+     "to": 70
+    },
+    {
+     "q": 21,
+     "biz": "KAL",
+     "topic": "Legislation",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2024",
+     "from": 71,
+     "to": 74
+    },
+    {
+     "q": 22,
+     "biz": "Valdigrano",
+     "topic": "External influences",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2026",
+     "from": 75,
+     "to": 77
+    },
+    {
+     "q": 23,
+     "biz": "",
+     "topic": "Economic influences",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2022",
+     "from": 78,
+     "to": 82
+    },
+    {
+     "q": 24,
+     "biz": "Coles",
+     "topic": "External influences",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2025",
+     "from": 83,
+     "to": 86
+    },
+    {
+     "q": 25,
+     "biz": "Salsa Valentina",
+     "topic": "External influences",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2023",
+     "from": 87,
+     "to": 89
+    },
+    {
+     "q": 26,
+     "biz": "CoLearn",
+     "topic": "External influences",
+     "marks": 6,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 90,
+     "to": 92
+    }
+   ]
+  },
+  {
    "id": "u3obj",
    "code": "3.3.1",
    "title": "Business objectives and strategy",
@@ -6234,6 +9844,1058 @@ window.HUB_DATA.revision = {
    ],
    "unit": 3,
    "label": "3.3.6 Managing change"
+  },
+  {
+   "id": "u4glob",
+   "unit": 4,
+   "code": "4.3.1",
+   "title": "Globalisation",
+   "pages": 165,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "",
+     "topic": "Globalisation",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 4,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Valio",
+     "topic": "Trading blocs",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2024",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "Chile",
+     "topic": "Trading blocs",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "q": 4,
+     "biz": "Alaska",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 16,
+     "to": 20
+    },
+    {
+     "q": 5,
+     "biz": "Indonesia",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2025",
+     "from": 21,
+     "to": 24
+    },
+    {
+     "q": 6,
+     "biz": "",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 25,
+     "to": 29
+    },
+    {
+     "q": 7,
+     "biz": "",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 30,
+     "to": 33
+    },
+    {
+     "q": 8,
+     "biz": "ASEAN",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 34,
+     "to": 38
+    },
+    {
+     "q": 9,
+     "biz": "Thailand",
+     "topic": "Trading blocs",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 39,
+     "to": 42
+    },
+    {
+     "q": 10,
+     "biz": "",
+     "topic": "Globalisation",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 43,
+     "to": 47
+    },
+    {
+     "q": 11,
+     "biz": "World Trade Organisation",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 48,
+     "to": 51
+    },
+    {
+     "q": 12,
+     "biz": "WTO",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2026",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "q": 13,
+     "biz": "Senegal",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2023",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "q": 14,
+     "biz": "",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2025",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "q": 15,
+     "biz": "",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2026",
+     "from": 64,
+     "to": 67
+    },
+    {
+     "q": 16,
+     "biz": "Thailand",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2022",
+     "from": 68,
+     "to": 71
+    },
+    {
+     "q": 17,
+     "biz": "Chile",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2023",
+     "from": 72,
+     "to": 74
+    },
+    {
+     "q": 18,
+     "biz": "Chile",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2025",
+     "from": 75,
+     "to": 78
+    },
+    {
+     "q": 19,
+     "biz": "Turkey",
+     "topic": "Protectionism",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Oct 2024",
+     "from": 79,
+     "to": 83
+    },
+    {
+     "q": 20,
+     "biz": "",
+     "topic": "Protectionism",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "June 2021",
+     "from": 84,
+     "to": 88
+    },
+    {
+     "q": 21,
+     "biz": "EU",
+     "topic": "Protectionism",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2022",
+     "from": 89,
+     "to": 92
+    },
+    {
+     "q": 22,
+     "biz": "Vietnam",
+     "topic": "Growing economies",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2022",
+     "from": 93,
+     "to": 96
+    },
+    {
+     "q": 23,
+     "biz": "",
+     "topic": "Foreign direct investment",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2020",
+     "from": 97,
+     "to": 101
+    },
+    {
+     "q": 24,
+     "biz": "",
+     "topic": "Growing economies",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2023",
+     "from": 102,
+     "to": 105
+    },
+    {
+     "q": 25,
+     "biz": "",
+     "topic": "Growing economies",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2024",
+     "from": 106,
+     "to": 110
+    },
+    {
+     "q": 26,
+     "biz": "",
+     "topic": "Growing economies",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2021",
+     "from": 111,
+     "to": 115
+    },
+    {
+     "q": 27,
+     "biz": "",
+     "topic": "Globalisation",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2024",
+     "from": 116,
+     "to": 119
+    },
+    {
+     "q": 28,
+     "biz": "",
+     "topic": "Protectionism",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2022",
+     "from": 120,
+     "to": 123
+    },
+    {
+     "q": 29,
+     "biz": "",
+     "topic": "Growing economies",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2023",
+     "from": 124,
+     "to": 127
+    },
+    {
+     "q": 30,
+     "biz": "Thailand",
+     "topic": "International trade",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "June 2022",
+     "from": 128,
+     "to": 131
+    },
+    {
+     "q": 31,
+     "biz": "Senegal",
+     "topic": "Trading blocs",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2023",
+     "from": 132,
+     "to": 135
+    },
+    {
+     "q": 32,
+     "biz": "Australia",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2021",
+     "from": 136,
+     "to": 139
+    },
+    {
+     "q": 33,
+     "biz": "Brazil",
+     "topic": "Growing economies",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2021",
+     "from": 140,
+     "to": 144
+    },
+    {
+     "q": 34,
+     "biz": "Chile",
+     "topic": "Growing economies",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "June 2025",
+     "from": 145,
+     "to": 148
+    },
+    {
+     "q": 35,
+     "biz": "Turkey",
+     "topic": "International trade",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2022",
+     "from": 149,
+     "to": 152
+    },
+    {
+     "q": 36,
+     "biz": "",
+     "topic": "Globalisation",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2026",
+     "from": 153,
+     "to": 156
+    },
+    {
+     "q": 37,
+     "biz": "Turkey",
+     "topic": "Protectionism",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2024",
+     "from": 157,
+     "to": 161
+    },
+    {
+     "q": 38,
+     "biz": "",
+     "topic": "International trade",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2022",
+     "from": 162,
+     "to": 165
+    }
+   ]
+  },
+  {
+   "id": "u4exp",
+   "unit": 4,
+   "code": "4.3.2",
+   "title": "Global markets and business expansion",
+   "pages": 138,
+   "intro": {
+    "from": 1,
+    "to": 3
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "",
+     "topic": "Choosing a production location",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 4,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Valio",
+     "topic": "Global markets and expansion",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2024",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "",
+     "topic": "Offshoring and outsourcing",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2023",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "q": 4,
+     "biz": "Turkey",
+     "topic": "Exchange rate risk",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 16,
+     "to": 20
+    },
+    {
+     "q": 5,
+     "biz": "",
+     "topic": "Choosing a production location",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2021",
+     "from": 21,
+     "to": 25
+    },
+    {
+     "q": 6,
+     "biz": "Alaska",
+     "topic": "Choosing a production location",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2021",
+     "from": 26,
+     "to": 30
+    },
+    {
+     "q": 7,
+     "biz": "",
+     "topic": "Choosing a production location",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2023",
+     "from": 31,
+     "to": 34
+    },
+    {
+     "q": 8,
+     "biz": "",
+     "topic": "Choosing a production location",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2020",
+     "from": 35,
+     "to": 39
+    },
+    {
+     "q": 9,
+     "biz": "Vietnam",
+     "topic": "Choosing a production location",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2021",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "q": 10,
+     "biz": "Krispy Kreme",
+     "topic": "Assessing a country as a market",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "June 2025",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "q": 11,
+     "biz": "Netflix",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "June 2023",
+     "from": 48,
+     "to": 50
+    },
+    {
+     "q": 12,
+     "biz": "Netflix",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Oct 2023",
+     "from": 51,
+     "to": 54
+    },
+    {
+     "q": 13,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Oct 2021",
+     "from": 55,
+     "to": 58
+    },
+    {
+     "q": 14,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Construct",
+     "series": "Oct 2022",
+     "from": 59,
+     "to": 62
+    },
+    {
+     "q": 15,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2024",
+     "from": 63,
+     "to": 66
+    },
+    {
+     "q": 16,
+     "biz": "HBO",
+     "topic": "Global mergers and joint ventures",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2023",
+     "from": 67,
+     "to": 70
+    },
+    {
+     "q": 17,
+     "biz": "Hyundai",
+     "topic": "Global mergers and joint ventures",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2025",
+     "from": 71,
+     "to": 74
+    },
+    {
+     "q": 18,
+     "biz": "Nissin Foods",
+     "topic": "Global markets and expansion",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2026",
+     "from": 75,
+     "to": 78
+    },
+    {
+     "q": 19,
+     "biz": "Maxion Wheels",
+     "topic": "Global mergers and joint ventures",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Jan 2022",
+     "from": 79,
+     "to": 83
+    },
+    {
+     "q": 20,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2021",
+     "from": 84,
+     "to": 87
+    },
+    {
+     "q": 21,
+     "biz": "",
+     "topic": "Exchange rate risk",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2021",
+     "from": 88,
+     "to": 92
+    },
+    {
+     "q": 22,
+     "biz": "",
+     "topic": "Exchange rate risk",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2026",
+     "from": 93,
+     "to": 96
+    },
+    {
+     "q": 23,
+     "biz": "Hungary",
+     "topic": "Global competitiveness",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2021",
+     "from": 97,
+     "to": 100
+    },
+    {
+     "q": 24,
+     "biz": "",
+     "topic": "Global competitiveness",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2024",
+     "from": 101,
+     "to": 104
+    },
+    {
+     "q": 25,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2026",
+     "from": 105,
+     "to": 108
+    },
+    {
+     "q": 26,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2025",
+     "from": 109,
+     "to": 112
+    },
+    {
+     "q": 27,
+     "biz": "",
+     "topic": "Choosing a production location",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2022",
+     "from": 113,
+     "to": 116
+    },
+    {
+     "q": 28,
+     "biz": "Maxion Wheels",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2022",
+     "from": 117,
+     "to": 121
+    },
+    {
+     "q": 29,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2023",
+     "from": 122,
+     "to": 125
+    },
+    {
+     "q": 30,
+     "biz": "Valio",
+     "topic": "Reasons to trade and expand",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "June 2024",
+     "from": 126,
+     "to": 129
+    },
+    {
+     "q": 31,
+     "biz": "",
+     "topic": "Global markets and expansion",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Oct 2020",
+     "from": 130,
+     "to": 134
+    },
+    {
+     "q": 32,
+     "biz": "Kenya",
+     "topic": "Exchange rate risk",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 135,
+     "to": 138
+    }
+   ]
+  },
+  {
+   "id": "u4mkt",
+   "unit": 4,
+   "code": "4.3.3",
+   "title": "Global marketing",
+   "pages": 67,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Maxion Wheels",
+     "topic": "Global marketing",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2022",
+     "from": 3,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "",
+     "topic": "Global niche markets",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2023",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "",
+     "topic": "Global niche markets",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2024",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "q": 4,
+     "biz": "",
+     "topic": "Cultural and social factors",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2022",
+     "from": 16,
+     "to": 19
+    },
+    {
+     "q": 5,
+     "biz": "Halo Top",
+     "topic": "Global niche markets",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2022",
+     "from": 20,
+     "to": 23
+    },
+    {
+     "q": 6,
+     "biz": "Starbucks",
+     "topic": "The marketing mix abroad",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2024",
+     "from": 24,
+     "to": 27
+    },
+    {
+     "q": 7,
+     "biz": "",
+     "topic": "Marketing strategy abroad",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2025",
+     "from": 28,
+     "to": 31
+    },
+    {
+     "q": 8,
+     "biz": "Harley-Davidson",
+     "topic": "Marketing strategy abroad",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "q": 9,
+     "biz": "Glovo",
+     "topic": "Global marketing",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2022",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "q": 10,
+     "biz": "",
+     "topic": "Global marketing",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2023",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "q": 11,
+     "biz": "",
+     "topic": "Global marketing approach",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2020",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "q": 12,
+     "biz": "",
+     "topic": "Global marketing approach",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2025",
+     "from": 48,
+     "to": 51
+    },
+    {
+     "q": 13,
+     "biz": "",
+     "topic": "Global niche markets",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2021",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "q": 14,
+     "biz": "Netflix",
+     "topic": "The marketing mix abroad",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2024",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "q": 15,
+     "biz": "",
+     "topic": "The marketing mix abroad",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "q": 16,
+     "biz": "",
+     "topic": "Cultural and social factors",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2024",
+     "from": 64,
+     "to": 67
+    }
+   ]
+  },
+  {
+   "id": "u4mnc",
+   "unit": 4,
+   "code": "4.3.4",
+   "title": "Global industries and companies (MNCs)",
+   "pages": 61,
+   "intro": {
+    "from": 1,
+    "to": 2
+   },
+   "items": [
+    {
+     "q": 1,
+     "biz": "Maxion Wheels",
+     "topic": "Ethics of MNCs",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 3,
+     "to": 7
+    },
+    {
+     "q": 2,
+     "biz": "Epson",
+     "topic": "Global industries and MNCs",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2022",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "q": 3,
+     "biz": "Limeira",
+     "topic": "Global industries and MNCs",
+     "marks": 10,
+     "cw": "Assess",
+     "series": "Jan 2022",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "q": 4,
+     "biz": "Reckitt Benckiser",
+     "topic": "Global industries and MNCs",
+     "marks": 4,
+     "cw": "Analyse",
+     "series": "Jan 2024",
+     "from": 17,
+     "to": 20
+    },
+    {
+     "q": 5,
+     "biz": "Valio",
+     "topic": "Global industries and MNCs",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "June 2024",
+     "from": 21,
+     "to": 24
+    },
+    {
+     "q": 6,
+     "biz": "Vietnam",
+     "topic": "Impact of MNCs",
+     "marks": 8,
+     "cw": "Discuss",
+     "series": "Oct 2021",
+     "from": 25,
+     "to": 28
+    },
+    {
+     "q": 7,
+     "biz": "",
+     "topic": "Controlling MNCs",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2022",
+     "from": 29,
+     "to": 32
+    },
+    {
+     "q": 8,
+     "biz": "",
+     "topic": "Controlling MNCs",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "June 2025",
+     "from": 33,
+     "to": 36
+    },
+    {
+     "q": 9,
+     "biz": "",
+     "topic": "Global industries and MNCs",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2023",
+     "from": 37,
+     "to": 40
+    },
+    {
+     "q": 10,
+     "biz": "",
+     "topic": "Global industries and MNCs",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Jan 2024",
+     "from": 41,
+     "to": 44
+    },
+    {
+     "q": 11,
+     "biz": "",
+     "topic": "Ethics of MNCs",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2023",
+     "from": 45,
+     "to": 48
+    },
+    {
+     "q": 12,
+     "biz": "IKEA",
+     "topic": "Stakeholder conflicts",
+     "marks": 20,
+     "cw": "Evaluate",
+     "series": "Oct 2021",
+     "from": 49,
+     "to": 52
+    },
+    {
+     "q": 13,
+     "biz": "",
+     "topic": "Global industries and MNCs",
+     "marks": 4,
+     "cw": "Explain",
+     "series": "Jan 2025",
+     "from": 53,
+     "to": 56
+    },
+    {
+     "q": 14,
+     "biz": "ISKO",
+     "topic": "Global industries and MNCs",
+     "marks": 12,
+     "cw": "Assess",
+     "series": "Oct 2024",
+     "from": 57,
+     "to": 61
+    }
+   ]
   }
  ]
 };
